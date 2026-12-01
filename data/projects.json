@@ -165,6 +165,203 @@
     ]
   },
   {
+    "category": "Live data apps",
+    "projects": [
+      {
+        "repo": "Rollcall-Platform-Astro",
+        "title": "Rollcall",
+        "summary": "Official voting records of the Polish Sejm and Polish MEPs",
+        "stack": [
+          "Astro 5",
+          "Vue 3",
+          "TypeScript",
+          "Pagefind"
+        ],
+        "live": "https://rollcall.dawidolko.pl/pl/",
+        "slug": "rollcall",
+        "start": "Nov 2026",
+        "shows": [
+          "499 Sejm MPs and 53 Polish MEPs",
+          "Attendance and party-line dissent",
+          "Neutral SVG hemicycle with table fallback"
+        ]
+      },
+      {
+        "repo": "Verifirm-Platform-Preact",
+        "title": "Verifirm",
+        "summary": "Check a company before you pay it (KRS, VAT white list, VIES, GLEIF)",
+        "stack": [
+          "Preact",
+          "TypeScript",
+          "Vanilla Extract",
+          "Hono"
+        ],
+        "live": "https://verifirm.dawidolko.pl/",
+        "slug": "verifirm",
+        "start": "Nov 2026",
+        "shows": [
+          "Strict NIP, KRS, REGON, VAT, LEI and IBAN checksums",
+          "KRS, MF VAT white list, VIES and GLEIF registers",
+          "Zero-logging Hono Cloudflare Worker"
+        ]
+      },
+      {
+        "repo": "Skyboard-Platform-React",
+        "title": "Skyboard",
+        "summary": "Split-flap departures board, airport weather (METAR) and runways",
+        "stack": [
+          "React 19",
+          "TypeScript",
+          "TanStack Query",
+          "Hono"
+        ],
+        "live": "https://skyboard.dawidolko.pl/",
+        "slug": "skyboard",
+        "start": "Nov 2026",
+        "shows": [
+          "360 European airports and 15 Polish airports",
+          "Live METAR weather and VFR/MVFR/IFR badges",
+          "Split-flap dark board and blueprint light theme"
+        ]
+      },
+      {
+        "repo": "Fleetscope-Platform-SvelteKit",
+        "title": "Fleetscope",
+        "summary": "What the roads really drive: CEPiK and Eurostat registration data",
+        "stack": [
+          "SvelteKit 2",
+          "Svelte 5",
+          "TypeScript",
+          "Apache ECharts",
+          "MapLibre GL"
+        ],
+        "live": "https://fleetscope.dawidolko.pl/",
+        "slug": "fleetscope",
+        "start": "Nov 2026",
+        "shows": [
+          "Registrations since 2014",
+          "Poland map by voivodeship",
+          "Europe by NUTS 2 region"
+        ]
+      },
+      {
+        "repo": "Revline-Platform-Nuxt",
+        "title": "Revline",
+        "summary": "Motoring news and EU and NHTSA safety recalls for your cars",
+        "stack": [
+          "Nuxt",
+          "Vue 3",
+          "TypeScript",
+          "Nuxt i18n"
+        ],
+        "live": "https://revline.dawidolko.pl/",
+        "slug": "revline",
+        "start": "Nov 2026",
+        "shows": [
+          "News from many publishers",
+          "EU Safety Gate and NHTSA recalls",
+          "Browser-only garage"
+        ]
+      },
+      {
+        "repo": "Voltfare-Platform-Astro",
+        "title": "Voltfare",
+        "summary": "What charging an electric car really costs",
+        "stack": [
+          "Astro 7",
+          "Svelte 5",
+          "TypeScript",
+          "MapLibre GL"
+        ],
+        "slug": "voltfare",
+        "start": "Nov 2026",
+        "shows": [
+          "Electric or petrol per 100 km",
+          "Trip cost with charging stops",
+          "EU Weekly Oil Bulletin and Eurostat"
+        ]
+      },
+      {
+        "repo": "RigReady-Platform-NextJS",
+        "title": "RigReady",
+        "summary": "Game deals checked against your own PC (CheapShark, Steam)",
+        "stack": [
+          "Next.js 16",
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS 4"
+        ],
+        "live": "https://rigready.dawidolko.pl/",
+        "slug": "rigready",
+        "start": "Nov 2026",
+        "shows": [
+          "Verdict per deal for your build",
+          "Part-by-part requirement check",
+          "Cheapest upgrade path"
+        ]
+      },
+      {
+        "repo": "Ratepulse-Platform-Solid",
+        "title": "Ratepulse",
+        "summary": "Currencies and gold from NBP and ECB, with history and a trip calculator",
+        "stack": [
+          "SolidJS",
+          "TypeScript",
+          "Apache ECharts",
+          "Vite"
+        ],
+        "live": "https://ratepulse.dawidolko.pl/en/",
+        "slug": "ratepulse",
+        "start": "Nov 2026",
+        "shows": [
+          "NBP and ECB rates",
+          "History from 2002",
+          "Gold and trip calculator"
+        ]
+      },
+      {
+        "repo": "Airwise-Platform-Vue",
+        "title": "Airwise",
+        "summary": "When is the air good enough to open the window (GIOŚ, Open-Meteo)",
+        "stack": [
+          "Vue 3",
+          "TypeScript",
+          "Pinia",
+          "Apache ECharts",
+          "MapLibre GL"
+        ],
+        "live": "https://airwise.dawidolko.pl/",
+        "slug": "airwise",
+        "start": "Nov 2026",
+        "shows": [
+          "Plain answers from the forecast",
+          "Station map",
+          "Browser alerts"
+        ]
+      },
+      {
+        "repo": "Citymatch-Platform-React",
+        "title": "Citymatch",
+        "summary": "Find the city that fits your life: rank cities on your own weights",
+        "stack": [
+          "React 19",
+          "React Router 7",
+          "TypeScript",
+          "Tailwind CSS 4",
+          "Apache ECharts"
+        ],
+        "live": "https://citymatch.dawidolko.pl/",
+        "slug": "citymatch",
+        "start": "Nov 2026",
+        "shows": [
+          "Weights with a live ranking",
+          "Polish and European cities",
+          "Head to head and salary to m²"
+        ]
+      }
+    ]
+  },
+  {
     "category": "Fullstack platforms",
     "projects": [
       {
