@@ -273,6 +273,7 @@
           "TypeScript",
           "MapLibre GL"
         ],
+        "live": "https://voltfare.dawidolko.pl/",
         "slug": "voltfare",
         "start": "Nov 2026",
         "shows": [
