@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="10" fill="#0b0e14"/>
+  <rect x="6" y="16" width="52" height="32" rx="4" fill="#171c26" stroke="#f5b82e" stroke-width="2.5"/>
+  <line x1="6" y1="32" x2="58" y2="32" stroke="#0b0e14" stroke-width="2"/>
+  <text x="32" y="39" text-anchor="middle" font-family="ui-monospace, monospace" font-size="18" font-weight="800" fill="#f5b82e">WAW</text>
+</svg>

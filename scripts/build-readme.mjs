@@ -1,8 +1,9 @@
 /*
- * Writes the project list in README.md from data/projects.json, with live star counts.
+ * Writes the project list in README.md from data/projects.json, with live star counts and each project's logo
+ * from img/project-logos/<slug>.svg or .png.
  * Run it with `node scripts/build-readme.mjs`; GITHUB_TOKEN is optional but avoids rate limits.
  */
-import { readFile, writeFile } from "node:fs/promises";
+import { access, readFile, writeFile } from "node:fs/promises";
 
 const OWNER = "dawidolko";
 const START = "<!-- projects:start -->";
@@ -29,23 +30,34 @@ function tooltip(project) {
   return `${project.title}, ${period(project)}. ${project.summary}.${shows}`.replaceAll('"', "'").replaceAll("|", "/");
 }
 
-function row(project, count) {
+async function logo(project) {
+  for (const ext of ["svg", "png"]) {
+    const path = `img/project-logos/${project.slug}.${ext}`;
+    try {
+      await access(path);
+      return `<img src="${path}" alt="" width="20" height="20" align="top"> `;
+    } catch {}
+  }
+  return "";
+}
+
+function row(project, count, icon) {
   const links = [`[ⓘ Details](https://dawidolko.pl/projects/${project.slug}/ "${tooltip(project)}")`];
   links.push(`[Code](https://github.com/${OWNER}/${project.repo})`);
   if (project.live) links.push(`[Live](${project.live})`);
   const star = count > 0 ? ` ⭐ ${count}` : "";
-  return `| **${project.title}**${star} | ${period(project)} | ${project.summary} | ${project.stack.join(", ")} | ${links.join(" · ")} |`;
+  return `| ${icon}**${project.title}**${star} | ${period(project)} | ${project.summary} | ${project.stack.join(", ")} | ${links.join(" · ")} |`;
 }
 
 const sections = [];
 for (const group of groups) {
   const rows = await Promise.all(
-    group.projects.map(async (project) => ({ project, count: await stars(project.repo) })),
+    group.projects.map(async (project) => ({ project, count: await stars(project.repo), icon: await logo(project) })),
   );
   rows.sort((a, b) => b.count - a.count);
   sections.push(
     `### ${group.category}\n\n| Project | When | What it is | Stack | Links |\n| --- | --- | --- | --- | --- |\n` +
-      rows.map(({ project, count }) => row(project, count)).join("\n"),
+      rows.map(({ project, count, icon }) => row(project, count, icon)).join("\n"),
   );
 }
 
