@@ -297,8 +297,15 @@ My CV lives as a page, in Polish and English, and prints to a single A4 sheet:
 
 | Project | When | What it is | Stack | Links |
 | --- | --- | --- | --- | --- |
-| <img src="img/project-logos/website-templates.svg" alt="" width="20" height="20" align="top"> **Website Templates** ⭐ 302 | Since Jul 2023 | 170 templates, all of them openable | HTML5, Bootstrap, CSS3 | [ⓘ Details](https://dawidolko.pl/projects/website-templates/ "Website Templates, Since Jul 2023. 170 templates, all of them openable. Shows: Every template previewable, Complete sites, not fragments, Responsive throughout.") · [Code](https://github.com/dawidolko/Website-Templates) · [Live](https://templateswebsite.dawidolko.pl) |
+| <img src="img/project-logos/website-templates.svg" alt="" width="20" height="20" align="top"> **Website Templates** ⭐ 303 | Since Jul 2023 | 170 templates, all of them openable | HTML5, Bootstrap, CSS3 | [ⓘ Details](https://dawidolko.pl/projects/website-templates/ "Website Templates, Since Jul 2023. 170 templates, all of them openable. Shows: Every template previewable, Complete sites, not fragments, Responsive throughout.") · [Code](https://github.com/dawidolko/Website-Templates) · [Live](https://templateswebsite.dawidolko.pl) |
 | <img src="img/project-logos/github-achievements.svg" alt="" width="20" height="20" align="top"> **GitHub Achievements** ⭐ 47 | Since Jul 2023 | Every badge, with the numbers behind it | Reference, Tiers, Jekyll | [ⓘ Details](https://dawidolko.pl/projects/github-achievements/ "GitHub Achievements, Since Jul 2023. Every badge, with the numbers behind it. Shows: Every achievement with its thresholds, Honest about the unknowns, Skin-tone variants.") · [Code](https://github.com/dawidolko/Github-Badges-Achievements) · [Live](https://achievements.dawidolko.pl) |
+
+### ❤️ Support
+
+Like my projects? You can support development with GitHub Sponsors (monthly or one-time) or Buy Coffee (a one-time tip in PLN).
+
+<a href="https://github.com/sponsors/dawidolko"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=flat&logo=githubsponsors&logoColor=white&labelColor=0D1117" alt="GitHub Sponsors" /></a>
+<a href="https://buycoffee.to/dawidolko"><img src="https://img.shields.io/badge/Buy%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=white&labelColor=0D1117" alt="Buy Coffee" /></a>
 
 <!-- projects:end -->
 

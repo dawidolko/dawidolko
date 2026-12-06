@@ -1,6 +1,6 @@
 /*
  * Writes the project list in README.md from data/projects.json, with live star counts and each project's logo
- * from img/project-logos/<slug>.svg or .png.
+ * from img/project-logos/<slug>.svg or .png, followed by the support line (GitHub Sponsors and Buy Coffee badges).
  * Run it with `node scripts/build-readme.mjs`; GITHUB_TOKEN is optional but avoids rate limits.
  */
 import { access, readFile, writeFile } from "node:fs/promises";
@@ -60,6 +60,16 @@ for (const group of groups) {
       rows.map(({ project, count, icon }) => row(project, count, icon)).join("\n"),
   );
 }
+
+const support = [
+  "### ❤️ Support",
+  "",
+  "Like my projects? You can support development with GitHub Sponsors (monthly or one-time) or Buy Coffee (a one-time tip in PLN).",
+  "",
+  '<a href="https://github.com/sponsors/dawidolko"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=flat&logo=githubsponsors&logoColor=white&labelColor=0D1117" alt="GitHub Sponsors" /></a>',
+  '<a href="https://buycoffee.to/dawidolko"><img src="https://img.shields.io/badge/Buy%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=white&labelColor=0D1117" alt="Buy Coffee" /></a>',
+].join("\n");
+sections.push(support);
 
 const before = readme.slice(0, readme.indexOf(START) + START.length);
 const after = readme.slice(readme.indexOf(END));
