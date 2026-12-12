@@ -98,9 +98,9 @@ The sites of the family share one header, one page layout and one accessibility 
 | [dc.skribly.pl](https://dc.skribly.pl) | Forwards to the Skribly Discord server |
 | [github.com/skribly](https://github.com/skribly) | The open-source code of Skribly Agent and agent-skills |
 
-## What is being added
+## What went live and what is next
 
-These pieces are in development. Their first pages are online: [tracker](https://tracker.skribly.pl), [id](https://id.skribly.pl) and [hub](https://hub.skribly.pl) open with a sign-in, [api](https://api.skribly.pl) answers with its manifest and [feedback](https://feedback.skribly.pl) shows its plan. Each one opens to everyone when it is ready.
+These pieces are live since 12 December 2026 on the Skribly server: [id](https://id.skribly.pl) creates an account, [tracker](https://tracker.skribly.pl) and [hub](https://hub.skribly.pl) sign in with it, and [api](https://api.skribly.pl) answers with its manifest. [Feedback](https://feedback.skribly.pl) is still in development and shows its plan.
 
 - **Skribly ID** — one sign-in for the Skribly apps: OpenID with passkeys, organisations and scoped tokens.
 - **Skribly API** — the public API host of the ecosystem, one address for the REST APIs of the apps, and later the gateway to their MCP servers.
