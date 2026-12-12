@@ -445,7 +445,7 @@
           "MySQL",
           "TypeScript"
         ],
-        "live": "",
+        "live": "https://ithelpdesk.dawidolko.pl",
         "slug": "it-help-desk",
         "start": "Oct 2025",
         "end": "Nov 2025",
@@ -669,7 +669,7 @@
       },
       {
         "repo": "Comparison-ANFIS-Classical-Machine-Learning-Models-Python",
-        "title": "ANFIS vs classical ML",
+        "title": "ANFIS vs Classical Machine Learning",
         "summary": "ANFIS compared with classical models",
         "stack": [
           "Python",
@@ -705,7 +705,7 @@
       },
       {
         "repo": "CyberAttack-Classifier-Python",
-        "title": "Cyber Attack Classifier",
+        "title": "Cyber Security Attacks Classifier",
         "summary": "Multiclass classification of network attacks",
         "stack": [
           "Python",
@@ -723,7 +723,7 @@
       },
       {
         "repo": "WineQuality-Classifier-Python",
-        "title": "Wine Quality",
+        "title": "Wine Quality Classification",
         "summary": "Decision tree, kNN and random forest compared",
         "stack": [
           "Python",
@@ -747,7 +747,7 @@
           "Python",
           "Streamlit"
         ],
-        "live": "",
+        "live": "https://datafusion.dawidolko.pl",
         "slug": "datafusion",
         "start": "Mar 2025",
         "end": "May 2025",
@@ -901,7 +901,7 @@
       },
       {
         "repo": "Shop-Vue-Firestore-Demo",
-        "title": "Shop Vue + Firestore",
+        "title": "Shop",
         "summary": "Store on a non-relational database",
         "stack": [
           "Vue.js",
