@@ -2,6 +2,11 @@
  * Writes the project list in README.md from data/projects.json, with live star counts and each project's logo
  * from img/project-logos/<slug>.svg or .png, followed by the support line (GitHub Sponsors and Buy Coffee badges).
  * Run it with `node scripts/build-readme.mjs`; GITHUB_TOKEN is optional but avoids rate limits.
+ *
+ * Date rule for data/projects.json: "end" is "present" only for projects still worked on as living things
+ * (the personal sites and CV). Every other project ends in the month of its last feature commit; commits that
+ * only touch the README, badges, licences, SEO, accessibility, the footer, support links, PWA files, shared
+ * syncs or data snapshots do not count. Keep the dates equal to dawidolko.pl/data/projects.json.
  */
 import { access, readFile, writeFile } from "node:fs/promises";
 

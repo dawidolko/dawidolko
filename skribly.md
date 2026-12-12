@@ -24,17 +24,17 @@ Skribly is built by **Dawid Olko**, **[Piotr Smoła](https://github.com/PiotrSmo
 
 A medieval scribe — *skryba* in Polish, the word behind our name — copied texts by hand, in black ink, with red rubrics marking what mattered. That is the idea behind the brand: careful, readable work where the important things stand out. Everything under the Skribly name is built the same way — documented, accessible, tested, and meant to keep running after the demo.
 
-Skribly is a private project I build with four friends. It is a family of developer tools for people who write software with AI coding agents. It is non-commercial: nothing is sold, it has no clients and offers no services, and its repositories stay private while we build. Three apps do the work — Skribly Tracker, Skribly Agent and agent-skills — and three shared pieces stand behind them: Skribly Core, Skribly UI and Skribly Docs. More pieces are being added, among them one sign-in for the apps and the templates every new app and site starts from.
+Skribly is a private project I build with four friends. It is an open ecosystem of developer tools, integrations and apps for people who work with AI coding agents, built on shared foundations. It is non-commercial: nothing is sold, it has no clients and offers no services. Three apps do the work — Skribly Agent and agent-skills, both released and open source under the MIT licence on **[github.com/skribly](https://github.com/skribly)**, and Skribly Tracker, in development — and three shared pieces stand behind them: Skribly Core, Skribly UI and Skribly Docs. More pieces are being added, among them one sign-in for the apps (Skribly ID), the console of the platform (Skribly Hub) and the templates every new app and site starts from; their repositories open when they are ready.
 
 ## The family
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="/img/skribly/tracker-mark-dark.svg"><img src="/img/skribly/tracker-mark-light.svg" width="28" align="center" alt=""></picture> Skribly Tracker
 
-The **issue tracker** of the family, built on **Node.js, TypeScript and PostgreSQL**: projects, issues with keys such as `SKR-12`, Kanban boards, comments and subtasks — in the browser and inside Skribly Agent. Its REST API has 53 operations, each checked by contract tests against the shared schemas of Skribly Core; it is described in OpenAPI and documented at [docs.skribly.pl](https://docs.skribly.pl). Row-level security in PostgreSQL keeps one organisation's data apart from another's, and the code is split into modules. It is the default tracker in Skribly Agent, and the agent-skills `task` skill supports it as one of six trackers, next to Redmine, Jira, GitHub, GitLab and Linear. The first edition ran on Laravel. The Tracker is in development: it is not deployed, and there is nothing public to try yet.
+The **issue tracker** of the family, built on **Node.js, TypeScript and PostgreSQL**: projects, issues with keys such as `SKR-12`, Kanban boards, comments and subtasks — in the browser and inside Skribly Agent. Its REST API v1 has 55 operations, each checked by contract tests against the shared schemas of Skribly Core; it is described in OpenAPI and documented at [docs.skribly.pl](https://docs.skribly.pl). Row-level security in PostgreSQL keeps one organisation's data apart from another's, and the code is split into modules. It is the default tracker in Skribly Agent, and the agent-skills `task` skill supports it as one of six trackers, next to Redmine, Jira, GitHub, GitLab and Linear. The first edition ran on Laravel; its last release, 0.1.27, is now legacy. The Node.js Tracker is in development: tracker.skribly.pl already opens with a sign-in through Skribly ID, and it opens to everyone when it is ready.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="/img/skribly/agent-mark-dark.svg"><img src="/img/skribly/agent-mark-light.svg" width="28" align="center" alt=""></picture> Skribly Agent
 
-A **desktop app for AI coding agents** on macOS, Windows and Linux. Claude Code, Codex, Cursor Agent, Gemini CLI and more run side by side in workspaces, tabs and split panes — and the app shows which agent is working, which one waits for a decision and which one has finished. Its own site is live at **[agent.skribly.pl](https://agent.skribly.pl)**; the downloads there are in progress, so there is no installer to try yet.
+A **desktop app for AI coding agents** on macOS, Windows and Linux. Claude Code, Codex, Cursor Agent, Gemini CLI and more run side by side in workspaces, tabs and split panes — and the app shows which agent is working, which one waits for a decision and which one has finished. Version **1.2.0** was released on 5 December 2026 for macOS 12 or newer, Windows 10 or 11 and Linux, with installers at **[agent.skribly.pl](https://agent.skribly.pl)** (or `curl -fsSL https://agent.skribly.pl/install.sh | bash`). It is open source under the MIT licence at **[github.com/skribly/agent](https://github.com/skribly/agent)**, needs no account and sends no telemetry. 13 coding agents and your own commands are supported, and 1.2.0 adds extensions an agent builds from a wish you describe, under the app's guard and with your review at the end.
 
 - Agent states read from the live screen, notifications, sessions restored after a restart and one history of past sessions across agents
 - Tasks from Skribly Tracker, Jira, Redmine, GitHub, GitLab and Linear — start one and an agent gets the branch, the task file and the prompt
@@ -55,21 +55,21 @@ A **desktop app for AI coding agents** on macOS, Windows and Linux. Claude Code,
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="/img/skribly/skills-mark-dark.svg"><img src="/img/skribly/skills-mark-light.svg" width="28" align="center" alt=""></picture> agent-skills
 
-A library of **38 portable skills** — task workflow, commits, reviews, backend and end-to-end tests, PageSpeed, security and WCAG audits, migrations, Docker, CI, decision records and more — with **one installer for seven coding agents** (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot, Devin). Each skill carries the fields of the open Agent Skills specification. The current version is 0.3.0.
+A library of **58 portable skills** — task workflow, commits, reviews, backend and end-to-end tests, PageSpeed, security and WCAG audits, migrations, Docker, CI, decision records and more — with **one installer for 15 coding agents**, among them Claude Code, Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot and Antigravity. Each skill carries the fields of the open Agent Skills specification. The current version is **0.4.0** (5 December 2026), open source under the MIT licence at **[github.com/skribly/agent-skills](https://github.com/skribly/agent-skills)**, with the catalogue at **[skills.skribly.pl](https://skills.skribly.pl)**. Install it with `npx github:skribly/agent-skills init`, or as a plugin for Claude Code, Codex and Gemini CLI.
 
 - **Adapts to each project** through a project profile
 - **Learns:** confirmed lessons are kept per project
 - **Cheap on tokens:** tool output is condensed before an agent reads it — a 455 KB Lighthouse report becomes 754 bytes
 - **Safe by default:** a risky step waits for your OK, and commits carry no AI trailers
-- **Works anywhere:** it works in any repository; for now it is available to our team only
+- **Works anywhere:** it works in any repository, with no account and no npm package
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="/img/skribly/core-mark-dark.svg"><img src="/img/skribly/core-mark-light.svg" width="28" align="center" alt=""></picture> Skribly Core
 
-The **shared contracts** of the family and the **server kit** the apps are built on, written in TypeScript. The contracts are the Tracker API schemas and client, webhook signing and verification, a catalogue of events in the CloudEvents format and an app registry. The server kit gives each app database access that keeps every organisation's data apart, events, the HTTP layer, an MCP layer, seeds and test helpers; Skribly Tracker already runs on it. An independent review of the server kit in November 2026 found 19 problems, and all 19 are closed. Version 0.3.0 is out inside the project; Core is in development and not published as a package.
+The **shared contracts** of the family and the **server kit** the apps are built on, written in TypeScript. The contracts are the Tracker API schemas and client, webhook signing and verification, a catalogue of events in the CloudEvents format and an app registry. The server kit gives each app database access that keeps every organisation's data apart, events, the HTTP layer, an MCP layer, seeds and test helpers; Skribly Tracker already runs on it. An independent review of the server kit in November 2026 found 19 problems, and all 19 are closed. Version 0.3.0 is released inside the project and is not published as a package; the server kit for new apps is in development.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="/img/skribly/ui-mark-dark.svg"><img src="/img/skribly/ui-mark-light.svg" width="28" align="center" alt=""></picture> Skribly UI
 
-The **design system**: design tokens, plain CSS classes that work on any page, 250 React components in 22 groups built on React Aria, the app shell the apps are laid out with, and the Astro site kit behind skribly.pl, docs.skribly.pl and ui.skribly.pl. It has light, dark and high-contrast themes and a brand section with the marks of the family, and it is built to WCAG 2.2 AA as a target. The live gallery is at **[ui.skribly.pl](https://ui.skribly.pl)**.
+The **design system**: design tokens, plain CSS classes that work on any page, 275 React components in 26 groups built on React Aria, the app shell the apps are laid out with, and the Astro site kit behind skribly.pl, docs.skribly.pl and ui.skribly.pl. It has light, dark and high-contrast themes and a brand section with the marks of the family, and it is built to WCAG 2.2 AA as a target. The current version is 0.3.0, and the live gallery is at **[ui.skribly.pl](https://ui.skribly.pl)**.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="/img/skribly/docs-mark-dark.svg"><img src="/img/skribly/docs-mark-light.svg" width="28" align="center" alt=""></picture> Skribly Docs
 
@@ -85,8 +85,9 @@ The sites of the family share one header, one page layout and one accessibility 
 
 | Address | What is there |
 | --- | --- |
-| [skribly.pl](https://skribly.pl) | The home of the project; the downloads lead to agent.skribly.pl |
-| [agent.skribly.pl](https://agent.skribly.pl) | The site of Skribly Agent; the downloads are in progress |
+| [skribly.pl](https://skribly.pl) | The home of the ecosystem; the downloads lead to agent.skribly.pl |
+| [agent.skribly.pl](https://agent.skribly.pl) | The site of Skribly Agent, with the installers of version 1.2.0 |
+| [skills.skribly.pl](https://skills.skribly.pl) | The agent-skills catalogue: all 58 skills, with filters |
 | [docs.skribly.pl](https://docs.skribly.pl) | Documentation in English and Polish |
 | [ui.skribly.pl](https://ui.skribly.pl) | The Skribly UI gallery and the brand marks |
 | [newsletter.skribly.pl](https://newsletter.skribly.pl) | A daily AI digest for developers, in Polish or English |
@@ -95,27 +96,28 @@ The sites of the family share one header, one page layout and one accessibility 
 | [trust.skribly.pl](https://trust.skribly.pl) | Security reports, personal data, accessibility and licences |
 | [tools.skribly.pl](https://tools.skribly.pl) | The tools that are live today, each with its status |
 | [dc.skribly.pl](https://dc.skribly.pl) | Forwards to the Skribly Discord server |
+| [github.com/skribly](https://github.com/skribly) | The open-source code of Skribly Agent and agent-skills |
 
 ## What is being added
 
-These pieces are in development. Their addresses on skribly.pl (tracker, id, hub, api, time and feedback) show a placeholder page until each piece is ready.
+These pieces are in development. Their first pages are online: [tracker](https://tracker.skribly.pl), [id](https://id.skribly.pl) and [hub](https://hub.skribly.pl) open with a sign-in, [api](https://api.skribly.pl) answers with its manifest and [feedback](https://feedback.skribly.pl) shows its plan. Each one opens to everyone when it is ready.
 
-- **Skribly ID** — one sign-in for the Skribly apps: an OpenID Provider with organisations and scoped tokens. Accounts, organisations and roles already run; the sign-in pages and the tokens are next.
-- **Skribly API** — one address for the REST APIs of the apps, and later the gateway to their MCP servers.
-- **Skribly Hub** — a local, read-only console that shows the state of every repository of the project: versions, decisions and checks.
-- **Skribly Time** and **Skribly Feedback** — two more pieces with a reserved address; nothing to try yet.
+- **Skribly ID** — one sign-in for the Skribly apps: OpenID with passkeys, organisations and scoped tokens.
+- **Skribly API** — the public API host of the ecosystem, one address for the REST APIs of the apps, and later the gateway to their MCP servers.
+- **Skribly Hub** — the console of the platform: every app and repository with its version and its checks.
+- **Skribly Feedback** — the public roadmap of Skribly, where people vote on ideas linked to Tracker issues; its plan is written.
 - **App and site templates** — the starting point of every new Skribly app (Next.js on the server kit of Skribly Core) and every new site (Astro on the site kit of Skribly UI).
 
 ## How they fit together
 
 <p align="center">
-  <img src="/img/skribly/ecosystem.svg" width="100%" alt="The Skribly project: three apps in development (Skribly Tracker on Node.js, Skribly Agent and agent-skills), the shared pieces (Skribly Core with the server kit, Skribly UI, Skribly Docs and the templates), the pieces being added (Skribly ID, Skribly API, Skribly Hub, Skribly Time and Skribly Feedback), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the ten public addresses with the newsletter, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko">
+  <img src="/img/skribly/ecosystem.svg" width="100%" alt="The Skribly project: three apps (Skribly Agent 1.2.0 and agent-skills 0.4.0, both released and open source, and Skribly Tracker on Node.js in development), the shared pieces (Skribly Core 0.3.0 with the server kit, Skribly UI, Skribly Docs and the templates), the pieces being added (Skribly ID, Skribly API, Skribly Hub and Skribly Feedback), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the twelve public addresses, skills.skribly.pl and the public GitHub organisation included, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko">
 </p>
 
-A task comes from **Skribly Tracker** or another tracker such as Jira, Redmine or GitHub. **Skribly Agent** turns it into a branch, a task file and an agent session; the agents work with **agent-skills** for tests, audits, documentation and clean commits, and a person reviews the change before it is committed. **Skribly Core** holds the shared contracts and the server kit the Tracker runs on, **Skribly UI** the look of the apps and the sites, and **Skribly Docs** the explanations, and **Skribly Newsletter** brings a daily AI digest to your inbox. **Skribly ID** will give the apps one sign-in, and **Skribly API** one address for their APIs.
+A task comes from **Skribly Tracker** or another tracker such as Jira, Redmine or GitHub. **Skribly Agent** turns it into a branch, a task file and an agent session; the agents work with **agent-skills** for tests, audits, documentation and clean commits, and a person reviews the change before it is committed. **Skribly Core** holds the shared contracts and the server kit the Tracker runs on, **Skribly UI** the look of the apps and the sites, and **Skribly Docs** the explanations, and **Skribly Newsletter** brings a daily AI digest to your inbox. **Skribly ID** gives the apps one sign-in, **Skribly API** one address for their APIs and **Skribly Hub** one console for all of them; all three are in development.
 
 ## Status
 
-The website **[skribly.pl](https://skribly.pl)**, the site of the Agent **[agent.skribly.pl](https://agent.skribly.pl)**, the documentation **[docs.skribly.pl](https://docs.skribly.pl)**, the design system **[ui.skribly.pl](https://ui.skribly.pl)**, the newsletter **[newsletter.skribly.pl](https://newsletter.skribly.pl)** and the sites listed above are public. Everything else is in development: Skribly Tracker is not deployed, the downloads of Skribly Agent are in progress, and the pieces being added show a placeholder page. The repositories are private while we build. Questions go to **contact@dawidolko.pl**.
+Released: **Skribly Agent 1.2.0** and **agent-skills 0.4.0**, both open source under the MIT licence, and Skribly Core 0.3.0 and Skribly UI 0.3.0 inside the project. The website **[skribly.pl](https://skribly.pl)**, the site of the Agent **[agent.skribly.pl](https://agent.skribly.pl)**, the skills catalogue **[skills.skribly.pl](https://skills.skribly.pl)**, the documentation **[docs.skribly.pl](https://docs.skribly.pl)**, the design system **[ui.skribly.pl](https://ui.skribly.pl)**, the newsletter **[newsletter.skribly.pl](https://newsletter.skribly.pl)** and the sites listed above are public. In development: Skribly Tracker on Node.js, Skribly ID, Skribly API, Skribly Hub, Skribly Feedback, the MCP gateway and the templates; their repositories stay private until each part is ready. Questions go to **contact@dawidolko.pl**.
 
 <p align="center"><a href="/">← Back to the profile</a></p>
