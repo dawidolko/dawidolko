@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2170" viewBox="0 0 1200 2170" role="img" aria-label="The Skribly project: three apps (Skribly Agent 1.2.0 and agent-skills 0.4.0, both released and open source, and Skribly Tracker on Node.js in development), the shared pieces (Skribly Core 0.3.0 with the server kit, Skribly UI, Skribly Docs and the templates), the pieces being added (Skribly ID, Skribly API, Skribly Hub and Skribly Feedback), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the twelve public addresses, skills.skribly.pl and the public GitHub organisation included, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2170" viewBox="0 0 1200 2170" role="img" aria-label="The Skribly project: three apps (Skribly Agent 1.2.0 and agent-skills 0.4.0, both released and open source, and Skribly Tracker on Node.js, live since December 2026), the shared pieces (Skribly Core 0.3.0 with the server kit, Skribly UI, Skribly Docs and the templates), the pieces added in December 2026 (Skribly ID, Skribly API and Skribly Hub live, Skribly Feedback in development), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the twelve public addresses, skills.skribly.pl and the public GitHub organisation included, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset=".6" stop-color="#10131A"/><stop offset="1" stop-color="#20160A"/></linearGradient>
 <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F5B653" stop-opacity=".25"/><stop offset="1" stop-color="#F5B653" stop-opacity="0"/></radialGradient>
@@ -19,8 +19,8 @@
 <rect x="40.0" y="234" width="346.7" height="352" rx="18" fill="#161B22" stroke="#38BDF8" stroke-opacity=".7" stroke-width="1.5"/>
 <rect x="64.0" y="258" width="64" height="64" rx="15" fill="#0D1117" stroke="#38BDF8" stroke-opacity=".45"/>
 <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjMgMyA1OCA2MS41IiB3aWR0aD0iMjMyIiBoZWlnaHQ9IjI0NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTa3JpYmx5IFRyYWNrZXIiPjxyZWN0IHg9IjEzIiB5PSIxMyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iMi41IiBmaWxsPSIjMzhiZGY4Ii8+PG1hc2sgaWQ9InNrLWN1dC10cmFja2VyIiBtYXNrVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4PSIwIiB5PSIwIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik00MC40IDIzLjZsMi44IDIuOCA0LjgtNS40IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L21hc2s+PHJlY3QgeD0iMzciIHk9IjEzIiB3aWR0aD0iMTQiIGhlaWdodD0iMjAiIHJ4PSIyIiBmaWxsPSIjZWNlZGYwIiBtYXNrPSJ1cmwoI3NrLWN1dC10cmFja2VyKSIvPjxyZWN0IHg9IjEzIiB5PSIzNyIgd2lkdGg9IjM4IiBoZWlnaHQ9IjcuNSIgcng9IjIiIGZpbGw9IiNlY2VkZjAiLz48cmVjdCB4PSIxMyIgeT0iNDgiIHdpZHRoPSIxOSIgaGVpZ2h0PSI2IiByeD0iMiIgZmlsbD0iI2VjZWRmMCIvPjxjaXJjbGUgY3g9IjM4LjUiIGN5PSI1MSIgcj0iMyIgZmlsbD0iIzM4YmRmOCIvPjxjaXJjbGUgY3g9IjQ3LjUiIGN5PSI1MSIgcj0iMyIgZmlsbD0iIzM4YmRmOCIgb3BhY2l0eT0iMC41NSIvPjwvc3ZnPg==" x="71.0" y="265.0" width="50" height="50"/>
-<rect x="220.3" y="258" width="146.4" height="26" rx="13" fill="#0D1117" stroke="#F5B653" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="293.5" y="276" class="c" text-anchor="middle" fill="#F5B653">IN DEVELOPMENT</text>
+<rect x="220.3" y="258" width="146.4" height="26" rx="13" fill="#0D1117" stroke="#3FB950" stroke-opacity=".8" stroke-width="1.5"/>
+<text x="293.5" y="276" class="c" text-anchor="middle" fill="#3FB950">LIVE 12.2026</text>
 <text x="64.0" y="362" class="t">Skribly Tracker</text>
 <text x="64.0" y="392" class="s" fill="#38BDF8">Node.js · TypeScript · PostgreSQL</text>
 <circle cx="70.0" cy="430" r="3" fill="#38BDF8"/>
@@ -159,19 +159,19 @@
 <text x="655.0" y="1290" class="b">Every check passes from the first day</text>
 <circle cx="642.0" cy="1313" r="3" fill="#94A3B8"/>
 <text x="655.0" y="1319" class="b">Shared checks and git hooks built in</text>
-<text x="40" y="1398" class="k">BEING ADDED</text>
+<text x="40" y="1398" class="k">ADDED IN DECEMBER 2026</text>
 <rect x="40" y="1418" width="1120" height="252" rx="18" fill="#12161D" stroke="#F5B653" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="8 6"/>
-<rect x="847.4" y="1438" width="292.6" height="26" rx="13" fill="#0D1117" stroke="#F5B653" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="993.7" y="1456" class="c" text-anchor="middle" fill="#F5B653">IN DEVELOPMENT · FIRST PAGES LIVE</text>
-<rect x="64.0" y="1472" width="6" height="74" rx="3" fill="#F5B653" fill-opacity=".8"/>
+<rect x="808.0" y="1438" width="332.0" height="26" rx="13" fill="#0D1117" stroke="#F5B653" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="974.0" y="1456" class="c" text-anchor="middle" fill="#F5B653">LIVE 12.2026 · FEEDBACK IN DEVELOPMENT</text>
+<rect x="64.0" y="1472" width="6" height="74" rx="3" fill="#3FB950" fill-opacity=".8"/>
 <text x="86.0" y="1494" class="w">Skribly ID</text>
 <text x="86.0" y="1521" class="b">One sign-in for the Skribly apps:</text>
 <text x="86.0" y="1545" class="b">organisations, roles, scoped tokens</text>
-<rect x="620.0" y="1472" width="6" height="74" rx="3" fill="#F5B653" fill-opacity=".8"/>
+<rect x="620.0" y="1472" width="6" height="74" rx="3" fill="#3FB950" fill-opacity=".8"/>
 <text x="642.0" y="1494" class="w">Skribly API</text>
 <text x="642.0" y="1521" class="b">One address for the REST APIs</text>
 <text x="642.0" y="1545" class="b">of the apps, later the MCP gateway</text>
-<rect x="64.0" y="1564" width="6" height="74" rx="3" fill="#F5B653" fill-opacity=".8"/>
+<rect x="64.0" y="1564" width="6" height="74" rx="3" fill="#3FB950" fill-opacity=".8"/>
 <text x="86.0" y="1586" class="w">Skribly Hub</text>
 <text x="86.0" y="1613" class="b">The console of the platform: every</text>
 <text x="86.0" y="1637" class="b">app and repository with its checks</text>
