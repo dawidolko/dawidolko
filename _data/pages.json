@@ -213,6 +213,10 @@
    [
     "<img src=\"https://capsule-render.vercel.app/api?type=waving&amp;color=0:E9002B,55:9B1C1C,100:0D1117&amp;height=130&amp;section=footer\" width=\"100%\" alt=\"\" />",
     "<img loading=\"lazy\" decoding=\"async\" style=\"width: 100%; aspect-ratio: 854 / 120\" src=\"/assets/site/api-98df9073.svg\" alt=\"\" />"
+   ],
+   [
+    "<a href=\"skribly.md\">",
+    "<a href=\"/skribly/\">"
    ]
   ]
  },
