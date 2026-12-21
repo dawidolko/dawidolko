@@ -1,23 +1,23 @@
 /*
  * Support block (GitHub Sponsors, Buy Coffee) and the Install app button
  * under the page content, plus the Support entry in the top bar, in the
- * dark Midnight theme colours of the profile site.
+ * night colours of the profile site.
  */
 .sk-support {
-  --sk-fg: #f0e7d5;
-  --sk-muted: #c4c4c4;
-  --sk-bg: #2e2e2e;
-  --sk-bg-hover: #3a3a3a;
+  --sk-fg: #eef4f5;
+  --sk-muted: #b3c1c8;
+  --sk-bg: #173646;
+  --sk-bg-hover: #20475b;
   --sk-border: rgba(255, 255, 255, 0.38);
-  --sk-accent: #ffcc00;
-  --sk-focus: #ffcc00;
+  --sk-accent: #ffdf3d;
+  --sk-focus: #ffdf3d;
   --sk-radius: 2px;
 }
 
 .site-foot {
   margin: 0 0 40px;
   padding-top: 24px;
-  border-top: 1px solid #434343;
+  border-top: 1px solid #3b5664;
 }
 
 .site-foot .sk-support {

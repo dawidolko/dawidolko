@@ -52,7 +52,7 @@
   .wrapper section table th,
   .wrapper section table td {
     padding: 0.5em 0.8em;
-    border: 1px solid #444;
+    border: 1px solid #3b5664;
     vertical-align: middle;
   }
 
@@ -60,6 +60,16 @@
   .wrapper section table img {
     max-width: none;
     vertical-align: middle;
+  }
+
+  /* Screenshots of the selected work fill their half of the grid. */
+  .wrapper section td[width="50%"] img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .wrapper section td[valign="top"] {
+    vertical-align: top;
   }
 
   /* The project cards are an HTML table; let the two columns share the width
@@ -72,6 +82,7 @@
   /* `details` gives the long catalogue a disclosure control. Style the summary
      so it reads as an affordance rather than as body text. */
   .wrapper section details > summary {
+    display: list-item;
     cursor: pointer;
     padding: 0.6em 0;
     font-size: 1.05em;

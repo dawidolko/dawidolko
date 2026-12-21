@@ -6,7 +6,7 @@ permalink: /skribly/
 ---
 
 <p align="center">
-  <img src="/img/skribly/skribly-logo-lockup.svg" alt="Skribly" width="320">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="/img/skribly/skribly-logo-lockup-dark.svg"><img src="/img/skribly/skribly-logo-lockup.svg" alt="Skribly" width="320"></picture>
 </p>
 
 <p align="center"><strong>Ink and rubric.</strong> Tools for planning work and building software with AI agents — designed as one family.</p>

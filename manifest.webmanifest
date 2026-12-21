@@ -1,14 +1,14 @@
 {
   "id": "/",
-  "name": "dawidolko - Portfolio",
-  "short_name": "dawidolko",
+  "name": "Dawid Olko",
+  "short_name": "Dawid Olko",
   "description": "Profile of Dawid Olko, Fullstack / AI Developer: projects, stack and links.",
   "lang": "en",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#252525",
-  "theme_color": "#353535",
+  "background_color": "#0d2330",
+  "theme_color": "#0d2330",
   "icons": [
     {
       "src": "/icon-192.png",

@@ -1,7 +1,11 @@
 /*
- * Writes the project list in README.md from data/projects.json, with live star counts and each project's logo
- * from img/project-logos/<slug>.svg or .png, followed by the support line (GitHub Sponsors and Buy Coffee badges).
+ * Writes the generated parts of README.md: the selected work between the work markers (data/selected-work.json,
+ * pictures in img/work/<slug>.webp) and the full project list between the projects markers (data/projects.json,
+ * live star counts, logos in img/project-logos/<slug>.svg or .png), followed by the support line.
  * Run it with `node scripts/build-readme.mjs`; GITHUB_TOKEN is optional but avoids rate limits.
+ *
+ * The output is HTML on purpose. The same README is the home page of portfolio.dawidolko.pl, and Jekyll leaves
+ * Markdown inside <details> as plain text.
  *
  * Date rule for data/projects.json: "end" is "present" only for projects still worked on as living things
  * (the personal sites and CV). Every other project ends in the month of its last feature commit; commits that
@@ -11,13 +15,12 @@
 import { access, readFile, writeFile } from "node:fs/promises";
 
 const OWNER = "dawidolko";
-const START = "<!-- projects:start -->";
-const END = "<!-- projects:end -->";
-
 const groups = JSON.parse(await readFile("data/projects.json", "utf8"));
-const readme = await readFile("README.md", "utf8");
+const selected = JSON.parse(await readFile("data/selected-work.json", "utf8"));
 const headers = { Accept: "application/vnd.github+json" };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+
+const escape = (text) => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll('"', "&quot;");
 
 async function stars(repo) {
   const response = await fetch(`https://api.github.com/repos/${OWNER}/${repo}`, { headers });
@@ -30,9 +33,15 @@ function period(project) {
   return project.start === project.end ? project.start : `${project.start} – ${project.end}`;
 }
 
-function tooltip(project) {
+function title(project) {
   const shows = project.shows.length ? ` Shows: ${project.shows.join(", ")}.` : "";
-  return `${project.title}, ${period(project)}. ${project.summary}.${shows}`.replaceAll('"', "'").replaceAll("|", "/");
+  const tip = `${project.title}, ${period(project)}. ${project.summary}.${shows}`;
+  return `<a href="https://dawidolko.pl/projects/${project.slug}/" title="${escape(tip)}"><b>${escape(project.title)}</b></a>`;
+}
+
+function links(project) {
+  const code = `<a href="https://github.com/${OWNER}/${project.repo}">Code</a>`;
+  return project.live ? `<a href="${project.live}">Live</a> · ${code}` : code;
 }
 
 async function logo(project) {
@@ -46,13 +55,35 @@ async function logo(project) {
   return "";
 }
 
-function row(project, count, icon) {
-  const links = [`[ⓘ Details](https://dawidolko.pl/projects/${project.slug}/ "${tooltip(project)}")`];
-  links.push(`[Code](https://github.com/${OWNER}/${project.repo})`);
-  if (project.live) links.push(`[Live](${project.live})`);
-  const star = count > 0 ? ` ⭐ ${count}` : "";
-  return `| ${icon}**${project.title}**${star} | ${period(project)} | ${project.summary} | ${project.stack.join(", ")} | ${links.join(" · ")} |`;
+function row({ project, count, icon }) {
+  const star = count > 0 ? ` <sub>★ ${count}</sub>` : "";
+  return [
+    "  <tr>",
+    `    <td>${icon}${title(project)}${star}<br><sub>${period(project)}</sub></td>`,
+    `    <td>${escape(project.summary)}<br><sub>${escape(project.stack.join(", "))}</sub></td>`,
+    `    <td>${links(project)}</td>`,
+    "  </tr>",
+  ].join("\n");
 }
+
+function card({ slug, text }) {
+  const project = groups.flatMap((group) => group.projects).find((item) => item.slug === slug);
+  if (!project) throw new Error(`selected-work.json: no project "${slug}" in projects.json`);
+  return [
+    '    <td width="50%" valign="top">',
+    `      <a href="${project.live || `https://github.com/${OWNER}/${project.repo}`}"><img src="img/work/${slug}.webp" width="440" alt="${escape(project.title)}, the first screen"></a><br>`,
+    `      ${title(project)}<br>`,
+    `      ${escape(text)}<br>`,
+    `      ${links(project)}`,
+    "    </td>",
+  ].join("\n");
+}
+
+const work = ["<table>"];
+for (let i = 0; i < selected.length; i += 2) {
+  work.push("  <tr>", ...selected.slice(i, i + 2).map(card), "  </tr>");
+}
+work.push("</table>");
 
 const sections = [];
 for (const group of groups) {
@@ -61,21 +92,28 @@ for (const group of groups) {
   );
   rows.sort((a, b) => b.count - a.count);
   sections.push(
-    `### ${group.category}\n\n| Project | When | What it is | Stack | Links |\n| --- | --- | --- | --- | --- |\n` +
-      rows.map(({ project, count, icon }) => row(project, count, icon)).join("\n"),
+    [
+      "<details>",
+      `<summary><b>${escape(group.category)}</b> (${rows.length})</summary>`,
+      "<table>",
+      '  <tr><th align="left" width="32%">Project</th><th align="left">What it is</th><th align="left" width="16%">Links</th></tr>',
+      ...rows.map(row),
+      "</table>",
+      "</details>",
+    ].join("\n"),
   );
 }
+sections.push(
+  "Like my projects? You can support their development with [GitHub Sponsors](https://github.com/sponsors/dawidolko), " +
+    "monthly or one-time, or with [Buy Coffee](https://buycoffee.to/dawidolko), a one-time tip in PLN.",
+);
 
-const support = [
-  "### ❤️ Support",
-  "",
-  "Like my projects? You can support development with GitHub Sponsors (monthly or one-time) or Buy Coffee (a one-time tip in PLN).",
-  "",
-  '<a href="https://github.com/sponsors/dawidolko"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=flat&logo=githubsponsors&logoColor=white&labelColor=0D1117" alt="GitHub Sponsors" /></a>',
-  '<a href="https://buycoffee.to/dawidolko"><img src="https://img.shields.io/badge/Buy%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=white&labelColor=0D1117" alt="Buy Coffee" /></a>',
-].join("\n");
-sections.push(support);
+function fill(text, name, content) {
+  const start = `<!-- ${name}:start -->`;
+  const end = `<!-- ${name}:end -->`;
+  if (!text.includes(start) || !text.includes(end)) throw new Error(`README.md: the ${name} markers are missing`);
+  return `${text.slice(0, text.indexOf(start) + start.length)}\n\n${content}\n\n${text.slice(text.indexOf(end))}`;
+}
 
-const before = readme.slice(0, readme.indexOf(START) + START.length);
-const after = readme.slice(readme.indexOf(END));
-await writeFile("README.md", `${before}\n\n${sections.join("\n\n")}\n\n${after}`);
+const readme = await readFile("README.md", "utf8");
+await writeFile("README.md", fill(fill(readme, "work", work.join("\n")), "projects", sections.join("\n\n")));

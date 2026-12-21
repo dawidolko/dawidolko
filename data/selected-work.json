@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "frontend-skills",
+    "text": "Free, open-source front-end skills for 17 AI coding agents. The audit checks 275 sourced rules and gives the line and the fix."
+  },
+  {
+    "slug": "zbudujkompa",
+    "text": "A guide to building a PC in Polish and English, with a compatibility checker and a power supply calculator."
+  },
+  {
+    "slug": "neobank",
+    "text": "A retail bank on a real double-entry ledger: accounts, transfers, transaction history and an admin panel."
+  },
+  {
+    "slug": "cvforge",
+    "text": "A CV builder in the browser. The A4 print looks exactly like the preview, and a separate tab reviews it for ATS."
+  },
+  {
+    "slug": "reelcut",
+    "text": "A video editor in a browser tab: cut, crop, correct picture and sound, render. Nothing is uploaded."
+  },
+  {
+    "slug": "ezscout",
+    "text": "A product site for football scouting, with a sample report card, four packages and an enquiry form."
+  }
+]
