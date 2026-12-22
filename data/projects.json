@@ -161,6 +161,21 @@
           "Components",
           "Platforms"
         ]
+      },
+      {
+        "repo": "Obwodnik",
+        "title": "Obwodnik",
+        "summary": "Wire home circuits on the screen and see what happens",
+        "stack": [
+          "Astro",
+          "TypeScript"
+        ],
+        "live": "https://dawidolko.github.io/Obwodnik/",
+        "slug": "obwodnik",
+        "details": false,
+        "start": "Dec 2026",
+        "end": "Dec 2026",
+        "shows": []
       }
     ]
   },
@@ -1099,6 +1114,26 @@
           "A PIN gate with card selection",
           "Four operations, each its own window"
         ]
+      }
+    ]
+  },
+  {
+    "category": "Games",
+    "projects": [
+      {
+        "repo": "Kamionka-Game-Flutter",
+        "title": "Kamionka",
+        "summary": "A farm and quarry game: dig stone, build, visit and compete",
+        "stack": [
+          "Dart",
+          "Flutter"
+        ],
+        "live": "https://dawidolko.github.io/Kamionka-Game-Flutter/",
+        "slug": "kamionka",
+        "details": false,
+        "start": "Dec 2026",
+        "end": "Dec 2026",
+        "shows": []
       }
     ]
   },

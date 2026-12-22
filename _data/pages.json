@@ -7,20 +7,28 @@
   "levels": [],
   "swaps": [
    [
+    "<img src=\"https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:9B1C1C,100:E9002B&amp;height=230&amp;section=header&amp;text=Dawid%20Olko&amp;fontSize=54&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;animation=fadeIn&amp;desc=Fullstack%20%2F%20AI%20Developer%20%7C%20MSc%20Computer%20Science%20%7C%20Rzesz%C3%B3w%2C%20Poland&amp;descSize=17&amp;descAlignY=57&amp;descAlign=50\" width=\"100%\" alt=\"Dawid Olko — Fullstack / AI Developer\" />",
+    "<img fetchpriority=\"high\" style=\"width: 100%; aspect-ratio: 854 / 120\" src=\"/assets/site/api-31d41004.svg\" alt=\"Dawid Olko — Fullstack / AI Developer\" />"
+   ],
+   [
     "media=\"(prefers-color-scheme: dark)\"",
     "media=\"all\""
    ],
    [
-    "<img src=\"img/work/",
-    "<img loading=\"lazy\" decoding=\"async\" src=\"img/work/"
-   ],
-   [
-    "<img src=\"img/stack/",
-    "<img loading=\"lazy\" decoding=\"async\" src=\"img/stack/"
-   ],
-   [
     "<img src=\"img/project-logos/",
     "<img loading=\"lazy\" decoding=\"async\" src=\"img/project-logos/"
+   ],
+   [
+    "<img src=\"https://img.shields.io/",
+    "<img loading=\"lazy\" decoding=\"async\" src=\"https://img.shields.io/"
+   ],
+   [
+    "<img src=\"https://skillicons.dev/",
+    "<img loading=\"lazy\" decoding=\"async\" src=\"https://skillicons.dev/"
+   ],
+   [
+    "<img src=\"https://raw.githubusercontent.com/",
+    "<img loading=\"lazy\" decoding=\"async\" src=\"https://raw.githubusercontent.com/"
    ]
   ]
  },
@@ -53,8 +61,8 @@
     "<img loading=\"lazy\" decoding=\"async\" src=\"/assets/site/img-skribly-agent-workflow-agents-jpg-5a97abf3.webp\" width=\"900\" alt=\"Skribly Agent — agents in split panes\" />"
    ],
    [
-    "<img src=\"/img/skribly/ecosystem.svg\" width=\"100%\" alt=\"The Skribly project: three apps (Skribly Agent 1.2.0 and agent-skills 0.4.0, both released and open source, and Skribly Tracker on Node.js, live since December 2026), the shared pieces (Skribly Core 0.3.0 with the server kit, Skribly UI, Skribly Docs and the templates), the pieces added in December 2026 (Skribly ID, Skribly API and Skribly Hub live, Skribly Feedback in development), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the twelve public addresses, skills.skribly.pl and the public GitHub organisation included, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko\" />",
-    "<img loading=\"lazy\" decoding=\"async\" style=\"width: 100%; aspect-ratio: 1200 / 2170\" src=\"/img/skribly/ecosystem.svg\" alt=\"The Skribly project: three apps (Skribly Agent 1.2.0 and agent-skills 0.4.0, both released and open source, and Skribly Tracker on Node.js, live since December 2026), the shared pieces (Skribly Core 0.3.0 with the server kit, Skribly UI, Skribly Docs and the templates), the pieces added in December 2026 (Skribly ID, Skribly API and Skribly Hub live, Skribly Feedback in development), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the twelve public addresses, skills.skribly.pl and the public GitHub organisation included, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko\" />"
+    "<img src=\"/img/skribly/ecosystem.svg\" width=\"100%\" alt=\"The Skribly project: three apps (Skribly Agent 1.2.0 and agent-skills 0.5.0, both released and open source, and Skribly Tracker on Node.js, live since December 2026), the shared pieces (Skribly Core 0.3.0 with the server kit, Skribly UI, Skribly Docs and the templates), the pieces added in December 2026 (Skribly ID, Skribly API and Skribly Hub live, Skribly Feedback in development), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the twelve public addresses, skills.skribly.pl and the public GitHub organisation included, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko\" />",
+    "<img loading=\"lazy\" decoding=\"async\" style=\"width: 100%; aspect-ratio: 1200 / 2170\" src=\"/img/skribly/ecosystem.svg\" alt=\"The Skribly project: three apps (Skribly Agent 1.2.0 and agent-skills 0.5.0, both released and open source, and Skribly Tracker on Node.js, live since December 2026), the shared pieces (Skribly Core 0.3.0 with the server kit, Skribly UI, Skribly Docs and the templates), the pieces added in December 2026 (Skribly ID, Skribly API and Skribly Hub live, Skribly Feedback in development), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the twelve public addresses, skills.skribly.pl and the public GitHub organisation included, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko\" />"
    ],
    [
     "media=\"(prefers-color-scheme: dark)\"",

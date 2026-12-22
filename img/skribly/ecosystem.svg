@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2170" viewBox="0 0 1200 2170" role="img" aria-label="The Skribly project: three apps (Skribly Agent 1.2.0 and agent-skills 0.4.0, both released and open source, and Skribly Tracker on Node.js, live since December 2026), the shared pieces (Skribly Core 0.3.0 with the server kit, Skribly UI, Skribly Docs and the templates), the pieces added in December 2026 (Skribly ID, Skribly API and Skribly Hub live, Skribly Feedback in development), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the twelve public addresses, skills.skribly.pl and the public GitHub organisation included, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2170" viewBox="0 0 1200 2170" role="img" aria-label="The Skribly project: three apps (Skribly Agent 1.2.0 and agent-skills 0.5.0, both released and open source, and Skribly Tracker on Node.js, live since December 2026), the shared pieces (Skribly Core 0.3.0 with the server kit, Skribly UI, Skribly Docs and the templates), the pieces added in December 2026 (Skribly ID, Skribly API and Skribly Hub live, Skribly Feedback in development), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the twelve public addresses, skills.skribly.pl and the public GitHub organisation included, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset=".6" stop-color="#10131A"/><stop offset="1" stop-color="#20160A"/></linearGradient>
 <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F5B653" stop-opacity=".25"/><stop offset="1" stop-color="#F5B653" stop-opacity="0"/></radialGradient>
@@ -26,7 +26,7 @@
 <circle cx="70.0" cy="430" r="3" fill="#38BDF8"/>
 <text x="83.0" y="436" class="b">Projects, issues, Kanban boards</text>
 <circle cx="70.0" cy="463" r="3" fill="#38BDF8"/>
-<text x="83.0" y="469" class="b">REST API with 55 operations</text>
+<text x="83.0" y="469" class="b">REST API with 80 operations</text>
 <circle cx="70.0" cy="496" r="3" fill="#38BDF8"/>
 <text x="83.0" y="502" class="b">Checked against Core's schemas</text>
 <circle cx="70.0" cy="529" r="3" fill="#38BDF8"/>
@@ -54,11 +54,11 @@
 <rect x="837.3" y="258" width="64" height="64" rx="15" fill="#0D1117" stroke="#A78BFA" stroke-opacity=".45"/>
 <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjMgMyA1OCA2MS41IiB3aWR0aD0iMjMyIiBoZWlnaHQ9IjI0NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJhZ2VudC1za2lsbHMiPjxyZWN0IHg9IjEzIiB5PSIxMyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iMi41IiBmaWxsPSIjYTc4YmZhIi8+PG1hc2sgaWQ9InNrLWN1dC1za2lsbHMiIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHg9IjAiIHk9IjAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTQ0IDE4LjZ2OC44TTM5LjYgMjNoOC44IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L21hc2s+PHJlY3QgeD0iMzciIHk9IjEzIiB3aWR0aD0iMTQiIGhlaWdodD0iMjAiIHJ4PSIyIiBmaWxsPSIjZWNlZGYwIiBtYXNrPSJ1cmwoI3NrLWN1dC1za2lsbHMpIi8+PHJlY3QgeD0iMTMiIHk9IjM3IiB3aWR0aD0iMzgiIGhlaWdodD0iNy41IiByeD0iMiIgZmlsbD0iI2VjZWRmMCIvPjxyZWN0IHg9IjEzIiB5PSI0OCIgd2lkdGg9IjE5IiBoZWlnaHQ9IjYiIHJ4PSIyIiBmaWxsPSIjZWNlZGYwIi8+PGNpcmNsZSBjeD0iMzguNSIgY3k9IjUxIiByPSIzIiBmaWxsPSIjYTc4YmZhIi8+PGNpcmNsZSBjeD0iNDcuNSIgY3k9IjUxIiByPSIzIiBmaWxsPSIjYTc4YmZhIiBvcGFjaXR5PSIwLjU1Ii8+PC9zdmc+" x="844.3" y="265.0" width="50" height="50"/>
 <rect x="993.6" y="258" width="146.4" height="26" rx="13" fill="#0D1117" stroke="#3FB950" stroke-opacity=".8" stroke-width="1.5"/>
-<text x="1066.8" y="276" class="c" text-anchor="middle" fill="#3FB950">RELEASED 0.4.0</text>
+<text x="1066.8" y="276" class="c" text-anchor="middle" fill="#3FB950">RELEASED 0.5.0</text>
 <text x="837.3" y="362" class="t">agent-skills</text>
 <text x="837.3" y="392" class="s" fill="#A78BFA">Skills for any repository</text>
 <circle cx="843.3" cy="430" r="3" fill="#A78BFA"/>
-<text x="856.3" y="436" class="b">58 skills, 15 coding agents</text>
+<text x="856.3" y="436" class="b">60 skills, 15 coding agents</text>
 <circle cx="843.3" cy="463" r="3" fill="#A78BFA"/>
 <text x="856.3" y="469" class="b">One installer for all of them</text>
 <circle cx="843.3" cy="496" r="3" fill="#A78BFA"/>
