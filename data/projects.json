@@ -170,12 +170,15 @@
           "Astro",
           "TypeScript"
         ],
-        "live": "https://dawidolko.github.io/Obwodnik/",
+        "live": "https://obwodnik.dawidolko.pl/",
         "slug": "obwodnik",
-        "details": false,
         "start": "Dec 2026",
         "end": "Dec 2026",
-        "shows": []
+        "shows": [
+          "circuit simulation in the browser",
+          "works offline",
+          "English and Polish"
+        ]
       }
     ]
   },
@@ -1128,12 +1131,15 @@
           "Dart",
           "Flutter"
         ],
-        "live": "https://dawidolko.github.io/Kamionka-Game-Flutter/",
+        "live": "https://kamionka.dawidolko.pl/",
         "slug": "kamionka",
-        "details": false,
         "start": "Dec 2026",
         "end": "Dec 2026",
-        "shows": []
+        "shows": [
+          "game rules in pure Dart, tested",
+          "offline web app",
+          "English and Polish"
+        ]
       }
     ]
   },
