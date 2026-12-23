@@ -11,8 +11,8 @@
  * the markers "standard:start" and "standard:end" is replaced. See standard/README.md.
  */
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
-import { basename, dirname, join, resolve } from "node:path";
+import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, realpathSync, writeFileSync } from "node:fs";
+import { basename, dirname, isAbsolute, join, relative, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -57,7 +57,12 @@ const slug = (heading) =>
     .trimEnd()
     .replace(/\s/g, "-");
 
-function put(path, text) {
+export function put(dir, name, text) {
+  const path = join(dir, name);
+  let near = path;
+  while (!lstatSync(near, { throwIfNoEntry: false })) near = dirname(near);
+  const inside = relative(realpathSync(dir), realpathSync(near));
+  if (lstatSync(near).isSymbolicLink() || inside.startsWith("..") || isAbsolute(inside)) throw new Error(`${path} leads out of the checkout`);
   mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, text.endsWith("\n") ? text : `${text}\n`);
 }
@@ -356,7 +361,7 @@ function run() {
     const why = blocked(dir);
     if (action === "sync" && !why) {
       const next = files(dir);
-      for (const path of differ) put(join(dir, path), next.get(path));
+      for (const path of differ) put(dir, path, next.get(path));
     }
     const done = action === "sync" && !why;
     const rest = notes(dir);

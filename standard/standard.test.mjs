@@ -1,7 +1,10 @@
 /* Tests of the README rules in standard.mjs: names of sections, links to them, code blocks, licence, author, repeatability. */
 import assert from "node:assert/strict";
+import { mkdirSync, mkdtempSync, readFileSync, symlinkSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { test } from "node:test";
-import { headingName, licenseText, readme } from "./standard.mjs";
+import { headingName, licenseText, put, readme } from "./standard.mjs";
 
 const MIT = "MIT License\n\nCopyright (c) 2026 Dawid Olko\n";
 const SAMPLE = `# App
@@ -82,4 +85,16 @@ test("a licence that is not plain MIT of the owner keeps its words", () => {
   assert.equal(licenseText(other, "MIT License\n\nCopyright (c) 2020 Someone\n", true), other);
   const partial = "MIT © [Dawid Olko](https://dawidolko.pl) for the code. The photos keep their own licences.";
   assert.equal(licenseText(partial, MIT, true), partial);
+});
+
+test("a file is written inside the checkout and never through a link", () => {
+  const base = mkdtempSync(join(tmpdir(), "standard-"));
+  mkdirSync(join(base, "repo"));
+  mkdirSync(join(base, "other"));
+  put(join(base, "repo"), ".docs/README.md", "text");
+  assert.equal(readFileSync(join(base, "repo/.docs/README.md"), "utf8"), "text\n");
+  symlinkSync(join(base, "other"), join(base, "repo/.claude"));
+  symlinkSync(join(base, "other/new.md"), join(base, "repo/SECURITY.md"));
+  assert.throws(() => put(join(base, "repo"), ".claude/skills/a/SKILL.md", "x"), /leads out/);
+  assert.throws(() => put(join(base, "repo"), "SECURITY.md", "x"));
 });
