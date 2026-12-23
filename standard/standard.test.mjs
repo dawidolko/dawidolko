@@ -1,0 +1,85 @@
+/* Tests of the README rules in standard.mjs: names of sections, links to them, code blocks, licence, author, repeatability. */
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { headingName, licenseText, readme } from "./standard.mjs";
+
+const MIT = "MIT License\n\nCopyright (c) 2026 Dawid Olko\n";
+const SAMPLE = `# App
+
+**[Live](https://x.test)** · [Pictures](#️-screenshots) · [Start](#-getting-started)
+
+---
+
+## 🎯 Key Features
+
+- 🧭 **Map** — shows the way
+- **List** - shows the rest
+
+## 🖼️ Screenshots
+
+A picture.
+
+## 🚀 Getting Started
+
+\`\`\`bash
+## 🎯 not a heading
+---
+- **not** — a feature
+\`\`\`
+
+## 📄 License
+
+MIT © [Dawid Olko](https://dawidolko.pl) Fonts and other third-party material keep their own licences, listed in [CREDITS.md](CREDITS.md).
+
+---
+
+## 🚢 Deployment
+
+By a push.
+`;
+
+test("a heading loses its emoji and gets the common name", () => {
+  assert.equal(headingName("🎯 Key Features"), "Features");
+  assert.equal(headingName("🖼️ Screenshots"), "Screenshots");
+  assert.equal(headingName("Stack"), "Technology Stack");
+  assert.equal(headingName("🧮 The Pace Calculator"), "The Pace Calculator");
+  assert.equal(headingName("404 and other errors"), "404 and other errors");
+});
+
+test("links to sections follow their new names", () => {
+  const out = readme(SAMPLE, { license: MIT, hasCredits: true });
+  assert.match(out, /\[Pictures\]\(#screenshots\)/);
+  assert.match(out, /\[Start\]\(#getting-started\)/);
+});
+
+test("a link that was already broken by a lost emoji is mended", () => {
+  assert.match(readme("# App\n\n[Pictures](#-screenshots)\n\n## Screenshots\n\nOne.\n"), /\(#screenshots\)/);
+});
+
+test("code blocks stay as they were", () => {
+  assert.ok(readme(SAMPLE, { license: MIT }).includes("## 🎯 not a heading\n---\n- **not** — a feature\n"));
+});
+
+test("licence and author close the page, once each", () => {
+  const out = readme(SAMPLE, { license: MIT, hasCredits: true, support: "Support {title}.", title: "App" });
+  assert.deepEqual(
+    [...out.replace(/^```[\s\S]*?^```/gm, "").matchAll(/^## (.+)$/gm)].map((found) => found[1]),
+    ["Features", "Screenshots", "Getting Started", "Deployment", "Support", "License", "Author"],
+  );
+  assert.match(out, /\[MIT\]\(LICENSE\) © \[Dawid Olko\]\(https:\/\/dawidolko\.pl\)\. Fonts and other/);
+  assert.match(out, /Support App\./);
+  assert.ok(out.includes("- **Map**: shows the way\n- **List**: shows the rest"));
+});
+
+test("a second run changes nothing", () => {
+  const options = { license: MIT, hasCredits: true, support: "Support {title}.", title: "App" };
+  const once = readme(SAMPLE, options);
+  assert.equal(readme(once, options), once);
+});
+
+test("a licence that is not plain MIT of the owner keeps its words", () => {
+  const other = "MIT. Copyright (c) 2020 Someone and Copyright (c) 2024 Dawid Olko, see [LICENSE](LICENSE).";
+  assert.equal(licenseText(other, "MIT License\n\nCopyright (c) 2020 Someone\n", true), other);
+  const partial = "MIT © [Dawid Olko](https://dawidolko.pl) for the code. The photos keep their own licences.";
+  assert.equal(licenseText(partial, MIT, true), partial);
+});

@@ -23,3 +23,7 @@ kramdown:
     hellip: "..."
     mdash: "---"
     ndash: "--"
+
+# The repository standard is for reading on GitHub, not a part of the site.
+exclude:
+  - standard
