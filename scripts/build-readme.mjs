@@ -86,8 +86,8 @@ const support = [
   "",
   "<p>Like my projects? You can support development with GitHub Sponsors (monthly or one-time) or Buy Coffee (a one-time tip in PLN).</p>",
   "",
-  '<a href="https://github.com/sponsors/dawidolko"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=flat&logo=githubsponsors&logoColor=white&labelColor=0D1117" alt="GitHub Sponsors" /></a>',
-  '<a href="https://buycoffee.to/dawidolko"><img src="https://img.shields.io/badge/Buy%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=white&labelColor=0D1117" alt="Buy Coffee" /></a>',
+  '<a href="https://github.com/sponsors/dawidolko"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=flat&logo=githubsponsors&logoColor=white&labelColor=2A1602" alt="GitHub Sponsors" /></a>',
+  '<a href="https://buycoffee.to/dawidolko"><img src="https://img.shields.io/badge/Buy%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=white&labelColor=2A1602" alt="Buy Coffee" /></a>',
 ].join("\n");
 sections.push(support);
 

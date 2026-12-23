@@ -12,7 +12,7 @@ permalink: /skribly/
 <p align="center"><strong>Ink and rubric.</strong> Tools for planning work and building software with AI agents — designed as one family.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-in%20active%20development-14171D?style=for-the-badge" alt="In active development">
+  <img src="https://img.shields.io/badge/status-in%20active%20development-2A1602?style=for-the-badge" alt="In active development">
   <a href="https://www.linkedin.com/in/dawidolko/"><img src="https://img.shields.io/badge/Follow%20the%20progress-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Follow on LinkedIn"></a>
 </p>
 
@@ -111,7 +111,7 @@ These pieces are live since 12 December 2026 on the Skribly server: [id](https:/
 ## How they fit together
 
 <p align="center">
-  <img src="/img/skribly/ecosystem.svg" width="100%" alt="The Skribly project: three apps (Skribly Agent 1.2.0 and agent-skills 0.5.0, both released and open source, and Skribly Tracker on Node.js, live since December 2026), the shared pieces (Skribly Core 0.3.0 with the server kit, Skribly UI, Skribly Docs and the templates), the pieces added in December 2026 (Skribly ID, Skribly API and Skribly Hub live, Skribly Feedback in development), how a task flows from the Tracker through the Agent and agent-skills to a reviewed commit, the twelve public addresses, skills.skribly.pl and the public GitHub organisation included, and the five authors: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="/img/readme/ecosystem-dark.svg"><img src="/img/readme/ecosystem-light.svg" width="100%" alt="The Skribly ecosystem: three apps (Tracker, Agent 1.2.0 and agent-skills 0.5.0), the platform (ID, Hub, API and Feedback), the base (Core, UI, Docs and the Newsletter) and the five people who build it"></picture>
 </p>
 
 A task comes from **Skribly Tracker** or another tracker such as Jira, Redmine or GitHub. **Skribly Agent** turns it into a branch, a task file and an agent session; the agents work with **agent-skills** for tests, audits, documentation and clean commits, and a person reviews the change before it is committed. **Skribly Core** holds the shared contracts and the server kit the Tracker runs on, **Skribly UI** the look of the apps and the sites, and **Skribly Docs** the explanations, and **Skribly Newsletter** brings a daily AI digest to your inbox. **Skribly ID** gives the apps one sign-in, **Skribly API** one address for their APIs and **Skribly Hub** one console for all of them; all three are live since 12 December 2026.
