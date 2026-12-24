@@ -5,21 +5,20 @@
       {
         "repo": "BitRecruit-Platform-NextJS",
         "title": "BitRecruit",
-        "summary": "IT Career Platform",
+        "summary": "IT job board built around your skills",
         "stack": [
           "Next.js",
           "React",
-          "TypeScript",
-          "Mantine"
+          "TypeScript"
         ],
         "live": "https://bitrecruit.dawidolko.pl",
         "slug": "bitrecruit",
         "start": "Feb 2026",
-        "end": "Mar 2026",
+        "end": "Dec 2026",
         "shows": [
-          "Filter offers",
-          "Pagination",
-          "Sorting"
+          "Offers sorted by skills",
+          "B2B calculator",
+          "Application tracker"
         ]
       },
       {
@@ -55,7 +54,7 @@
         "live": "https://cvforge.dawidolko.pl",
         "slug": "cvforge",
         "start": "Aug 2026",
-        "end": "Sep 2026",
+        "end": "Dec 2026",
         "shows": [
           "The preview is the printed sheet",
           "Open the finished CV in its own tab",
@@ -115,7 +114,7 @@
         "live": "https://reelcut.dawidolko.pl",
         "slug": "reelcut",
         "start": "Aug 2026",
-        "end": "Sep 2026",
+        "end": "Dec 2026",
         "shows": [
           "Several clips on one timeline",
           "Delete, not just disable",
