@@ -26,6 +26,23 @@
     "Programming-Python": "archived"
   },
   "ownReadme": ["frontend-skills", "BrzozowskiTransport-Website"],
+  "longReadme": [
+    "ATM-System-Java-Swing",
+    "Comparison-ANFIS-Classical-Machine-Learning-Models-Python",
+    "CuriositiesMagazine-Project-HTML-CSS",
+    "DataFusion-App-Python",
+    "Employees-List-Project-Laravel",
+    "LanguageCourses-Project-Laravel",
+    "Layout-Simple-Vue",
+    "Linux-Simulaing-System-GUI",
+    "RentalVOD-Project-Laravel",
+    "Shop-App-Laravel-Vue",
+    "Shop-Vue-Firestore-Demo",
+    "TaskApp-JavaFX",
+    "TechByte-Project-Laravel",
+    "WidgetMart-Project-HTML-CSS-JS",
+    "WorkStation-Vue-TypeScript"
+  ],
   "noSupport": ["BrzozowskiTransport-Website"],
   "shared": {
     "a11y-panel.js": "a11y/a11y-panel.js",

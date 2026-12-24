@@ -165,6 +165,14 @@ function commands(dir) {
   return [...found, "", "The steps in full, with what they need, are under Getting Started in [README.md](README.md)."].slice(found.length ? 0 : 1);
 }
 
+/* Markdown that a project's own formatter has aligned still counts as the same text. */
+export function same(path, one, two) {
+  if (one === two) return true;
+  if (!path.endsWith(".md")) return false;
+  const plain = (text) => text.replace(/^\|.*\|$/gm, (row) => row.replace(/-{3,}/g, "---").replace(/\s+/g, " ")).replace(/\n{2,}/g, "\n").trim();
+  return plain(one) === plain(two);
+}
+
 function markdownIn(dir, folder) {
   const from = join(dir, folder);
   if (!existsSync(from)) return [];
@@ -241,7 +249,7 @@ function files(dir) {
   const add = (name, text) => text && wanted.set(name, text.endsWith("\n") ? text : `${text}\n`);
   const own = config.ownReadme.includes(about.repo);
 
-  if (!own) {
+  if (!own && !config.longReadme.includes(about.repo)) {
     const support = about.live && !config.noSupport.includes(about.repo) ? SUPPORT : "";
     add(
       "README.md",
@@ -357,7 +365,7 @@ function run() {
       continue;
     }
     const dir = join(ROOT, name);
-    const differ = [...files(dir)].filter(([path, text]) => read(join(dir, path)) !== text).map(([path]) => path);
+    const differ = [...files(dir)].filter(([path, text]) => !same(path, read(join(dir, path)), text)).map(([path]) => path);
     const why = blocked(dir);
     if (action === "sync" && !why) {
       const next = files(dir);

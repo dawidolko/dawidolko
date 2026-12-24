@@ -4,7 +4,7 @@ import { mkdirSync, mkdtempSync, readFileSync, symlinkSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
-import { headingName, licenseText, put, readme } from "./standard.mjs";
+import { headingName, licenseText, put, readme, same } from "./standard.mjs";
 
 const MIT = "MIT License\n\nCopyright (c) 2026 Dawid Olko\n";
 const SAMPLE = `# App
@@ -97,4 +97,11 @@ test("a file is written inside the checkout and never through a link", () => {
   symlinkSync(join(base, "other/new.md"), join(base, "repo/SECURITY.md"));
   assert.throws(() => put(join(base, "repo"), ".claude/skills/a/SKILL.md", "x"), /leads out/);
   assert.throws(() => put(join(base, "repo"), "SECURITY.md", "x"));
+});
+
+test("Markdown aligned by a formatter is the same text, other words are not", () => {
+  const one = "| A | B |\n| --- | --- |\n| x | y |\nend";
+  assert.ok(same("a.md", one, "\n| A   | B   |\n| --- | --- |\n\n| x   | y   |\n\nend\n"));
+  assert.ok(!same("a.md", one, one.replace("y", "z")));
+  assert.ok(!same("a.js", "a\n\nb", "a\nb"));
 });

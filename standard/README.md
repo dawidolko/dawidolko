@@ -35,4 +35,6 @@ English names, one block comment at the top of a source file that says what it i
 
 ## Exceptions
 
-They are listed with a reason in `config.json`: archived repositories, the thesis, private ones and the profile itself.
+The long course documentation of the older projects (`longReadme` in `config.json`) stays word for word: `sync` leaves those README files alone. Markdown aligned by a project's own formatter counts as the same text.
+
+The others are listed with a reason in `config.json`: archived repositories, the thesis, private ones and the profile itself.
