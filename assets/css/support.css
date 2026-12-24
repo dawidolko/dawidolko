@@ -170,3 +170,19 @@ html[data-pwa='ios'] .sk-support .sk-install {
     transition: none;
   }
 }
+
+/* Between 481 and 560px the top bar keeps one line: the heart stays, its label hides. */
+@media (max-width: 560px) {
+  #header nav ul li.support svg {
+    margin-right: 0;
+  }
+
+  #header nav ul li.support .support-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
