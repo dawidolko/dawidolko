@@ -10,8 +10,8 @@
   z-index: 200;
   padding: 10px 14px;
   border-radius: 2px;
-  background: #ffdf3d;
-  color: #0d2330;
+  background: #ffcc00;
+  color: #1c1c1c;
 }
 
 .skip-link:focus {
@@ -21,7 +21,7 @@
 a:focus-visible,
 pre:focus-visible,
 main:focus-visible {
-  outline: 2px solid #ffdf3d;
+  outline: 2px solid #ffcc00;
   outline-offset: 2px;
 }
 
@@ -42,7 +42,7 @@ section .site-title {
 }
 
 section #title .site-title a {
-  color: #eef4f5;
+  color: #e8e8e8;
   text-decoration: none;
 }
 
@@ -51,105 +51,17 @@ section #title h1 {
 }
 
 section #title .credits {
-  color: #b3c1c8;
-}
-
-/* The night colours of olkodawid.dawidolko.pl: deep lake, pale ink, the yellow trail. */
-body {
-  background: #0d2330;
-  color: #eef4f5;
-}
-
-h1, h2, h3, h4, h5, h6, th, dt {
-  color: #eef4f5;
-}
-
-section h2 {
-  margin-top: 44px;
-}
-
-section .wrapper, section td, section th {
-  line-height: 1.5;
-}
-
-a {
-  color: #ffdf3d;
-
-  &:hover {
-    color: #fff0a0;
-  }
-}
-
-.wrapper,
-section,
-#header nav {
-  max-width: 860px;
-}
-
-section #title p {
-  color: #b3c1c8;
-}
-
-#header {
-  background: #173646;
-  border-bottom: 3px solid #ffdf3d;
-  box-shadow: none;
-}
-
-#header nav {
-  background: none;
-}
-
-/* The header picture of the README already shows the name. */
-section #title .visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
-/* The theme hides the menu on phones and leaves an empty bar. */
-@media screen and (max-width: 480px) {
-  #header {
-    margin-top: 0;
-  }
-
-  #header nav {
-    display: block;
-  }
-
-  #header nav ul li.downloads,
-  #header nav ul li.title {
-    display: none;
-  }
-
-  section {
-    margin-top: 60px;
-  }
+  color: #b5b5b5;
 }
 
 #header nav ul li a {
-  border: 1px solid #5f7e8d;
-  border-radius: 3px;
-  background: none;
-  box-shadow: none;
-  color: #eef4f5;
-}
-
-#header nav ul li.fork {
-  margin-right: 6px;
-}
-
-#header nav ul li.support {
-  margin-left: 0;
+  border-color: #3f6a09;
+  background: #4a7a0c linear-gradient(#55880f, #44700a);
 }
 
 #header nav ul li a:hover {
-  border-color: #ffdf3d;
-  background: #20475b;
-  box-shadow: none;
+  border-color: #33560a;
+  background: #3d6609 linear-gradient(#44700a, #36590a);
 }
 
 section img {
@@ -183,4 +95,14 @@ section > div > a {
     transition: none !important;
     animation: none !important;
   }
+}
+
+/* The header picture of the README already shows the name. */
+section #title .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

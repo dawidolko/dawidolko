@@ -1,23 +1,23 @@
 /*
  * Support block (GitHub Sponsors, Buy Coffee) and the Install app button
  * under the page content, plus the Support entry in the top bar, in the
- * night colours of the profile site.
+ * dark Midnight theme colours of the profile site.
  */
 .sk-support {
-  --sk-fg: #eef4f5;
-  --sk-muted: #b3c1c8;
-  --sk-bg: #173646;
-  --sk-bg-hover: #20475b;
+  --sk-fg: #f0e7d5;
+  --sk-muted: #c4c4c4;
+  --sk-bg: #2e2e2e;
+  --sk-bg-hover: #3a3a3a;
   --sk-border: rgba(255, 255, 255, 0.38);
-  --sk-accent: #ffdf3d;
-  --sk-focus: #ffdf3d;
+  --sk-accent: #ffcc00;
+  --sk-focus: #ffcc00;
   --sk-radius: 2px;
 }
 
 .site-foot {
   margin: 0 0 40px;
   padding-top: 24px;
-  border-top: 1px solid #3b5664;
+  border-top: 1px solid #434343;
 }
 
 .site-foot .sk-support {
@@ -42,22 +42,6 @@
 #header nav ul li.support svg {
   margin-right: 5px;
   vertical-align: -1px;
-}
-
-/* Between 481 and 560px the top bar keeps one line: the heart stays, its label hides. */
-@media (max-width: 560px) {
-  #header nav ul li.support svg {
-    margin-right: 0;
-  }
-
-  #header nav ul li.support .support-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-  }
 }
 
 @media (max-width: 767px) {
