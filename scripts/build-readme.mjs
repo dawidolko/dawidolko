@@ -1,10 +1,10 @@
 /*
- * Writes the project list in README.md from data/projects.json, with live star counts and each project's logo
- * from img/project-logos/<slug>.svg or .png, followed by the support line (GitHub Sponsors and Buy Coffee badges).
+ * Writes the project list in README.md from data/projects.json, with each project's logo from
+ * img/project-logos/<slug>.svg or .png, followed by the support line (GitHub Sponsors and Buy Coffee badges).
  * The tables are HTML, because the README is also the home page of portfolio.dawidolko.pl, where Jekyll leaves
  * Markdown inside <details> as plain text. A project with "details": false has no page on dawidolko.pl yet.
- * Run it with `node scripts/build-readme.mjs`; the star counts take one request per hundred
- * repositories, so it works without GITHUB_TOKEN, which it uses when set.
+ * Run it with `node scripts/build-readme.mjs`. The star counts only set the order of the rows and are not
+ * printed; they take one request per hundred repositories, so GITHUB_TOKEN is optional.
  *
  * Date rule for data/projects.json: "end" is "present" only for projects still worked on as living things
  * (the personal sites and CV). Every other project ends in the month of its last feature commit; commits that
@@ -61,10 +61,10 @@ async function logo(project) {
       return `<img src="${path}" alt="" width="20" height="20" align="top"> `;
     } catch {}
   }
-  return "";
+  throw new Error(`${project.slug}: add its logo to img/project-logos/`);
 }
 
-function row({ project, count, icon }) {
+function row({ project, icon }) {
   const links = [
     ...(project.details === false
       ? []
@@ -73,7 +73,7 @@ function row({ project, count, icon }) {
     ...(project.live ? [`<a href="${project.live}">Live</a>`] : []),
   ];
   const cells = [
-    `${icon}<b>${escape(project.title)}</b>${count > 0 ? ` ⭐ ${count}` : ""}`,
+    `${icon}<b>${escape(project.title)}</b>`,
     period(project),
     escape(project.summary),
     escape(project.stack.join(", ")),

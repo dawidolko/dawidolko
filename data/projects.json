@@ -5,26 +5,27 @@
       {
         "repo": "BitRecruit-Platform-NextJS",
         "title": "BitRecruit",
-        "summary": "IT job board built around your skills",
+        "summary": "IT Career Platform",
         "stack": [
           "Next.js",
           "React",
-          "TypeScript"
+          "TypeScript",
+          "Mantine"
         ],
         "live": "https://bitrecruit.dawidolko.pl",
         "slug": "bitrecruit",
         "start": "Feb 2026",
-        "end": "Dec 2026",
+        "end": "Mar 2026",
         "shows": [
-          "Offers sorted by skills",
-          "B2B calculator",
-          "Application tracker"
+          "Filter offers",
+          "Pagination",
+          "Sorting"
         ]
       },
       {
         "repo": "BodyKit-Shop-Frontend-NextJS",
         "title": "BodyKit",
-        "summary": "See the parts on the car before the cart",
+        "summary": "A front-end shop for car body kits and styling parts",
         "stack": [
           "Next.js",
           "React",
@@ -34,11 +35,11 @@
         "live": "https://bodykit.dawidolko.pl",
         "slug": "bodykit",
         "start": "Jun 2026",
-        "end": "Dec 2026",
+        "end": "Jul 2026",
         "shows": [
-          "A configurator with eight drawn cars",
-          "Wheel offset calculator",
-          "English and Polish"
+          "Bilingual",
+          "Full catalog",
+          "Cart & checkout"
         ]
       },
       {
@@ -124,21 +125,21 @@
       {
         "repo": "DevTechBlog-Platform-React",
         "title": "DevPulse",
-        "summary": "Developer blog where every article has its own pulse",
+        "summary": "Modern Developer Tech Blog with React & TypeScript",
         "stack": [
           "React",
           "TypeScript",
-          "Vite",
-          "Node.js"
+          "Ant Design",
+          "Styled Components"
         ],
         "live": "https://devtechblog.dawidolko.pl",
         "slug": "devpulse",
         "start": "Jan 2026",
-        "end": "Dec 2026",
+        "end": "Feb 2026",
         "shows": [
-          "Pulse line of every article",
-          "Full-text search",
-          "Code examples run by the tests"
+          "Blog Post Cards",
+          "Post Detail Pages",
+          "Category System"
         ]
       },
       {
@@ -811,20 +812,20 @@
       {
         "repo": "Kebab-Project-React",
         "title": "Kebab",
-        "summary": "Build a kebab layer by layer",
+        "summary": "The cart is in one place",
         "stack": [
           "React",
-          "JavaScript",
-          "CSS"
+          "React Router",
+          "styled-components"
         ],
         "live": "https://kebab.dawidolko.pl",
         "slug": "kebab",
         "start": "Mar 2025",
-        "end": "Dec 2026",
+        "end": "Mar 2025",
         "shows": [
-          "Layers you add and take off",
-          "Party calculator",
-          "Every dish drawn in code"
+          "One cart, three consumers",
+          "Quantities keyed by product name",
+          "A sidebar, not a separate page"
         ]
       },
       {
