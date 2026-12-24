@@ -24,7 +24,7 @@
       {
         "repo": "BodyKit-Shop-Frontend-NextJS",
         "title": "BodyKit",
-        "summary": "A front-end shop for car body kits and styling parts",
+        "summary": "See the parts on the car before the cart",
         "stack": [
           "Next.js",
           "React",
@@ -34,11 +34,11 @@
         "live": "https://bodykit.dawidolko.pl",
         "slug": "bodykit",
         "start": "Jun 2026",
-        "end": "Jul 2026",
+        "end": "Dec 2026",
         "shows": [
-          "Bilingual",
-          "Full catalog",
-          "Cart & checkout"
+          "A configurator with eight drawn cars",
+          "Wheel offset calculator",
+          "English and Polish"
         ]
       },
       {
@@ -104,41 +104,41 @@
       {
         "repo": "ReelCut-Platform",
         "title": "ReelCut",
-        "summary": "The footage never leaves the tab",
+        "summary": "Cut the film by its words, in the browser",
         "stack": [
           "Next.js",
           "React",
           "TypeScript",
-          "Tailwind CSS"
+          "WebCodecs"
         ],
         "live": "https://reelcut.dawidolko.pl",
         "slug": "reelcut",
         "start": "Aug 2026",
         "end": "Dec 2026",
         "shows": [
-          "Several clips on one timeline",
-          "Delete, not just disable",
+          "Editing by text",
+          "Clips picked from a long recording",
           "Nothing is uploaded"
         ]
       },
       {
         "repo": "DevTechBlog-Platform-React",
         "title": "DevPulse",
-        "summary": "Modern Developer Tech Blog with React & TypeScript",
+        "summary": "Developer blog where every article has its own pulse",
         "stack": [
           "React",
           "TypeScript",
-          "Ant Design",
-          "Styled Components"
+          "Vite",
+          "Node.js"
         ],
         "live": "https://devtechblog.dawidolko.pl",
         "slug": "devpulse",
         "start": "Jan 2026",
-        "end": "Feb 2026",
+        "end": "Dec 2026",
         "shows": [
-          "Blog Post Cards",
-          "Post Detail Pages",
-          "Category System"
+          "Pulse line of every article",
+          "Full-text search",
+          "Code examples run by the tests"
         ]
       },
       {
@@ -164,19 +164,21 @@
       {
         "repo": "Obwodnik",
         "title": "Obwodnik",
-        "summary": "Wire home circuits on the screen and see what happens",
+        "summary": "Plan the wiring of a flat, switch the power on and see what happens",
         "stack": [
           "Astro",
-          "TypeScript"
+          "Svelte",
+          "TypeScript",
+          "three.js"
         ],
         "live": "https://obwodnik.dawidolko.pl/",
         "slug": "obwodnik",
         "start": "Dec 2026",
         "end": "Dec 2026",
         "shows": [
-          "circuit simulation in the browser",
-          "works offline",
-          "English and Polish"
+          "Flat planner",
+          "Circuit simulation written from scratch",
+          "69 tasks on eleven paths"
         ]
       }
     ]
@@ -519,7 +521,8 @@
         "stack": [
           "Laravel",
           "PHP",
-          "MySQL"
+          "Oracle",
+          "PL/SQL"
         ],
         "live": "https://techbyte.dawidolko.pl",
         "slug": "techbyte",
@@ -690,7 +693,9 @@
         "summary": "ANFIS compared with classical models",
         "stack": [
           "Python",
-          "PyTorch"
+          "TensorFlow",
+          "scikit-learn",
+          "pandas"
         ],
         "live": "",
         "slug": "anfis-vs-classical-machine-learning",
@@ -708,7 +713,9 @@
         "summary": "MLP classifier for passenger satisfaction",
         "stack": [
           "Python",
-          "scikit-learn"
+          "PyTorch",
+          "scikit-learn",
+          "pandas"
         ],
         "live": "",
         "slug": "airline-passenger-satisfaction",
@@ -762,7 +769,9 @@
         "summary": "Data warehousing dashboard",
         "stack": [
           "Python",
-          "Streamlit"
+          "PySimpleGUI",
+          "pandas",
+          "scikit-learn"
         ],
         "live": "https://datafusion.dawidolko.pl",
         "slug": "datafusion",
@@ -802,39 +811,39 @@
       {
         "repo": "Kebab-Project-React",
         "title": "Kebab",
-        "summary": "The cart is in one place",
+        "summary": "Build a kebab layer by layer",
         "stack": [
           "React",
-          "React Router",
-          "styled-components"
+          "JavaScript",
+          "CSS"
         ],
         "live": "https://kebab.dawidolko.pl",
         "slug": "kebab",
         "start": "Mar 2025",
-        "end": "Mar 2025",
+        "end": "Dec 2026",
         "shows": [
-          "One cart, three consumers",
-          "Quantities keyed by product name",
-          "A sidebar, not a separate page"
+          "Layers you add and take off",
+          "Party calculator",
+          "Every dish drawn in code"
         ]
       },
       {
         "repo": "Rent-App-Vue",
         "title": "Rent App",
-        "summary": "Filters that show their work",
+        "summary": "Lift a floor off and choose a flat",
         "stack": [
           "Vue.js",
-          "Vite",
-          "noUiSlider"
+          "TypeScript",
+          "Vite"
         ],
         "live": "https://rent.dawidolko.pl",
         "slug": "rent-app",
         "start": "Apr 2025",
-        "end": "Apr 2025",
+        "end": "Dec 2026",
         "shows": [
-          "Active filters are visible and individually clearable",
-          "Three range sliders, not six number fields",
-          "A panel that expands"
+          "Interactive building",
+          "Plans, areas, sun and prices",
+          "Mortgage calculator"
         ]
       },
       {
@@ -922,7 +931,9 @@
         "summary": "Store on a non-relational database",
         "stack": [
           "Vue.js",
-          "Firestore"
+          "Firebase",
+          "Firestore",
+          "Pinia"
         ],
         "live": "",
         "slug": "shop",
@@ -1105,7 +1116,8 @@
         "summary": "ATM with a Swing interface",
         "stack": [
           "Java",
-          "Swing"
+          "Swing",
+          "MySQL"
         ],
         "live": "",
         "slug": "atm-simulator",

@@ -3,7 +3,8 @@
  * from img/project-logos/<slug>.svg or .png, followed by the support line (GitHub Sponsors and Buy Coffee badges).
  * The tables are HTML, because the README is also the home page of portfolio.dawidolko.pl, where Jekyll leaves
  * Markdown inside <details> as plain text. A project with "details": false has no page on dawidolko.pl yet.
- * Run it with `node scripts/build-readme.mjs`; GITHUB_TOKEN is optional but avoids rate limits.
+ * Run it with `node scripts/build-readme.mjs`; the star counts take one request per hundred
+ * repositories, so it works without GITHUB_TOKEN, which it uses when set.
  *
  * Date rule for data/projects.json: "end" is "present" only for projects still worked on as living things
  * (the personal sites and CV). Every other project ends in the month of its last feature commit; commits that
@@ -21,10 +22,23 @@ const readme = await readFile("README.md", "utf8");
 const headers = { Accept: "application/vnd.github+json" };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
-async function stars(repo) {
-  const response = await fetch(`https://api.github.com/repos/${OWNER}/${repo}`, { headers });
-  if (!response.ok) throw new Error(`${repo}: GitHub answered ${response.status}`);
-  return (await response.json()).stargazers_count;
+async function publicStars() {
+  const counts = new Map();
+  for (let page = 1; ; page += 1) {
+    const address = `https://api.github.com/users/${OWNER}/repos?per_page=100&page=${page}`;
+    const response = await fetch(address, { headers });
+    if (!response.ok) throw new Error(`The list of repositories: GitHub answered ${response.status}`);
+    const repos = await response.json();
+    for (const repo of repos) counts.set(repo.name, repo.stargazers_count);
+    if (repos.length < 100) return counts;
+  }
+}
+
+const counts = await publicStars();
+
+function stars(repo) {
+  if (!counts.has(repo)) throw new Error(`${repo}: no public repository of ${OWNER} has this name`);
+  return counts.get(repo);
 }
 
 function period(project) {
@@ -73,7 +87,7 @@ const HEAD = `<tr>${["Project", "When", "What it is", "Stack", "Links"].map((nam
 const sections = [];
 for (const group of groups) {
   const rows = await Promise.all(
-    group.projects.map(async (project) => ({ project, count: await stars(project.repo), icon: await logo(project) })),
+    group.projects.map(async (project) => ({ project, count: stars(project.repo), icon: await logo(project) })),
   );
   rows.sort((a, b) => b.count - a.count);
   sections.push(
