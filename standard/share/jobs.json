@@ -1,0 +1,399 @@
+[
+  {
+    "out": "Airwise-Platform-Vue/public/og-default.png",
+    "title": "Airwise",
+    "logo": "dawidolko/img/project-logos/airwise.svg",
+    "address": "airwise.dawidolko.pl",
+    "url": "https://airwise.dawidolko.pl/",
+    "hide": ".widget__stale",
+    "width": 1180
+  },
+  {
+    "out": "BitRecruit-Platform-NextJS/public/og-image.png",
+    "title": "BitRecruit",
+    "logo": "dawidolko/img/project-logos/bitrecruit.svg",
+    "address": "bitrecruit.dawidolko.pl",
+    "url": "https://bitrecruit.dawidolko.pl",
+    "scroll": "main header[class*=header]",
+    "css": "main header[class*=header]{scroll-margin-top:84px}",
+    "width": 1100
+  },
+  {
+    "out": "BodyKit-Shop-Frontend-NextJS/public/og-default.png",
+    "title": "BodyKit",
+    "logo": "dawidolko/img/project-logos/bodykit.svg",
+    "address": "bodykit.dawidolko.pl",
+    "url": "https://bodykit.dawidolko.pl"
+  },
+  {
+    "out": "Citymatch-Platform-React/public/og-default.png",
+    "title": "Citymatch",
+    "logo": "dawidolko/img/project-logos/citymatch.svg",
+    "address": "citymatch.dawidolko.pl",
+    "url": "https://citymatch.dawidolko.pl/"
+  },
+  {
+    "out": "DataFusion-App-Python/assets/og-image.png",
+    "title": "DataFusion",
+    "logo": "dawidolko/img/project-logos/datafusion.svg",
+    "address": "datafusion.dawidolko.pl",
+    "image": [
+      "DataFusion-App-Python/src/assets/data_stats.png",
+      "DataFusion-App-Python/src/assets/charts.png"
+    ],
+    "ground": "#4a5a6e"
+  },
+  {
+    "out": "EzPace-Platform-NextJS/public/og-image.png",
+    "title": "EzPace",
+    "logo": "dawidolko/img/project-logos/ezpace.svg",
+    "address": "ezpace.dawidolko.pl",
+    "url": "https://ezpace.dawidolko.pl"
+  },
+  {
+    "out": "EzScout-Platform-NextJS/public/og-image.png",
+    "title": "EzScout",
+    "logo": "dawidolko/img/project-logos/ezscout.svg",
+    "address": "ezscout.dawidolko.pl",
+    "url": "https://ezscout.dawidolko.pl"
+  },
+  {
+    "out": "F1Zone-Project-HTML-CSS-JS-SASS/img/og-image.jpg",
+    "title": "F1 Zone",
+    "logo": "dawidolko/img/project-logos/f1-zone.png",
+    "address": "f1.dawidolko.pl",
+    "url": "https://f1.dawidolko.pl"
+  },
+  {
+    "out": "FitnessGym-Project-React/public/og-image.jpg",
+    "title": "FitnessGym",
+    "logo": "dawidolko/img/project-logos/fitnessgym.png",
+    "address": "fitnessgym.dawidolko.pl",
+    "url": "https://fitnessgym.dawidolko.pl"
+  },
+  {
+    "out": "Fleetscope-Platform-SvelteKit/static/og-default.png",
+    "title": "Fleetscope",
+    "logo": "dawidolko/img/project-logos/fleetscope.svg",
+    "address": "fleetscope.dawidolko.pl",
+    "url": "https://fleetscope.dawidolko.pl/"
+  },
+  {
+    "out": "Github-Badges-Achievements/assets/og-image.png",
+    "title": "GitHub Achievements",
+    "logo": "dawidolko/img/project-logos/github-achievements.svg",
+    "address": "achievements.dawidolko.pl",
+    "image": [
+      "Github-Badges-Achievements/assets/badges/Starstruck.png",
+      "Github-Badges-Achievements/assets/badges/PullShark.png",
+      "Github-Badges-Achievements/assets/badges/GalaxyBrain.png",
+      "Github-Badges-Achievements/assets/badges/PairExtraordinaire.png",
+      "Github-Badges-Achievements/assets/badges/Quickdraw.png"
+    ],
+    "ground": "#22252b"
+  },
+  {
+    "out": "ITHelpDeskSystem-Project-ASPNetCore-Vue/frontend/public/og-image.jpg",
+    "title": "IT Help Desk",
+    "logo": "dawidolko/img/project-logos/it-help-desk.svg",
+    "address": "ithelpdesk.dawidolko.pl",
+    "image": "ITHelpDeskSystem-Project-ASPNetCore-Vue/docs/screenshots/statistics.webp"
+  },
+  {
+    "out": "Kamionka-Game-Flutter/app/web/og.jpg",
+    "title": "Kamionka",
+    "logo": "dawidolko/img/project-logos/kamionka.png",
+    "address": "kamionka.dawidolko.pl",
+    "url": "https://kamionka.dawidolko.pl/"
+  },
+  {
+    "out": "Kebab-Project-React/public/og-image.jpg",
+    "title": "Kebab",
+    "logo": "dawidolko/img/project-logos/kebab.png",
+    "address": "kebab.dawidolko.pl",
+    "url": "https://kebab.dawidolko.pl"
+  },
+  {
+    "out": "Layout-Simple-Vue/frontend/public/og-image.jpg",
+    "title": "Layout Simple",
+    "logo": "dawidolko/img/project-logos/layout-simple.svg",
+    "address": "simplelayout.dawidolko.pl",
+    "url": "https://simplelayout.dawidolko.pl"
+  },
+  {
+    "out": [
+      "Linux-Simulaing-System-GUI/public/og-image.jpg",
+      "Linux-Simulaing-System-GUI/docs/og-image.jpg"
+    ],
+    "title": "Deepin Desktop Portfolio",
+    "logo": "dawidolko/img/project-logos/deepin-desktop-portfolio.png",
+    "address": "linux.dawidolko.pl",
+    "url": "https://linux.dawidolko.pl",
+    "steps": [
+      "button.tw-bg-blue-600"
+    ],
+    "wait": 6000,
+    "hide": ".realbackground>.tw-absolute.tw-right-0.tw-w-100"
+  },
+  {
+    "out": "Macos-Simulaing-System-GUI/public/og-image.jpg",
+    "title": "macOS Desktop Portfolio",
+    "logo": "dawidolko/img/project-logos/macos-desktop-portfolio.png",
+    "address": "macos.dawidolko.pl",
+    "url": "https://macos.dawidolko.pl",
+    "steps": [
+      "640,220"
+    ],
+    "wait": 3000,
+    "hide": ".nsup__btn"
+  },
+  {
+    "out": "Ratepulse-Platform-Solid/public/og-default.png",
+    "title": "Ratepulse",
+    "logo": "dawidolko/img/project-logos/ratepulse.svg",
+    "address": "ratepulse.dawidolko.pl",
+    "url": "https://ratepulse.dawidolko.pl/en/"
+  },
+  {
+    "out": "Revline-Platform-Nuxt/public/og-default.png",
+    "title": "Revline",
+    "logo": "dawidolko/img/project-logos/revline.svg",
+    "address": "revline.dawidolko.pl",
+    "url": "https://revline.dawidolko.pl/"
+  },
+  {
+    "out": "RigReady-Platform-NextJS/public/og-default.png",
+    "title": "RigReady",
+    "logo": "dawidolko/img/project-logos/rigready.svg",
+    "address": "rigready.dawidolko.pl",
+    "url": "https://rigready.dawidolko.pl/"
+  },
+  {
+    "out": "Rollcall-Platform-Astro/public/og-default.png",
+    "title": "Rollcall",
+    "logo": "dawidolko/img/project-logos/rollcall.svg",
+    "address": "rollcall.dawidolko.pl",
+    "url": "https://rollcall.dawidolko.pl/pl/"
+  },
+  {
+    "out": "Skyboard-Platform-React/public/og-default.png",
+    "title": "Skyboard",
+    "logo": "dawidolko/img/project-logos/skyboard.svg",
+    "address": "skyboard.dawidolko.pl",
+    "url": "https://skyboard.dawidolko.pl/"
+  },
+  {
+    "out": [
+      "TechByte-Project-Laravel/backend/public/og-image.jpg",
+      "TechByte-Project-Laravel/backend-clear-laravel/public/og-image.jpg",
+      "TechByte-Project-Laravel/frontend/assets/images/og.jpg"
+    ],
+    "title": "TechByte",
+    "logo": "dawidolko/img/project-logos/techbyte.png",
+    "address": "techbyte.dawidolko.pl",
+    "url": "https://techbyte.dawidolko.pl",
+    "hide": ".notification-toast,.overlay,.modal",
+    "wait": 5000
+  },
+  {
+    "out": "Ubuntu-Simulaing-System-GUI/public/og-image.jpg",
+    "title": "Ubuntu Desktop Portfolio",
+    "logo": "dawidolko/img/project-logos/ubuntu-desktop-portfolio.png",
+    "address": "ubuntu.dawidolko.pl",
+    "url": "https://ubuntu.dawidolko.pl"
+  },
+  {
+    "out": "Verifirm-Platform-Preact/public/og-default.png",
+    "title": "Verifirm",
+    "logo": "dawidolko/img/project-logos/verifirm.svg",
+    "address": "verifirm.dawidolko.pl",
+    "url": "https://verifirm.dawidolko.pl/"
+  },
+  {
+    "out": "Voltfare-Platform-Astro/public/og-default.png",
+    "title": "Voltfare",
+    "logo": "dawidolko/img/project-logos/voltfare.svg",
+    "address": "voltfare.dawidolko.pl",
+    "url": "https://voltfare.dawidolko.pl/"
+  },
+  {
+    "out": "Website-Templates/assets/og-image.png",
+    "title": "Website Templates",
+    "logo": "dawidolko/img/project-logos/website-templates.svg",
+    "address": "templateswebsite.dawidolko.pl",
+    "image": [
+      "Website-Templates/assets/css3_photo_two.png",
+      "Website-Templates/assets/metropolis.png",
+      "Website-Templates/assets/interio.png",
+      "Website-Templates/assets/css3_seascape.png",
+      "Website-Templates/assets/html5-website-template-portfolio.png",
+      "Website-Templates/assets/greenery.png"
+    ],
+    "columns": 3,
+    "ground": "#0e0d10"
+  },
+  {
+    "out": "Windows-Simulaing-System-GUI/public/og-image.jpg",
+    "title": "Windows Desktop Portfolio",
+    "logo": "dawidolko/img/project-logos/windows-desktop-portfolio.png",
+    "address": "windows.dawidolko.pl",
+    "url": "https://windows.dawidolko.pl",
+    "steps": [
+      "640,300",
+      "#TextField1",
+      "key:1",
+      "button:has-text(\"Sign In\")"
+    ],
+    "wait": 4000
+  },
+  {
+    "out": "WorkStation-Vue-TypeScript/public/og-image.jpg",
+    "title": "WorkStation",
+    "logo": "dawidolko/img/project-logos/workstation.svg",
+    "address": "workstation.dawidolko.pl",
+    "url": "https://workstation.dawidolko.pl"
+  },
+  {
+    "out": "ZbudujKompa/public/og-default.png",
+    "title": "ZbudujKompa",
+    "logo": "dawidolko/img/project-logos/zbudujkompa.svg",
+    "address": "zbudujkompa.dawidolko.pl",
+    "url": "https://zbudujkompa.dawidolko.pl/pl"
+  },
+  {
+    "out": "cv.dawidolko.pl/assets/og-image.jpg",
+    "title": "CV",
+    "logo": "dawidolko/img/project-logos/cv.svg",
+    "address": "cv.dawidolko.pl",
+    "url": "https://cv.dawidolko.pl"
+  },
+  {
+    "out": "portfolio/public/og-image.jpg",
+    "title": "Portfolio",
+    "logo": "dawidolko/img/project-logos/portfolio.svg",
+    "address": "olkodawid.dawidolko.pl",
+    "url": "https://olkodawid.dawidolko.pl"
+  },
+  {
+    "out": "dawidolko/assets/og-image.png",
+    "title": "Dawid Olko",
+    "logo": "dawidolko/apple-touch-icon.png",
+    "address": "portfolio.dawidolko.pl",
+    "url": "https://portfolio.dawidolko.pl",
+    "width": 880
+  },
+  {
+    "out": "RentalVOD-Project-Laravel/public/og-image.jpg",
+    "title": "RentalVOD",
+    "logo": "dawidolko/img/project-logos/rentalvod.svg",
+    "address": "rentalvod.dawidolko.pl",
+    "url": "https://rentalvod.dawidolko.pl/movies",
+    "locale": "pl-PL",
+    "hide": ".rv-demo-notice",
+    "scroll": ".product-grid",
+    "css": ".product-grid{scroll-margin-top:92px}"
+  },
+  {
+    "out": "LanguageCourses-Project-Laravel/public/og-image.jpg",
+    "title": "Language Courses",
+    "logo": "dawidolko/img/project-logos/language-courses.svg",
+    "address": "languagecourses.dawidolko.pl",
+    "url": "https://languagecourses.dawidolko.pl/",
+    "locale": "pl-PL",
+    "hide": ".lc-demo-notice"
+  },
+  {
+    "out": "CinemaReserve-Project-Node-Angular/frontend/public/og-image.jpg",
+    "title": "CinemaReserve",
+    "logo": "dawidolko/img/project-logos/cinemareserve.svg",
+    "address": "cinema.dawidolko.pl",
+    "url": "https://cinema.dawidolko.pl/",
+    "scroll": "#now-showing",
+    "css": "#now-showing{scroll-margin-top:80px;padding-top:24px!important}"
+  },
+  {
+    "out": "CVForge-Platform/public",
+    "title": "CVForge",
+    "logo": "dawidolko/img/project-logos/cvforge.svg",
+    "address": "cvforge.dawidolko.pl",
+    "site": "https://cvforge.dawidolko.pl/",
+    "pages": {
+      "/builder/": {
+        "steps": [
+          ".starts button >> nth=2",
+          "#live-sheet [data-path=\"b:x0:1\"]"
+        ],
+        "width": 1440
+      },
+      "/pl/kreator/": {
+        "steps": [
+          ".starts button >> nth=2",
+          "#live-sheet [data-path=\"b:x0:1\"]"
+        ],
+        "width": 1440
+      }
+    }
+  },
+  {
+    "out": "NeoBank-Platform-Nuxt/public",
+    "title": "NeoBank",
+    "logo": "dawidolko/img/project-logos/neobank.svg",
+    "address": "neobank.dawidolko.pl",
+    "site": "https://neobank.dawidolko.pl/"
+  },
+  {
+    "out": "Rent-App-Vue/public",
+    "title": "Rent App",
+    "logo": "dawidolko/img/project-logos/rent-app.svg",
+    "address": "rent.dawidolko.pl",
+    "site": "https://rent.dawidolko.pl/",
+    "pages": {
+      "/compare/": {
+        "url": "https://rent.dawidolko.pl/compare/?flats=3-02.4-01.3-04"
+      },
+      "/pl/porownanie/": {
+        "url": "https://rent.dawidolko.pl/pl/porownanie/?flats=3-02.4-01.3-04"
+      }
+    }
+  },
+  {
+    "out": "FrameVision-Project-HTML-CSS-JS-SASS",
+    "title": "FrameVision",
+    "logo": "dawidolko/img/project-logos/framevision.svg",
+    "address": "framevision.dawidolko.pl",
+    "site": "https://framevision.dawidolko.pl/"
+  },
+  {
+    "out": "Obwodnik/public",
+    "title": "Obwodnik",
+    "logo": "dawidolko/img/project-logos/obwodnik.svg",
+    "address": "obwodnik.dawidolko.pl",
+    "site": "https://obwodnik.dawidolko.pl/",
+    "wait": 3500
+  },
+  {
+    "out": "DevTechBlog-Platform-React/public",
+    "title": "DevPulse",
+    "logo": "dawidolko/img/project-logos/devpulse.svg",
+    "address": "devtechblog.dawidolko.pl",
+    "site": "https://devtechblog.dawidolko.pl/"
+  },
+  {
+    "out": "WidgetMart-Project-HTML-CSS-JS",
+    "title": "WidgetMart",
+    "logo": "dawidolko/img/project-logos/widgetmart.svg",
+    "address": "projekt2.dawidolko.pl",
+    "site": "https://projekt2.dawidolko.pl/",
+    "hide": "aside.cookie,.chat-container",
+    "wait": 5000
+  },
+  {
+    "out": "CuriositiesMagazine-Project-HTML-CSS",
+    "title": "Curiosities Magazine",
+    "logo": "dawidolko/img/project-logos/curiosities-magazine.svg",
+    "address": "projekt1.dawidolko.pl",
+    "site": "https://projekt1.dawidolko.pl/",
+    "hide": ".loading-top,.loading-bottom",
+    "wait": 5000
+  }
+]

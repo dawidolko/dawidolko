@@ -25,6 +25,23 @@ node --test standard/standard.test.mjs
 | `docs/readme/` | banner and screenshots | by hand |
 | accessibility panel, support button | copies of `a11y/` and `shared/support/` | `sync` |
 
+## Pictures of shared links
+
+A link to any project shows the project itself above one black band: its logo and name on the left, its address on dawidolko.pl on the right. `share/share.mjs` draws these pictures, and `share/jobs.json` lists them for every project. The paths in the list start in the folder that holds all checkouts:
+
+```bash
+cd ..
+export PLAYWRIGHT=/path/to/playwright-core/index.mjs CHROME=/path/to/chrome-headless-shell
+node dawidolko/standard/share/share.mjs dawidolko/standard/share/jobs.json              # all of them
+node dawidolko/standard/share/share.mjs dawidolko/standard/share/jobs.json Citymatch    # one project
+```
+
+- The live site is photographed, so draw a picture after the deployment, look at it, then commit it in the project under the name that `og:image` already has. The `og:image:alt` says what is seen.
+- A site with a picture for every page has one entry with `site`; the script finds the pages in the sitemap.
+- Keep a file under 600 kB. A larger png is mostly a photograph: fewer colours (`magick in.png -colors 256 out.png`) or a jpg.
+- The project pages of dawidolko.pl have their own list, made by `scripts/share-pictures.mjs` there. ReelCut draws its cards with `scripts/shots.mjs og`, and the band is added with `image`.
+- The banner of a repository on GitHub (Settings, Social preview) is the same job with `"repo": true`, 1280 by 640. GitHub has no API for it, so it is uploaded by hand. The wiki of each project keeps a copy in `images/banner.jpg`.
+
 ## Sections of a README, in this order
 
 Features, Screenshots, the sections that only this project needs, Technology Stack, Getting Started, Accessibility, Project Structure, Deployment, Support, Credits, License, Author. No emoji in headings, no rules between sections. `check` names a README without a banner or without Getting Started.

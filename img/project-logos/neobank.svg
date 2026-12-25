@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NeoBank">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#3b5bfd"/>
-      <stop offset="100%" stop-color="#6f4bf0"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="15" fill="url(#g)"/>
-  <path d="M20 45V19l24 26V19" fill="none" stroke="#fff" stroke-width="6"
-        stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#007557"/><path d="M8 24V8h4.600L20 18.700V8h4v16h-4.600L12 13.300V24Z" fill="#fff"/></svg>
