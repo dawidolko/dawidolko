@@ -332,7 +332,7 @@ const FOREIGN = /(?:^|\/)(?:node_modules|vendor|dist|build|public|static|assets|
 function notes(dir) {
   const list = [];
   const text = readme(read(join(dir, "README.md")));
-  if (!/docs\/readme\/banner\./.test(text) && !config.ownReadme.includes(basename(dir))) list.push("README without the banner");
+  if (!/docs\/readme\/(share-)?banner\./.test(text) && !config.ownReadme.includes(basename(dir))) list.push("README without the banner");
   if (!/^## Getting Started/m.test(text) && !config.ownReadme.includes(basename(dir))) list.push("README without Getting Started");
   if (!existsSync(join(dir, "LICENSE")) && !config.ownReadme.includes(basename(dir))) list.push("no LICENSE");
   const source = git(dir, "ls-files").split("\n").filter((path) => SOURCE.test(path) && !FOREIGN.test(path));

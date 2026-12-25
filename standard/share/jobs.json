@@ -395,5 +395,13 @@
     "site": "https://projekt1.dawidolko.pl/",
     "hide": ".loading-top,.loading-bottom",
     "wait": 5000
+  },
+  {
+    "out": "Employees-List-Project-Laravel/backend/public/og-image.jpg",
+    "title": "Employee Directory",
+    "logo": "Employees-List-Project-Laravel/backend/public/favicon.svg",
+    "address": "employees.dawidolko.pl",
+    "url": "https://employees.dawidolko.pl/",
+    "width": 1440
   }
 ]
