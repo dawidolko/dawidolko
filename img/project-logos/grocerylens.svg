@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Logo GroceryLens">
+  <rect width="256" height="256" rx="56" fill="#1F3D2B"/>
+  <path d="M170 170 L212 212" stroke="#CFE3C9" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="112" cy="112" r="68" fill="#2C5239" stroke="#CFE3C9" stroke-width="14"/>
+  <path d="M112 86 C84 78 70 100 74 122 C78 146 96 160 112 152 C128 160 146 146 150 122 C154 100 140 78 112 86 Z" fill="#E4572E"/>
+  <path d="M112 88 C112 74 118 64 128 58" stroke="#CFE3C9" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M116 74 C126 62 144 62 150 70 C140 80 126 82 116 74 Z" fill="#7FB069"/>
+</svg>

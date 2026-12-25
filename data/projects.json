@@ -632,6 +632,26 @@
     "category": "AI and machine learning",
     "projects": [
       {
+        "repo": "GroceryLens-Classifier-ONNX",
+        "title": "GroceryLens",
+        "summary": "Grocery recognition from a phone photo, from PyTorch to ONNX INT8",
+        "stack": [
+          "Python",
+          "PyTorch",
+          "ONNX Runtime",
+          "FastAPI"
+        ],
+        "live": "",
+        "slug": "grocerylens",
+        "start": "Dec 2026",
+        "end": "present",
+        "shows": [
+          "Transfer learning on 81 classes",
+          "Export to ONNX and INT8",
+          "An API that can say unknown"
+        ]
+      },
+      {
         "repo": "CommentModerator-LLM-Python",
         "title": "Comment Moderator LLM",
         "summary": "Forum comment moderation with a local LLM and RAG",
@@ -944,43 +964,6 @@
           "No backend to run",
           "The dataset ships with the code",
           "A basket per account"
-        ]
-      },
-      {
-        "repo": "WidgetMart-Project-HTML-CSS-JS",
-        "title": "WidgetMart",
-        "summary": "Responsive shop in plain HTML, CSS and JavaScript",
-        "stack": [
-          "HTML5",
-          "CSS3",
-          "JavaScript"
-        ],
-        "live": "https://projekt2.dawidolko.pl",
-        "slug": "widgetmart",
-        "start": "Jan 2024",
-        "end": "Feb 2024",
-        "shows": [
-          "A cart in localStorage",
-          "Live weather with a search history",
-          "A note manager as a real class"
-        ]
-      },
-      {
-        "repo": "CuriositiesMagazine-Project-HTML-CSS",
-        "title": "Curiosities Magazine",
-        "summary": "Responsive magazine in plain HTML and CSS",
-        "stack": [
-          "HTML5",
-          "CSS3"
-        ],
-        "live": "https://projekt1.dawidolko.pl",
-        "slug": "curiosities-magazine",
-        "start": "Nov 2023",
-        "end": "Dec 2023",
-        "shows": [
-          "No behavioural JavaScript",
-          "Sixteen pages, one visual language",
-          "A full purchase path"
         ]
       }
     ]
