@@ -438,7 +438,7 @@
       {
         "repo": "MovieVault-Project-SpringBoot-React",
         "title": "MovieVault",
-        "summary": "Full-Stack Movie Review Platform",
+        "summary": "Movies with two scores, from critics and from viewers",
         "stack": [
           "Java",
           "Spring Boot",
@@ -450,7 +450,7 @@
         "start": "Jan 2026",
         "end": "Feb 2026",
         "shows": [
-          "Movie Catalogue",
+          "Critics and viewers, side by side",
           "Filtering & Sorting",
           "JWT Authentication"
         ]
@@ -593,7 +593,7 @@
       {
         "repo": "Weather-App-Laravel-React",
         "title": "Weather App",
-        "summary": "Weather app on the OpenWeather API, built during an internship",
+        "summary": "The week's weather hour by hour and saved cities with their history, built during an internship",
         "stack": [
           "Laravel",
           "React"
@@ -611,7 +611,7 @@
       {
         "repo": "Employees-List-Project-Laravel",
         "title": "Employee Directory",
-        "summary": "Backend directory on MySQL, built during an internship",
+        "summary": "People, careers and pay from a MySQL sample database, built during an internship",
         "stack": [
           "Laravel",
           "MySQL"

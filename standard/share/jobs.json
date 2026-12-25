@@ -403,5 +403,21 @@
     "address": "employees.dawidolko.pl",
     "url": "https://employees.dawidolko.pl/",
     "width": 1440
+  },
+  {
+    "out": "Weather-App-Laravel-React/frontend/public/og-image.jpg",
+    "title": "WeatherApp",
+    "logo": "Weather-App-Laravel-React/frontend/public/weather.svg",
+    "address": "weather.dawidolko.pl",
+    "url": "https://weather.dawidolko.pl/",
+    "width": 1440
+  },
+  {
+    "out": "MovieVault-Project-SpringBoot-React/frontend/public/og-image.jpg",
+    "title": "MovieVault",
+    "logo": "MovieVault-Project-SpringBoot-React/frontend/public/movievault.svg",
+    "address": "movievault.dawidolko.pl",
+    "url": "https://movievault.dawidolko.pl/",
+    "width": 1440
   }
 ]
