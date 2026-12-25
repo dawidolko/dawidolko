@@ -445,7 +445,7 @@
           "React",
           "TypeScript"
         ],
-        "live": "",
+        "live": "https://movievault.dawidolko.pl",
         "slug": "movievault",
         "start": "Jan 2026",
         "end": "Feb 2026",
@@ -580,7 +580,7 @@
           "Laravel",
           "Vue.js"
         ],
-        "live": "",
+        "live": "https://shop.dawidolko.pl",
         "slug": "shop-app",
         "start": "Feb 2025",
         "end": "Feb 2025",
@@ -598,7 +598,7 @@
           "Laravel",
           "React"
         ],
-        "live": "",
+        "live": "https://weather.dawidolko.pl",
         "slug": "weather-app",
         "start": "Jan 2025",
         "end": "Jan 2025",
@@ -616,7 +616,7 @@
           "Laravel",
           "MySQL"
         ],
-        "live": "",
+        "live": "https://employees.dawidolko.pl",
         "slug": "employee-directory",
         "start": "Feb 2025",
         "end": "Feb 2025",
