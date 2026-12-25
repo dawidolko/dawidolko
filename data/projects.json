@@ -575,7 +575,7 @@
       {
         "repo": "Shop-App-Laravel-Vue",
         "title": "Shop App",
-        "summary": "Online store built during an internship",
+        "summary": "Online store with filters, a cart drawer and order history, built during an internship",
         "stack": [
           "Laravel",
           "Vue.js"
@@ -585,9 +585,9 @@
         "start": "Feb 2025",
         "end": "Feb 2025",
         "shows": [
-          "The basket is a table, not browser state",
-          "Checkout writes the paperwork",
-          "Browse by category or by brand"
+          "Filters kept in the address of the page",
+          "A cart drawer with undo",
+          "Prices and delivery counted on the server"
         ]
       },
       {
