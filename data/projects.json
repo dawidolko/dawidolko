@@ -425,7 +425,7 @@
           "Node.js",
           "Sequelize"
         ],
-        "live": "",
+        "live": "https://cinema.dawidolko.pl",
         "slug": "cinemareserve",
         "start": "Jan 2026",
         "end": "Feb 2026",
@@ -544,7 +544,7 @@
           "PHP",
           "MySQL"
         ],
-        "live": "",
+        "live": "https://rentalvod.dawidolko.pl",
         "slug": "rentalvod",
         "start": "Apr 2024",
         "end": "May 2024",
@@ -562,7 +562,7 @@
           "Laravel",
           "PHP"
         ],
-        "live": "",
+        "live": "https://languagecourses.dawidolko.pl",
         "slug": "language-courses",
         "start": "May 2024",
         "end": "Jun 2024",
