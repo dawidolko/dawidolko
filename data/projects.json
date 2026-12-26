@@ -418,7 +418,7 @@
       {
         "repo": "CinemaReserve-Project-Node-Angular",
         "title": "CinemaReserve",
-        "summary": "Full-Stack Cinema Seat Reservation Platform",
+        "summary": "Chain of cinemas with a programme, seat maps, QR tickets and a planner",
         "stack": [
           "Angular",
           "TypeScript",
@@ -430,9 +430,9 @@
         "start": "Jan 2026",
         "end": "Feb 2026",
         "shows": [
-          "Home",
-          "Movie Detail",
-          "Seat Selection"
+          "A seat map with seats held for eight minutes",
+          "24 real films with posters, stills and clips",
+          "A planner that refuses overlapping showings"
         ]
       },
       {
@@ -538,7 +538,7 @@
       {
         "repo": "RentalVOD-Project-Laravel",
         "title": "RentalVOD",
-        "summary": "Film rental with a cart and a graphical interface",
+        "summary": "Film rental with forty real films, a player for the rented ones and loyalty points",
         "stack": [
           "Laravel",
           "PHP",
@@ -549,15 +549,15 @@
         "start": "Apr 2024",
         "end": "May 2024",
         "shows": [
-          "An editable recommendation rule",
-          "Rentals, not purchases",
-          "Loyalty points and referral codes"
+          "Forty real films with their sources named",
+          "A player that opens only for a running rental",
+          "Choosing by genre, length or decade"
         ]
       },
       {
         "repo": "LanguageCourses-Project-Laravel",
         "title": "Language Courses",
-        "summary": "Course catalogue with enrolment",
+        "summary": "Language school with full lesson plans, a placement test and a student timetable",
         "stack": [
           "Laravel",
           "PHP"
@@ -567,9 +567,9 @@
         "start": "May 2024",
         "end": "Jun 2024",
         "shows": [
-          "A basket that produces enrolments",
-          "A date chosen at the point of buying",
-          "Roles enforced by middleware"
+          "A placement test that explains every answer",
+          "The plan of every lesson before the enrolment",
+          "Start dates counted around Polish holidays"
         ]
       },
       {
