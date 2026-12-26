@@ -2,7 +2,8 @@
  * Writes the project list in README.md from data/projects.json, with each project's logo from
  * img/project-logos/<slug>.svg or .png, followed by the support line (GitHub Sponsors and Buy Coffee badges).
  * The tables are HTML, because the README is also the home page of portfolio.dawidolko.pl, where Jekyll leaves
- * Markdown inside <details> as plain text. A project with "details": false has no page on dawidolko.pl yet.
+ * Markdown inside <details> as plain text. A project with "details": false has no page on dawidolko.pl yet, and one with
+ * an empty "repo" has no public code: it gets no Code link and keeps the place it has in the file.
  * Run it with `node scripts/build-readme.mjs`. The star counts only set the order of the rows and are not
  * printed; they take one request per hundred repositories, so GITHUB_TOKEN is optional.
  *
@@ -37,6 +38,7 @@ async function publicStars() {
 const counts = await publicStars();
 
 function stars(repo) {
+  if (!repo) return 0;
   if (!counts.has(repo)) throw new Error(`${repo}: no public repository of ${OWNER} has this name`);
   return counts.get(repo);
 }
@@ -69,7 +71,7 @@ function row({ project, icon }) {
     ...(project.details === false
       ? []
       : [`<a href="https://dawidolko.pl/projects/${project.slug}/" title="${tooltip(project)}">ⓘ Details</a>`]),
-    `<a href="https://github.com/${OWNER}/${project.repo}">Code</a>`,
+    ...(project.repo ? [`<a href="https://github.com/${OWNER}/${project.repo}">Code</a>`] : []),
     ...(project.live ? [`<a href="${project.live}">Live</a>`] : []),
   ];
   const cells = [

@@ -1,5 +1,413 @@
 [
   {
+    "category": "Skribly apps",
+    "projects": [
+      {
+        "repo": "",
+        "title": "RecruitScout",
+        "summary": "Job ads ranked, CVs without invented facts",
+        "stack": [
+          "Next.js",
+          "Hono",
+          "TypeScript",
+          "PostgreSQL",
+          "LaTeX"
+        ],
+        "live": "https://recruitscout.skribly.pl/",
+        "slug": "recruitscout",
+        "start": "Dec 2026",
+        "end": "present",
+        "shows": [
+          "A match score that explains itself",
+          "CVs built only from confirmed facts",
+          "LaTeX templates rendered to PDF"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Lex",
+        "summary": "Polish labour law, with the provisions cited",
+        "stack": [
+          "React",
+          "Vite",
+          "TypeScript",
+          "Drizzle",
+          "PostgreSQL"
+        ],
+        "live": "https://lex.skribly.pl/",
+        "slug": "lex",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Answers with the article quoted",
+          "No answer without evidence",
+          "Calculators with their legal basis"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Venue",
+        "summary": "Back office of a wedding and event hall",
+        "stack": [
+          "Next.js",
+          "TypeScript",
+          "Hono",
+          "PostgreSQL"
+        ],
+        "live": "https://venue.skribly.pl/",
+        "slug": "venue",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Seating by dragging, clicks or keyboard",
+          "Rules checked after every move",
+          "Portions by dish, diet and allergen"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "SOM",
+        "summary": "Child-protection standards of a school",
+        "stack": [
+          "Next.js",
+          "TypeScript",
+          "Hono",
+          "PostgreSQL"
+        ],
+        "live": "https://som.skribly.pl/",
+        "slug": "som",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Who signed the current version",
+          "Who has to sign after a change",
+          "Review dates counted from the act"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Archive",
+        "summary": "Handwritten registers turned into data",
+        "stack": [
+          "Next.js",
+          "TypeScript",
+          "Hono",
+          "PostgreSQL"
+        ],
+        "live": "https://archive.skribly.pl/",
+        "slug": "archive",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Scan and reading side by side",
+          "Search that leads to the place on the scan",
+          "Models that run locally"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly Agent",
+        "summary": "Desktop app for AI coding agents",
+        "stack": [
+          "Electron",
+          "React",
+          "TypeScript",
+          "Vite"
+        ],
+        "live": "https://agent.skribly.pl/",
+        "slug": "skribly-agent",
+        "start": "Oct 2026",
+        "end": "present",
+        "shows": [
+          "Agents in tabs and split panes with live state",
+          "A separate Git worktree for each agent",
+          "Review of changes before a commit"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "agent-skills",
+        "summary": "Portable skills for AI coding agents",
+        "stack": [
+          "Node.js",
+          "JavaScript",
+          "Markdown"
+        ],
+        "live": "https://skills.skribly.pl/",
+        "slug": "agent-skills",
+        "start": "Oct 2026",
+        "end": "present",
+        "shows": [
+          "60 skills from a ticket to a commit",
+          "One installer for 15 coding agents",
+          "No runtime dependencies"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly Tracker",
+        "summary": "Issue tracker for people and agents",
+        "stack": [
+          "Next.js",
+          "Hono",
+          "TypeScript",
+          "Drizzle",
+          "PostgreSQL"
+        ],
+        "live": "https://tracker.skribly.pl/",
+        "slug": "skribly-tracker",
+        "start": "Oct 2026",
+        "end": "present",
+        "shows": [
+          "Boards, lists and a Gantt chart",
+          "REST API with personal tokens",
+          "MCP tools that ask before they write"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly ID",
+        "summary": "One sign-in for every Skribly app",
+        "stack": [
+          "Next.js",
+          "Hono",
+          "TypeScript",
+          "PostgreSQL"
+        ],
+        "live": "https://id.skribly.pl/",
+        "slug": "skribly-id",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "OpenID Connect provider",
+          "Passkeys and limited sign-in attempts",
+          "Organisations, workspaces and roles"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly Hub",
+        "summary": "Console of the Skribly platform",
+        "stack": [
+          "Next.js",
+          "React",
+          "Hono",
+          "TypeScript",
+          "PostgreSQL"
+        ],
+        "live": "https://hub.skribly.pl/",
+        "slug": "skribly-hub",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Products and repositories in one list",
+          "Checks and state of each repository",
+          "Sign-in through Skribly ID"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly API",
+        "summary": "One address for the REST APIs",
+        "stack": [
+          "nginx",
+          "Node.js",
+          "OpenAPI"
+        ],
+        "live": "https://api.skribly.pl/",
+        "slug": "skribly-api",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Routes to the app that answers",
+          "A manifest written from the register",
+          "Nothing to keep running"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly MCP",
+        "summary": "One MCP server for coding agents",
+        "stack": [
+          "Hono",
+          "TypeScript",
+          "MCP SDK",
+          "Node.js"
+        ],
+        "live": "",
+        "slug": "skribly-mcp",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Read-only tools without an account",
+          "An installer for seven coding agents",
+          "Gateway sign-in through Skribly ID"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly Core",
+        "summary": "Shared contracts of the Skribly apps",
+        "stack": [
+          "TypeScript",
+          "Zod",
+          "Hono",
+          "Node.js"
+        ],
+        "live": "",
+        "slug": "skribly-core",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "API contracts as typed schemas",
+          "Events, audit and errors in one format",
+          "A register the sites are built from"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly UI",
+        "summary": "Design system and React components",
+        "stack": [
+          "TypeScript",
+          "React",
+          "Tailwind CSS",
+          "Style Dictionary",
+          "Astro"
+        ],
+        "live": "https://ui.skribly.pl/",
+        "slug": "skribly-ui",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "275 React components with tests",
+          "Tokens for three themes",
+          "An Astro site kit"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly Docs",
+        "summary": "Documentation in English and Polish",
+        "stack": [
+          "Astro",
+          "Starlight",
+          "MDX",
+          "TypeScript"
+        ],
+        "live": "https://docs.skribly.pl/",
+        "slug": "skribly-docs",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Guides in English and Polish",
+          "API reference generated from OpenAPI",
+          "Search and an index of every page"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly Newsletter",
+        "summary": "Daily AI digest for developers",
+        "stack": [
+          "Astro",
+          "Node.js",
+          "TypeScript",
+          "PostgreSQL"
+        ],
+        "live": "https://newsletter.skribly.pl/",
+        "slug": "skribly-newsletter",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Every item links to its source",
+          "A weekly issue checked by a person",
+          "Archive with topics, search and RSS"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly Feedback",
+        "summary": "Public roadmap and voting on ideas",
+        "stack": [
+          "Next.js",
+          "React",
+          "Hono",
+          "Drizzle",
+          "PostgreSQL"
+        ],
+        "live": "",
+        "slug": "skribly-feedback",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "A roadmap read from the tracker",
+          "Ideas, votes and moderated comments",
+          "RSS and JSON feeds"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly Bot",
+        "summary": "Discord bot of the Skribly server",
+        "stack": [
+          "discord.js",
+          "TypeScript",
+          "Drizzle",
+          "PostgreSQL"
+        ],
+        "live": "",
+        "slug": "skribly-bot",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Channels and roles as code",
+          "Tickets, voice rooms and moderation",
+          "Release announcements"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Skribly Extension",
+        "summary": "Browser extension for WCAG 2.2 checks",
+        "stack": [
+          "TypeScript",
+          "axe-core",
+          "Vite",
+          "Zod"
+        ],
+        "live": "",
+        "slug": "skribly-extension",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Checks run locally, without a request",
+          "Reported elements marked on the page",
+          "Reports as JSON, Markdown or PDF"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "skribly.pl",
+        "summary": "Home page of the Skribly ecosystem",
+        "stack": [
+          "Astro",
+          "TypeScript",
+          "Node.js"
+        ],
+        "live": "https://skribly.pl/",
+        "slug": "skribly-website",
+        "start": "Nov 2026",
+        "end": "present",
+        "shows": [
+          "Static pages in two languages",
+          "Three themes and an accessibility panel",
+          "Changelog, blog and search"
+        ]
+      }
+    ]
+  },
+  {
     "category": "Web platforms",
     "projects": [
       {
@@ -182,6 +590,114 @@
           "Flat planner",
           "Circuit simulation written from scratch",
           "69 tasks on eleven paths"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Websites and bots",
+    "projects": [
+      {
+        "repo": "",
+        "title": "Janta Meble",
+        "summary": "Website and 3D planner of a carpentry workshop",
+        "stack": [
+          "Laravel",
+          "PHP",
+          "Three.js",
+          "Tailwind CSS",
+          "MySQL"
+        ],
+        "live": "https://jantameble.pl/en",
+        "slug": "janta-meble",
+        "start": "Dec 2026",
+        "end": "present",
+        "shows": [
+          "A 3D room planner in the browser",
+          "A desk designer on a second site",
+          "Everything editable by the workshop"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "MP Industries",
+        "summary": "Laravel company website",
+        "stack": [
+          "Laravel",
+          "PHP",
+          "Filament",
+          "Tailwind CSS",
+          "Alpine.js"
+        ],
+        "live": "https://mp-industries.pl",
+        "slug": "mp-industries",
+        "start": "Jun 2025",
+        "end": "present",
+        "shows": [
+          "A real model per branch",
+          "Everything editable in Filament",
+          "Page content is data"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "HirudoZdrowie",
+        "summary": "Clinic information website",
+        "stack": [
+          "Vue.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "Vite",
+          "Pinia"
+        ],
+        "live": "https://hirudozdrowie.com",
+        "slug": "hirudozdrowie",
+        "start": "Jan 2026",
+        "end": "Feb 2026",
+        "shows": [
+          "Every route prerendered",
+          "Type-checked before it ships",
+          "Content as typed data"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "Programming course sites",
+        "summary": "Notes and lab tasks from seven university courses",
+        "stack": [
+          "Jekyll",
+          "HTML5",
+          "CSS3",
+          "nginx"
+        ],
+        "live": "https://c.dawidolko.pl/",
+        "slug": "programming-course-sites",
+        "start": "Apr 2023",
+        "end": "May 2024",
+        "shows": [
+          "Seven courses, one layout",
+          "Tasks grouped by class",
+          "Readable without cloning a repository"
+        ]
+      },
+      {
+        "repo": "",
+        "title": "CS Bot DC",
+        "summary": "Discord bot of a Counter-Strike community",
+        "stack": [
+          "Node.js",
+          "discord.js",
+          "Faceit API",
+          "pm2"
+        ],
+        "live": "",
+        "slug": "cs-discord-bot",
+        "start": "Aug 2026",
+        "end": "Oct 2026",
+        "shows": [
+          "Faceit accounts checked at the door",
+          "A server built by one command",
+          "A live ELO ranking"
         ]
       }
     ]
