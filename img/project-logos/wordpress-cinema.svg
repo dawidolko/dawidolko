@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#7c3aed"/><text x="32" y="41" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">WC</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="WordPress Cinema logo">
+  <rect width="256" height="256" rx="56" fill="#1D2B4F"/>
+  <path d="M40 104 H216 V194 A14 14 0 0 1 202 208 H54 A14 14 0 0 1 40 194 Z" fill="#F3EFE4"/>
+  <path d="M36 82 L204 40 L212 70 L44 112 Z" fill="#F3EFE4"/>
+  <path d="M66 74 L92 68 L82 102 L56 109 Z M118 61 L144 55 L134 89 L108 96 Z M170 48 L196 42 L186 76 L160 83 Z" fill="#D8412F"/>
+  <path d="M112 132 L158 158 L112 184 Z" fill="#1D2B4F"/>
+</svg>

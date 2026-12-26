@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#db2777"/><text x="32" y="41" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">AP</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Airline Passenger Satisfaction logo">
+  <rect width="256" height="256" rx="56" fill="#123A5C"/>
+  <path d="M128 34 C138 34 144 50 144 68 L144 94 L216 136 L216 154 L144 134 L144 164 L166 182 L166 194 L128 184 L90 194 L90 182 L112 164 L112 134 L40 154 L40 136 L112 94 L112 68 C112 50 118 34 128 34 Z" fill="#F2F7FB"/>
+  <path d="M76 206 C104 230 152 230 180 206" stroke="#FFC24B" stroke-width="14" stroke-linecap="round" fill="none"/>
+</svg>

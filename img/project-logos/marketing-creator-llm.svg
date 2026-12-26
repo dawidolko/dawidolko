@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#db2777"/><text x="32" y="41" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">MC</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Marketing Creator LLM logo">
+  <rect width="256" height="256" rx="56" fill="#8F2D1C"/>
+  <path d="M52 104 H92 L170 58 V186 L92 140 H52 A12 12 0 0 1 40 128 V116 A12 12 0 0 1 52 104 Z" fill="#FFF3E6"/>
+  <path d="M74 146 H104 L114 196 A8 8 0 0 1 106 206 H92 A10 10 0 0 1 82 198 Z" fill="#FFC857"/>
+  <path d="M190 96 C204 108 204 136 190 148" stroke="#FFC857" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M208 74 C234 98 234 146 208 170" stroke="#FFC857" stroke-width="13" stroke-linecap="round" fill="none"/>
+</svg>

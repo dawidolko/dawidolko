@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#db2777"/><text x="32" y="41" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">WQ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Wine Quality Classification logo">
+  <rect width="256" height="256" rx="56" fill="#4A1026"/>
+  <path d="M78 40 H178 C186 88 178 140 134 148 V196 H164 A8 8 0 0 1 164 214 H92 A8 8 0 0 1 92 196 H122 V148 C78 140 70 88 78 40 Z" fill="#F8ECE6"/>
+  <path d="M86 88 C104 78 122 98 140 90 C152 84 162 84 170 88 C168 116 158 134 128 136 C98 134 88 116 86 88 Z" fill="#C4224F"/>
+</svg>

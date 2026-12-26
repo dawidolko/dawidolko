@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#16a34a"/><text x="32" y="41" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">AS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="ATM Simulator logo">
+  <rect width="256" height="256" rx="56" fill="#23313A"/>
+  <rect x="38" y="52" width="180" height="70" rx="16" fill="#DCE6EA"/>
+  <rect x="62" y="80" width="132" height="14" rx="7" fill="#23313A"/>
+  <path d="M76 94 H180 V196 A10 10 0 0 1 170 206 H86 A10 10 0 0 1 76 196 Z" fill="#4CB782"/>
+  <circle cx="128" cy="152" r="24" fill="#E9F7EF"/>
+  <path d="M128 139 V165" stroke="#2B7A54" stroke-width="9" stroke-linecap="round"/>
+</svg>

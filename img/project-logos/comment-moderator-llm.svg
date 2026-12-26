@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#db2777"/><text x="32" y="41" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">CM</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Comment Moderator LLM logo">
+  <rect width="256" height="256" rx="56" fill="#26324A"/>
+  <path d="M56 48 H200 A24 24 0 0 1 224 72 V148 A24 24 0 0 1 200 172 H124 L80 212 V172 H56 A24 24 0 0 1 32 148 V72 A24 24 0 0 1 56 48 Z" fill="#EEF3FA"/>
+  <path d="M66 88 H190" stroke="#9DB0CC" stroke-width="14" stroke-linecap="round"/>
+  <rect x="59" y="114" width="78" height="26" rx="6" fill="#26324A"/>
+  <circle cx="190" cy="172" r="42" fill="#26324A"/>
+  <circle cx="190" cy="172" r="33" fill="#2FA36B"/>
+  <path d="M174 173 L186 185 L207 161" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

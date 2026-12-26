@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#ea580c"/><text x="32" y="41" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">SV</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Shop logo">
+  <rect width="256" height="256" rx="56" fill="#14402F"/>
+  <path d="M62 92 H194 L206 200 A14 14 0 0 1 192 214 H64 A14 14 0 0 1 50 200 Z" fill="#F4F8F1"/>
+  <path d="M92 116 V82 A36 36 0 0 1 164 82 V116" stroke="#41B883" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M96 146 L128 192 L160 146" stroke="#41B883" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

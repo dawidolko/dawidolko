@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#db2777"/><text x="32" y="41" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">SA</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Student Assistant LLM logo">
+  <rect width="256" height="256" rx="56" fill="#1E3A5F"/>
+  <path d="M128 48 L230 96 L128 144 L26 96 Z" fill="#F5F1E6"/>
+  <path d="M70 126 V170 C92 196 164 196 186 170 V126 L128 154 Z" fill="#C8902A"/>
+  <path d="M212 104 V160" stroke="#F5F1E6" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="212" cy="172" r="12" fill="#F5F1E6"/>
+</svg>

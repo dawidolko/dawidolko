@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#db2777"/><text x="32" y="41" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">AV</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="ANFIS vs Classical Machine Learning logo">
+  <rect width="256" height="256" rx="56" fill="#0F3D3E"/>
+  <path d="M34 176 C70 176 66 72 96 72 C126 72 122 176 158 176 Z" fill="#7FE0C3" fill-opacity=".85"/>
+  <path d="M98 176 C134 176 130 72 160 72 C190 72 186 176 222 176 Z" fill="#F4B860" fill-opacity=".85"/>
+  <path d="M98 176 C114 176 122 152 128 128 C134 152 142 176 158 176 Z" fill="#F7F3E8"/>
+  <path d="M34 196 H222" stroke="#F7F3E8" stroke-width="12" stroke-linecap="round"/>
+</svg>
