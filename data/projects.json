@@ -1447,21 +1447,21 @@
       {
         "repo": "FrameVision-Project-HTML-CSS-JS-SASS",
         "title": "FrameVision",
-        "summary": "One page, five sections, no framework",
+        "summary": "A photography studio with a viewfinder you can turn",
         "stack": [
-          "HTML5",
-          "Sass",
           "JavaScript",
-          "WebP"
+          "WebGL",
+          "Sass",
+          "HTML5"
         ],
         "live": "https://framevision.dawidolko.pl",
         "slug": "framevision",
         "start": "May 2025",
-        "end": "May 2025",
+        "end": "Dec 2026",
         "shows": [
-          "Reveal animations written by hand",
-          "A navigation that reacts to position",
-          "A burger menu that closes itself"
+          "A viewfinder with real optics, drawn in WebGL",
+          "An exposure simulator with four assignments",
+          "A golden hour calculator for eight cities"
         ]
       },
       {
