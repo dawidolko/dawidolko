@@ -9,6 +9,9 @@
  * not on its default branch, is checked but never written. Facts come from the repository itself (package.json, git,
  * its releases) and from data/projects.json. Files that already exist are the project's own: only the part between
  * the markers "standard:start" and "standard:end" is replaced. See standard/README.md.
+ *
+ * The docs index lists only files a reader can open on GitHub: tracked ones and new ones about to be added, never
+ * ignored ones.
  */
 import { execFileSync } from "node:child_process";
 import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, realpathSync, writeFileSync } from "node:fs";
@@ -173,11 +176,15 @@ export function same(path, one, two) {
   return plain(one) === plain(two);
 }
 
-function markdownIn(dir, folder) {
+export function visible(dir) {
+  return new Set(git(dir, "ls-files", "-z", "--cached", "--others", "--exclude-standard").split("\0").filter((path) => path && existsSync(join(dir, path))));
+}
+
+export function markdownIn(dir, folder) {
   const from = join(dir, folder);
-  if (!existsSync(from)) return [];
-  return readdirSync(from, { recursive: true })
-    .map(String)
+  return [...visible(dir)]
+    .filter((path) => path.startsWith(`${folder}/`))
+    .map((path) => path.slice(folder.length + 1))
     .filter((name) => name.endsWith(".md") && name !== "README.md" && !/^(readme|media)\//.test(name))
     .sort()
     .map((name) => [name, read(join(from, name)).match(/^# (.+)$/m)?.[1] ?? basename(name, ".md")]);
@@ -248,6 +255,8 @@ function files(dir) {
   const wanted = new Map();
   const add = (name, text) => text && wanted.set(name, text.endsWith("\n") ? text : `${text}\n`);
   const own = config.ownReadme.includes(about.repo);
+  const shown = visible(dir);
+  const agentsShown = shown.has("AGENTS.md") || !existsSync(join(dir, "AGENTS.md"));
 
   if (!own && !config.longReadme.includes(about.repo)) {
     const support = about.live && !config.noSupport.includes(about.repo) ? SUPPORT : "";
@@ -287,7 +296,7 @@ function files(dir) {
   if (!existsSync(join(dir, "CONTRIBUTING.md")))
     add(
       "CONTRIBUTING.md",
-      `# Contributing\n\nCorrections and ideas are welcome.\n\n1. For anything larger than a small fix, open an issue first.\n2. The commands and the rules of the code are in [AGENTS.md](AGENTS.md); they are the same for people and for tools.\n3. Run the checks named there before a pull request.\n4. A change that a user can see comes with its line in [CHANGELOG.md](CHANGELOG.md).`,
+      `# Contributing\n\nCorrections and ideas are welcome.\n\n1. For anything larger than a small fix, open an issue first.\n2. The commands and the rules of the code are in ${agentsShown ? "[AGENTS.md](AGENTS.md)" : "[README.md](README.md)"}; they are the same for people and for tools.\n3. Run the checks named there before a pull request.\n4. A change that a user can see comes with its line in [CHANGELOG.md](CHANGELOG.md).`,
     );
   if (!existsSync(join(dir, ".editorconfig")))
     add(
@@ -302,7 +311,7 @@ function files(dir) {
     "| What | Where |",
     "| --- | --- |",
     "| What it is and how to run it | [README.md](../README.md) |",
-    "| Rules and commands | [AGENTS.md](../AGENTS.md) |",
+    agentsShown && "| Rules and commands | [AGENTS.md](../AGENTS.md) |",
     "| What changed | [CHANGELOG.md](../CHANGELOG.md) |",
     `| Longer guides | [Wiki](https://github.com/${config.owner}/${about.repo}/wiki) |`,
     about.live && `| The live site | ${about.live} |`,

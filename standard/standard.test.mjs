@@ -1,10 +1,11 @@
-/* Tests of the README rules in standard.mjs: names of sections, links to them, code blocks, licence, author, repeatability. */
+/* Tests of the README rules in standard.mjs: names of sections, links to them, code blocks, licence, author, repeatability, and of the docs index. */
 import assert from "node:assert/strict";
-import { mkdirSync, mkdtempSync, readFileSync, symlinkSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, readFileSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
-import { headingName, licenseText, put, readme, same } from "./standard.mjs";
+import { headingName, licenseText, markdownIn, put, readme, same } from "./standard.mjs";
 
 const MIT = "MIT License\n\nCopyright (c) 2026 Dawid Olko\n";
 const SAMPLE = `# App
@@ -104,4 +105,18 @@ test("Markdown aligned by a formatter is the same text, other words are not", ()
   assert.ok(same("a.md", one, "\n| A   | B   |\n| --- | --- |\n\n| x   | y   |\n\nend\n"));
   assert.ok(!same("a.md", one, one.replace("y", "z")));
   assert.ok(!same("a.js", "a\n\nb", "a\nb"));
+});
+
+test("the docs index lists tracked and new files, never ignored ones", () => {
+  const repo = mkdtempSync(join(tmpdir(), "standard-"));
+  execFileSync("git", ["init", "-q", repo]);
+  mkdirSync(join(repo, "docs/sources"), { recursive: true });
+  writeFileSync(join(repo, ".gitignore"), "docs/sources/\ndocs/private.md\n");
+  for (const name of ["tracked", "new", "private", "sources/one"]) writeFileSync(join(repo, `docs/${name}.md`), `# Page ${name}\n`);
+  execFileSync("git", ["-C", repo, "add", ".gitignore", "docs/tracked.md"]);
+  assert.deepEqual(markdownIn(repo, "docs"), [
+    ["new.md", "Page new"],
+    ["tracked.md", "Page tracked"],
+  ]);
+  assert.deepEqual(markdownIn(repo, ".docs"), []);
 });
