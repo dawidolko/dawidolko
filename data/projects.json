@@ -17,9 +17,11 @@
         "start": "Feb 2026",
         "end": "Mar 2026",
         "shows": [
-          "Filter offers",
-          "Pagination",
-          "Sorting"
+          "Filters in the address",
+          "Menu made from the offers",
+          "Saved offers",
+          "Sorting and pages",
+          "Grid and list view"
         ]
       },
       {
