@@ -92,8 +92,8 @@ async function draw(job) {
 .l{width:60px;height:60px;object-fit:contain;border-radius:12px;flex:none}
 h1{font-size:${job.title.length > 34 ? 25 : job.title.length > 24 ? 29 : 34}px;font-weight:800;letter-spacing:-.01em}
 .a{margin-left:auto;display:flex;align-items:center;font-size:27px;font-weight:700}.a i{font-style:normal;font-weight:400;color:#c0b9c9}
-.a img{width:52px;height:52px;border-radius:50%;margin-right:16px}</style>
-<div class="p ${!list ? "" : job.columns ? "grid" : "row"}">${list ? pictures.map((picture) => `<img src="${picture}">`).join("") : ""}</div><div class="b">${job.logo ? `<img class="l" src="${data(resolve(job.logo))}">` : ""}<h1>${text(job.title)}</h1><div class="a"><img src="${data(here("mark.png"))}"><span><i>${text(own)}</i>${text(home)}</span></div></div>`);
+.a img{height:42px;margin-right:16px}</style>
+<div class="p ${!list ? "" : job.columns ? "grid" : "row"}">${list ? pictures.map((picture) => `<img src="${picture}">`).join("") : ""}</div><div class="b">${job.logo ? `<img class="l" src="${data(resolve(job.logo))}">` : ""}<h1>${text(job.title)}</h1><div class="a"><img src="${data(here("../logo/mark-dark.svg"))}"><span><i>${text(own)}</i>${text(home)}</span></div></div>`);
   await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map((image) => image.decode())]));
   await page.evaluate(([room, tall]) => {
     const images = [...document.querySelectorAll(".row img")];

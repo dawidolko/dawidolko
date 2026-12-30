@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://olkodawid.dawidolko.pl/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/readme/header-dark.svg"><img src="img/readme/header-light.svg" width="100%" alt="Dawid Olko, Fullstack / AI Developer. The Skribly mark in the middle of its apps: Agent, agent-skills, Tracker, UI, Docs, ID and Hub"></picture></a>
+  <a href="https://olkodawid.dawidolko.pl/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/readme/header-dark.svg"><img src="img/readme/header-light.svg" width="100%" alt="Dawid Olko, Fullstack / AI Developer. The DO mark of dawidolko.pl among the apps CVForge, ReelCut, NeoBank, Voltfare, Obwodnik, GroceryLens and BitRecruit"></picture></a>
 </div>
 
 <div align="center">
   <a href="https://olkodawid.dawidolko.pl/">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=FFC766&center=true&vCenter=true&width=760&height=60&lines=Fullstack+%2F+AI+Developer+%7C+Rzesz%C3%B3w%2C+Poland;Laravel+%7C+Next.js+%7C+Vue+%7C+Spring+Boot+%7C+.NET;From+the+first+commit+to+the+production+deploy;Web+apps%2C+ML+models+and+developer+tools"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=B45309&center=true&vCenter=true&width=760&height=60&lines=Fullstack+%2F+AI+Developer+%7C+Rzesz%C3%B3w%2C+Poland;Laravel+%7C+Next.js+%7C+Vue+%7C+Spring+Boot+%7C+.NET;From+the+first+commit+to+the+production+deploy;Web+apps%2C+ML+models+and+developer+tools" alt="Fullstack / AI Developer from Rzeszów — Laravel, Next.js, Vue, Spring Boot and .NET" /></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=D97BF7&center=true&vCenter=true&width=760&height=60&lines=Fullstack+%2F+AI+Developer+%7C+Rzesz%C3%B3w%2C+Poland;Laravel+%7C+Next.js+%7C+Vue+%7C+Spring+Boot+%7C+.NET;From+the+first+commit+to+the+production+deploy;Web+apps%2C+ML+models+and+developer+tools"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=A800D1&center=true&vCenter=true&width=760&height=60&lines=Fullstack+%2F+AI+Developer+%7C+Rzesz%C3%B3w%2C+Poland;Laravel+%7C+Next.js+%7C+Vue+%7C+Spring+Boot+%7C+.NET;From+the+first+commit+to+the+production+deploy;Web+apps%2C+ML+models+and+developer+tools" alt="Fullstack / AI Developer from Rzeszów — Laravel, Next.js, Vue, Spring Boot and .NET" /></picture>
   </a>
 </div>
 
@@ -13,13 +13,13 @@
 </p>
 
 <div align="center">
-  <a href="https://olkodawid.dawidolko.pl/"><img src="https://img.shields.io/badge/Portfolio-B45309?style=flat&logo=googlechrome&logoColor=white&labelColor=2A1602" alt="Portfolio" /></a>
-  <a href="https://cv.dawidolko.pl"><img src="https://img.shields.io/badge/CV-B45309?style=flat&logo=readdotcv&logoColor=white&labelColor=2A1602" alt="CV" /></a>
-  <a href="https://www.linkedin.com/in/dawidolko/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=2A1602" alt="LinkedIn" /></a>
-  <a href="mailto:contact@dawidolko.pl"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white&labelColor=2A1602" alt="Email" /></a>
-  <img src="https://img.shields.io/github/followers/dawidolko?style=flat&logo=github&label=Followers&labelColor=2A1602&color=B45309" alt="GitHub followers" />
-  <a href="https://github.com/sponsors/dawidolko"><img src="https://img.shields.io/badge/GitHub%20Sponsors-B45309?style=flat&logo=githubsponsors&logoColor=white&labelColor=2A1602" alt="GitHub Sponsors"></a>
-  <a href="https://buycoffee.to/dawidolko"><img src="https://img.shields.io/badge/Buy%20Coffee-B45309?style=flat&logo=buymeacoffee&logoColor=white&labelColor=2A1602" alt="Buy Coffee"></a>
+  <a href="https://olkodawid.dawidolko.pl/"><img src="https://img.shields.io/badge/Portfolio-A800D1?style=flat&logo=googlechrome&logoColor=white&labelColor=17131C" alt="Portfolio" /></a>
+  <a href="https://cv.dawidolko.pl"><img src="https://img.shields.io/badge/CV-A800D1?style=flat&logo=readdotcv&logoColor=white&labelColor=17131C" alt="CV" /></a>
+  <a href="https://www.linkedin.com/in/dawidolko/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=17131C" alt="LinkedIn" /></a>
+  <a href="mailto:contact@dawidolko.pl"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white&labelColor=17131C" alt="Email" /></a>
+  <img src="https://img.shields.io/github/followers/dawidolko?style=flat&logo=github&label=Followers&labelColor=17131C&color=A800D1" alt="GitHub followers" />
+  <a href="https://github.com/sponsors/dawidolko"><img src="https://img.shields.io/badge/GitHub%20Sponsors-A800D1?style=flat&logo=githubsponsors&logoColor=white&labelColor=17131C" alt="GitHub Sponsors"></a>
+  <a href="https://buycoffee.to/dawidolko"><img src="https://img.shields.io/badge/Buy%20Coffee-A800D1?style=flat&logo=buymeacoffee&logoColor=white&labelColor=17131C" alt="Buy Coffee"></a>
 </div>
 
 <br>
@@ -426,8 +426,8 @@ My CV lives as a page, in Polish and English, and prints to a single A4 sheet:
 <br>
 
 <div align="center">
-  <img width="49%" src="https://awesome-github-stats.azurewebsites.net/user-stats/dawidolko?cardType=github&theme=github-dark&preferLogin=false&Background=2A1602&Title=FFC766&Text=E9CB9B&Border=7A4E16&Ring=FFC766&Icon=F5B653" alt="GitHub stats: stars, commits, pull requests and repositories contributed to" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=dawidolko&hide_border=true&background=2A1602&stroke=7A4E16&ring=FFC766&fire=F5B653&currStreakLabel=FFC766&sideLabels=E9CB9B&dates=E9CB9B&currStreakNum=FFF4DC&sideNums=FFF4DC&excludeDaysLabel=E9CB9B" alt="GitHub contribution streak" />
+  <img width="49%" src="https://awesome-github-stats.azurewebsites.net/user-stats/dawidolko?cardType=github&theme=github-dark&preferLogin=false&Background=17131C&Title=D97BF7&Text=C0B9C9&Border=54346A&Ring=D97BF7&Icon=D97BF7" alt="GitHub stats: stars, commits, pull requests and repositories contributed to" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=dawidolko&hide_border=true&background=17131C&stroke=54346A&ring=D97BF7&fire=D97BF7&currStreakLabel=D97BF7&sideLabels=C0B9C9&dates=C0B9C9&currStreakNum=FFF4DC&sideNums=FFF4DC&excludeDaysLabel=C0B9C9" alt="GitHub contribution streak" />
 </div>
 
 <p align="center">
@@ -441,14 +441,14 @@ My CV lives as a page, in Polish and English, and prints to a single A4 sheet:
 ## 🤝 Connect with me
 
 <div align="center">
-  <a href="https://olkodawid.dawidolko.pl/"><img src="https://img.shields.io/badge/Portfolio-B45309?style=flat&logo=googlechrome&logoColor=white&labelColor=2A1602" alt="Portfolio" /></a>
-  <a href="https://cv.dawidolko.pl"><img src="https://img.shields.io/badge/CV-B45309?style=flat&logo=readdotcv&logoColor=white&labelColor=2A1602" alt="CV" /></a>
-  <a href="https://www.linkedin.com/in/dawidolko/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=2A1602" alt="LinkedIn" /></a>
-  <a href="mailto:contact@dawidolko.pl"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white&labelColor=2A1602" alt="Email" /></a>
-  <a href="https://instagram.com/dawid_olko"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white&labelColor=2A1602" alt="Instagram" /></a>
-  <a href="https://www.youtube.com/dawio"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white&labelColor=2A1602" alt="YouTube" /></a>
-  <a href="https://stackoverflow.com/users/22248754/dawid-olko"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white&labelColor=2A1602" alt="Stack Overflow" /></a>
-  <a href="https://dc.skribly.pl"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white&labelColor=2A1602" alt="Discord" /></a>
+  <a href="https://olkodawid.dawidolko.pl/"><img src="https://img.shields.io/badge/Portfolio-A800D1?style=flat&logo=googlechrome&logoColor=white&labelColor=17131C" alt="Portfolio" /></a>
+  <a href="https://cv.dawidolko.pl"><img src="https://img.shields.io/badge/CV-A800D1?style=flat&logo=readdotcv&logoColor=white&labelColor=17131C" alt="CV" /></a>
+  <a href="https://www.linkedin.com/in/dawidolko/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=17131C" alt="LinkedIn" /></a>
+  <a href="mailto:contact@dawidolko.pl"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white&labelColor=17131C" alt="Email" /></a>
+  <a href="https://instagram.com/dawid_olko"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white&labelColor=17131C" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/dawio"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white&labelColor=17131C" alt="YouTube" /></a>
+  <a href="https://stackoverflow.com/users/22248754/dawid-olko"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white&labelColor=17131C" alt="Stack Overflow" /></a>
+  <a href="https://dc.skribly.pl"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white&labelColor=17131C" alt="Discord" /></a>
 </div>
 
 <br>

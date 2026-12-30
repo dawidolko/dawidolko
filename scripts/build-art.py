@@ -1,6 +1,7 @@
 """
-Draws the pictures of the profile README in the colours of Skribly: the header, the way of a task, the map of the
-ecosystem and the footer, each in a light and a dark version, into img/readme/.
+Draws the pictures of the profile README, each in a light and a dark version, into img/readme/: the header and the
+footer in the violet, white and black of dawidolko.pl, the way of a task and the map of the ecosystem in the amber of
+Skribly.
 
 Words are turned into outlines, because GitHub serves the pictures without web fonts. The marks come from img/skribly/
 and the portraits from img/skribly/ecosystem.svg, so a picture never needs a second request.
@@ -8,6 +9,7 @@ and the portraits from img/skribly/ecosystem.svg, so a picture never needs a sec
 Needs fonttools and brotli, and the font folder of the Skribly UI kit:
   python scripts/build-art.py ../../skribly/skriblyUI/fonts
 """
+import base64
 import re
 import sys
 from pathlib import Path
@@ -27,6 +29,11 @@ LIGHT = dict(name="light", g1="#FDEBCB", g2="#F8D9A8", g3="#F3C67F", card="#FFF8
              soft="#5B3A17", accent="#8A4300", fill="#7A3E00", on="#FFF8EA", tile="#C77F1F", run="#B45309", chip="#FCE3B5")
 DARK = dict(name="dark", g1="#241302", g2="#3A2005", g3="#5E3405", card="#2F1A04", line="#7A4E16", ink="#FFF4DC",
             soft="#E9CB9B", accent="#FFC766", fill="#FFC766", on="#2A1602", tile="#F5B653", run="#FFC766", chip="#4A2A07")
+
+OWN_LIGHT = dict(name="light", g1="#FBF7FE", g2="#F3E8FA", g3="#E4CDF3", card="#FFFFFF", line="#D2B4E4", ink="#17131C",
+                 soft="#4D4456", accent="#8F00B3", fill="#A800D1", on="#FFFFFF", tile="#A800D1", run="#A800D1", chip="#F1E0FA")
+OWN_DARK = dict(name="dark", g1="#0E0D10", g2="#1B1122", g3="#3A1148", card="#17131C", line="#54346A", ink="#F4F1F7",
+                soft="#C0B9C9", accent="#D97BF7", fill="#D97BF7", on="#17131C", tile="#D97BF7", run="#D97BF7", chip="#33203F")
 
 
 def font(face, weight, char):
@@ -76,8 +83,21 @@ def mark(product, theme, x, y, size):
     return f'<svg x="{x:.1f}" y="{y:.1f}" width="{size}" height="{size * 61.5 / 58:.1f}" viewBox="3 3 58 61.5">{inner}</svg>'
 
 
+def logo(theme, x, y, height):
+    """The DO mark of dawidolko.pl."""
+    source = (ROOT / "standard" / "logo" / f"mark-{theme['name']}.svg").read_text()
+    inner = re.sub(r"^<svg[^>]*>|</svg>\s*$", "", source.strip())
+    return f'<svg x="{x:.1f}" y="{y:.1f}" width="{height * 106 / 62:.1f}" height="{height}" viewBox="5 19 106 62">{inner}</svg>'
+
+
+def app(slug, x, y, size):
+    """The drawn logo of a project, embedded so the picture needs no second request."""
+    data = base64.b64encode((ROOT / "img" / "project-logos" / f"{slug}.svg").read_bytes()).decode()
+    return f'<image href="data:image/svg+xml;base64,{data}" x="{x:.1f}" y="{y:.1f}" width="{size}" height="{size}"/>'
+
+
 def frame(name, theme, w, h, label, body, extra=""):
-    """The shared ground: amber light, large pieces of the mark as a pattern, and the picture on top."""
+    """The shared ground: light from one corner, a quiet pattern, and the picture on top."""
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{label}">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{theme['g1']}"/><stop offset=".55" stop-color="{theme['g2']}"/><stop offset="1" stop-color="{theme['g3']}"/></linearGradient><clipPath id="r"><rect width="{w}" height="{h}" rx="20"/></clipPath>{extra}</defs>
 <style>.run{{stroke-dasharray:14 186;animation:run 5s linear infinite}}.step{{stroke-dasharray:3 9;animation:step 1.4s linear infinite}}@keyframes run{{from{{stroke-dashoffset:200}}to{{stroke-dashoffset:0}}}}@keyframes step{{from{{stroke-dashoffset:12}}to{{stroke-dashoffset:0}}}}@media (prefers-reduced-motion:reduce){{.run,.step{{animation:none}}}}</style>
@@ -94,30 +114,35 @@ def pattern(theme, pieces, strength=0.13):
     return f'<g fill="{theme["tile"]}" opacity="{strength}">{cells}</g>'
 
 
+def rings(theme, places):
+    """Large quiet rings with a dot, the O of the mark."""
+    drawn = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{theme["tile"]}" stroke-width="{r * 0.36:.0f}"/>' for x, y, r in places)
+    return f'<g opacity=".08">{drawn}</g>'
+
+
 def header(theme):
     w, h = 1200, 430
     cx, cy = 868, 215
-    nodes = [("agent", "Skribly Agent", 690, 84), ("skills", "agent-skills", 1010, 66), ("tracker", "Tracker", 1080, 172),
-             ("ui", "Skribly UI", 1052, 286), ("docs", "Docs", 890, 372), ("id", "Skribly ID", 700, 348), ("hub", "Hub", 652, 216)]
-    out = [pattern(theme, [(-40, 300, 190, 190, 22), (170, 372, 330, 44, 12), (540, -50, 130, 120, 18), (1110, -30, 150, 150, 20),
-                           (1130, 330, 120, 160, 18), (420, 20, 70, 70, 12)])]
+    nodes = [("cvforge", "CVForge", 690, 84), ("reelcut", "ReelCut", 1010, 66), ("neobank", "NeoBank", 1080, 172),
+             ("voltfare", "Voltfare", 1062, 286), ("obwodnik", "Obwodnik", 890, 372), ("grocerylens", "GroceryLens", 700, 348), ("bitrecruit", "BitRecruit", 652, 216)]
+    out = [rings(theme, [(1130, 30, 150), (560, 430, 120), (40, 400, 90)])]
     for i, (_, _, x, y) in enumerate(nodes):
         bend = 26 if i % 2 else -26
         path = f"M{cx} {cy}Q{(cx + x) / 2 + bend:.0f} {(cy + y) / 2 + bend:.0f} {x} {y}"
         out.append(f'<path d="{path}" fill="none" stroke="{theme["line"]}" stroke-width="1.6"/>')
         out.append(f'<path class="run" d="{path}" pathLength="100" style="animation-delay:-{i * 0.7:.1f}s" fill="none" stroke="{theme["run"]}" stroke-width="3.2" stroke-linecap="round"/>')
     out.append(f'<rect x="{cx - 66}" y="{cy - 66}" width="132" height="132" rx="26" fill="{theme["card"]}" stroke="{theme["line"]}" stroke-width="1.6"/>')
-    out.append(mark("skribly", theme, cx - 47, cy - 50, 94))
+    out.append(logo(theme, cx - 49, cy - 29, 58))
     for product, words, x, y in nodes:
         wide = width(words, 17, "i", 600) + 62
         out.append(f'<rect x="{x - wide / 2:.1f}" y="{y - 22}" width="{wide:.1f}" height="44" rx="10" fill="{theme["card"]}" stroke="{theme["line"]}" stroke-width="1.4"/>')
-        out.append(mark(product, theme, x - wide / 2 + 11, y - 15, 28))
+        out.append(app(product, x - wide / 2 + 11, y - 14, 28))
         out.append(text(x - wide / 2 + 46, y + 6, words, 17, theme["ink"], "i", 600))
     out.append(text(56, 186, "Dawid Olko", 92, theme["ink"], "b", 800, track=-0.022))
     out.append(text(60, 240, "Fullstack / AI Developer", 34, theme["accent"], "b", 700))
     out.append(text(60, 288, "I build web applications end to end,", 21, theme["soft"], "i", 450))
     out.append(text(60, 318, "and tools for working with AI coding agents.", 21, theme["soft"], "i", 450))
-    frame("header", theme, w, h, "Dawid Olko, Fullstack / AI Developer. The Skribly mark in the middle of its apps: Agent, agent-skills, Tracker, UI, Docs, ID and Hub.", "".join(out))
+    frame("header", theme, w, h, "Dawid Olko, Fullstack / AI Developer. The DO mark of dawidolko.pl among the apps CVForge, ReelCut, NeoBank, Voltfare, Obwodnik, GroceryLens and BitRecruit.", "".join(out))
 
 
 def flow(theme):
@@ -188,12 +213,15 @@ def ecosystem(theme):
 
 
 def footer(theme):
-    out = [pattern(theme, [(-20, 40, 150, 150, 18), (150, -40, 90, 90, 14), (960, 30, 280, 44, 12), (960, 90, 160, 60, 12), (1140, -50, 110, 66, 12)]),
-           mark("skribly", theme, 48, 30, 56), text(124, 58, "From the first commit to production", 26, theme["ink"], "b", 800), text(124, 86, "dawidolko.pl", 18, theme["accent"], "i", 600)]
+    out = [rings(theme, [(1120, 60, 110), (820, 130, 60)]), logo(theme, 48, 39, 42),
+           text(140, 58, "From the first commit to production", 26, theme["ink"], "b", 800), text(140, 86, "dawidolko.pl", 18, theme["accent"], "i", 600)]
     frame("footer", theme, 1200, 120, "From the first commit to production, dawidolko.pl", "".join(out))
 
 
+for colours in (OWN_LIGHT, OWN_DARK):
+    header(colours)
+    footer(colours)
 for colours in (LIGHT, DARK):
-    for picture in (header, flow, ecosystem, footer):
-        picture(colours)
+    flow(colours)
+    ecosystem(colours)
 print("\n".join(f"{p.name} {p.stat().st_size // 1024} KB" for p in sorted(OUT.glob("*.svg"))))
