@@ -575,7 +575,7 @@
       {
         "repo": "Obwodnik",
         "title": "Obwodnik",
-        "summary": "Plan the wiring of a flat, switch the power on and see what happens",
+        "summary": "Learn home wiring from zero: a course, a virtual bench and a flat to plan",
         "stack": [
           "Astro",
           "Svelte",
@@ -587,6 +587,7 @@
         "start": "Dec 2026",
         "end": "present",
         "shows": [
+          "Course of 102 short steps",
           "Flat planner",
           "Circuit simulation written from scratch",
           "69 tasks on eleven paths"
