@@ -75,7 +75,7 @@ Three things I care about in every project: functionality that actually works in
     <td width="33%" valign="top" align="center">
       <picture><source media="(prefers-color-scheme: dark)" srcset="img/skribly/agent-mark-dark.svg"><img src="img/skribly/agent-mark-light.svg" width="64" alt="Skribly Agent mark"></picture><br>
       <h3>Skribly Agent</h3>
-      <p align="left">A desktop app for AI coding agents: Claude Code, Codex, Cursor Agent and others run side by side, each in its own Git worktree, and the app shows which one works, waits or has finished. No account, no telemetry. Version 1.2.0, open source (MIT), with installers for macOS, Windows and Linux.</p>
+      <p align="left">A desktop app for AI coding agents: Claude Code, Codex, Cursor Agent and others run side by side, each in its own Git worktree, and the app shows which one works, waits or has finished. No account, no telemetry. Version 1.3.0, open source (MIT), with installers for macOS, Windows and Linux.</p>
       <img src="https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white" alt="Electron">
       <img src="https://img.shields.io/badge/macOS%20·%20Windows%20·%20Linux-2A1602" alt="macOS, Windows, Linux">
       <a href="https://agent.skribly.pl"><img src="https://img.shields.io/badge/agent.skribly.pl-0F766E" alt="agent.skribly.pl"></a>
@@ -84,7 +84,7 @@ Three things I care about in every project: functionality that actually works in
     <td width="33%" valign="top" align="center">
       <picture><source media="(prefers-color-scheme: dark)" srcset="img/skribly/skills-mark-dark.svg"><img src="img/skribly/skills-mark-light.svg" width="64" alt="agent-skills mark"></picture><br>
       <h3>agent-skills</h3>
-      <p align="left">60 portable skills for tasks, commits, reviews, tests and audits that adapt to each project, with one installer for 15 coding agents. Version 0.5.0, open source (MIT); the catalogue is at skills.skribly.pl.</p>
+      <p align="left">60 portable skills for tasks, commits, reviews, tests and audits that adapt to each project, with one installer for 15 coding agents. Version 0.6.0, open source (MIT); the catalogue is at skills.skribly.pl.</p>
       <img src="https://img.shields.io/badge/skills-60-B45309" alt="60 skills">
       <img src="https://img.shields.io/badge/agents-15-2A1602" alt="15 agents">
       <a href="https://skills.skribly.pl"><img src="https://img.shields.io/badge/skills.skribly.pl-7C3AED" alt="skills.skribly.pl"></a>
@@ -152,7 +152,7 @@ Three things I care about in every project: functionality that actually works in
 </table>
 
 <p align="center">
-  <a href="skribly.md"><picture><source media="(prefers-color-scheme: dark)" srcset="img/readme/ecosystem-dark.svg"><img src="img/readme/ecosystem-light.svg" width="100%" alt="The Skribly ecosystem: three apps (Tracker, Agent 1.2.0 and agent-skills 0.5.0), the platform (ID, Hub, API and Feedback), the base (Core, UI, Docs and the Newsletter) and the five people who build it"></picture></a>
+  <a href="skribly.md"><picture><source media="(prefers-color-scheme: dark)" srcset="img/readme/ecosystem-dark.svg"><img src="img/readme/ecosystem-light.svg" width="100%" alt="The Skribly ecosystem: three apps (Tracker, Agent 1.3.0 and agent-skills 0.6.0), the platform (ID, Hub, API and Feedback), the base (Core, UI, Docs and the Newsletter) and the five people who build it"></picture></a>
 </p>
 
 > 🌐 Website: **[skribly.pl](https://skribly.pl)** · Agent: **[agent.skribly.pl](https://agent.skribly.pl)** · Skills: **[skills.skribly.pl](https://skills.skribly.pl)** · Documentation: **[docs.skribly.pl](https://docs.skribly.pl)** · Design system: **[ui.skribly.pl](https://ui.skribly.pl)** · Newsletter: **[newsletter.skribly.pl](https://newsletter.skribly.pl)** · Projects: **[projects.skribly.pl](https://projects.skribly.pl)** · Status: **[status.skribly.pl](https://status.skribly.pl)** · Trust: **[trust.skribly.pl](https://trust.skribly.pl)** · Tools: **[tools.skribly.pl](https://tools.skribly.pl)** · Discord: **[dc.skribly.pl](https://dc.skribly.pl)** · Code: **[github.com/skribly](https://github.com/skribly)**
@@ -377,7 +377,7 @@ My CV lives as a page, in Polish and English, and prints to a single A4 sheet:
 | **09.2026&nbsp;–<br>Present** | AI Developer | <a href="https://www.ideosoftware.com/"><img src="img/company/ideo.png" height="48" alt="Ideo Software" /></a><br>Ideo&nbsp;Software<br>Rzeszów (hybrid) | Development of features built on large language models in web applications: integration with model providers' APIs, prompt design, and evaluation of answer quality and cost |
 | **03.2025&nbsp;–<br>09.2026** | Frontend Web Developer | <a href="https://www.ideosoftware.com/"><img src="img/company/ideo.png" height="48" alt="Ideo Software" /></a><br>Ideo&nbsp;Software<br>Rzeszów (hybrid) | Design and development of modern web applications, implementation of new features, testing and rollout of fixes, close collaboration with the project team on performance and security |
 | **01.2025&nbsp;–<br>03.2025** | PHP Web Developer (Internship) | <a href="https://www.ideosoftware.com/"><img src="img/company/ideo.png" height="48" alt="Ideo Software" /></a><br>Ideo&nbsp;Software<br>Rzeszów | Laravel + MySQL + React projects with API integration, working across frontend, backend and analyst teams |
-| **12.2024&nbsp;–<br>Present** | Co-founder · Fullstack / AI Developer | <a href="https://skribly.pl"><img src="img/company/skribly.svg" height="48" alt="Skribly" /></a><br>[Skribly](https://skribly.pl)<br>Remote | A private, non-commercial project of five developers: tools for building software with AI coding agents. The desktop app Skribly Agent 1.2.0 and agent-skills 0.5.0 are open source; Tracker, ID, Hub and API are live since December 2026 |
+| **12.2024&nbsp;–<br>Present** | Co-founder · Fullstack / AI Developer | <a href="https://skribly.pl"><img src="img/company/skribly.svg" height="48" alt="Skribly" /></a><br>[Skribly](https://skribly.pl)<br>Remote | A private, non-commercial project of five developers: tools for building software with AI coding agents. The desktop app Skribly Agent 1.3.0 and agent-skills 0.6.0 are open source; Tracker, ID, Hub and API are live since December 2026 |
 | **10.2023&nbsp;–<br>Present** | Video Creator & Editor (Self-employed) | <a href="https://www.youtube.com/dawio"><img src="img/company/youtube.svg" height="48" alt="YouTube" /></a><br>YouTube, "Dawid&nbsp;Olko"<br>Remote | End-to-end video production for my own channels: concept, recording, editing and publishing — gameplay, vlogs and technology content |
 
 **Ideo Software** since January 2025: Laravel · PHP · React · MySQL · Git

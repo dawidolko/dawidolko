@@ -34,7 +34,7 @@ The **issue tracker** of the family, built on **Node.js, TypeScript and PostgreS
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="/img/skribly/agent-mark-dark.svg"><img src="/img/skribly/agent-mark-light.svg" width="28" align="center" alt=""></picture> Skribly Agent
 
-A **desktop app for AI coding agents** on macOS, Windows and Linux. Claude Code, Codex, Cursor Agent, Gemini CLI and more run side by side in workspaces, tabs and split panes — and the app shows which agent is working, which one waits for a decision and which one has finished. Version **1.2.0** was released on 5 December 2026 for macOS 12 or newer, Windows 10 or 11 and Linux, with installers at **[agent.skribly.pl](https://agent.skribly.pl)** (or `curl -fsSL https://agent.skribly.pl/install.sh | bash`). It is open source under the MIT licence at **[github.com/skribly/agent](https://github.com/skribly/agent)**, needs no account and sends no telemetry. 13 coding agents and your own commands are supported, and 1.2.0 adds extensions an agent builds from a wish you describe, under the app's guard and with your review at the end.
+A **desktop app for AI coding agents** on macOS, Windows and Linux. Claude Code, Codex, Cursor Agent, Gemini CLI and more run side by side in workspaces, tabs and split panes — and the app shows which agent is working, which one waits for a decision and which one has finished. Version **1.3.0** was released on 27 December 2026 for macOS 12 or newer, Windows 10 or 11 and Linux, with installers at **[agent.skribly.pl](https://agent.skribly.pl)** (or `curl -fsSL https://agent.skribly.pl/install.sh | bash`). It is open source under the MIT licence at **[github.com/skribly/agent](https://github.com/skribly/agent)**, needs no account and sends no telemetry. 13 coding agents and your own commands are supported, and 1.3.0 adds agent states from the agents' own hooks, a session in its own window, agents over ACP and a pull request in one confirmed step.
 
 - Agent states read from the live screen, notifications, sessions restored after a restart and one history of past sessions across agents
 - Tasks from Skribly Tracker, Jira, Redmine, GitHub, GitLab and Linear — start one and an agent gets the branch, the task file and the prompt
@@ -55,7 +55,7 @@ A **desktop app for AI coding agents** on macOS, Windows and Linux. Claude Code,
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="/img/skribly/skills-mark-dark.svg"><img src="/img/skribly/skills-mark-light.svg" width="28" align="center" alt=""></picture> agent-skills
 
-A library of **60 portable skills** — task workflow, commits, reviews, backend and end-to-end tests, PageSpeed, security and WCAG audits, migrations, Docker, CI, decision records and more — with **one installer for 15 coding agents**, among them Claude Code, Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot and Antigravity. Each skill carries the fields of the open Agent Skills specification. The current version is **0.5.0** (22 December 2026), open source under the MIT licence at **[github.com/skribly/agent-skills](https://github.com/skribly/agent-skills)**, with the catalogue at **[skills.skribly.pl](https://skills.skribly.pl)**. Install it with `npx github:skribly/agent-skills init`, or as a plugin for Claude Code, Codex and Gemini CLI.
+A library of **60 portable skills** — task workflow, commits, reviews, backend and end-to-end tests, PageSpeed, security and WCAG audits, migrations, Docker, CI, decision records and more — with **one installer for 15 coding agents**, among them Claude Code, Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot and Antigravity. Each skill carries the fields of the open Agent Skills specification. The current version is **0.6.0** (26 December 2026), open source under the MIT licence at **[github.com/skribly/agent-skills](https://github.com/skribly/agent-skills)**, with the catalogue at **[skills.skribly.pl](https://skills.skribly.pl)**. Install it with `npx github:skribly/agent-skills init`, or as a plugin for Claude Code, Codex and Gemini CLI.
 
 - **Adapts to each project** through a project profile
 - **Learns:** confirmed lessons are kept per project
@@ -86,7 +86,7 @@ The sites of the family share one header, one page layout and one accessibility 
 | Address | What is there |
 | --- | --- |
 | [skribly.pl](https://skribly.pl) | The home of the ecosystem; the downloads lead to agent.skribly.pl |
-| [agent.skribly.pl](https://agent.skribly.pl) | The site of Skribly Agent, with the installers of version 1.2.0 |
+| [agent.skribly.pl](https://agent.skribly.pl) | The site of Skribly Agent, with the installers of version 1.3.0 |
 | [skills.skribly.pl](https://skills.skribly.pl) | The agent-skills catalogue: all 60 skills, with filters |
 | [docs.skribly.pl](https://docs.skribly.pl) | Documentation in English and Polish |
 | [ui.skribly.pl](https://ui.skribly.pl) | The Skribly UI gallery and the brand marks |
@@ -111,13 +111,13 @@ These pieces are live since 12 December 2026 on the Skribly server: [id](https:/
 ## How they fit together
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="/img/readme/ecosystem-dark.svg"><img src="/img/readme/ecosystem-light.svg" width="100%" alt="The Skribly ecosystem: three apps (Tracker, Agent 1.2.0 and agent-skills 0.5.0), the platform (ID, Hub, API and Feedback), the base (Core, UI, Docs and the Newsletter) and the five people who build it"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="/img/readme/ecosystem-dark.svg"><img src="/img/readme/ecosystem-light.svg" width="100%" alt="The Skribly ecosystem: three apps (Tracker, Agent 1.3.0 and agent-skills 0.6.0), the platform (ID, Hub, API and Feedback), the base (Core, UI, Docs and the Newsletter) and the five people who build it"></picture>
 </p>
 
 A task comes from **Skribly Tracker** or another tracker such as Jira, Redmine or GitHub. **Skribly Agent** turns it into a branch, a task file and an agent session; the agents work with **agent-skills** for tests, audits, documentation and clean commits, and a person reviews the change before it is committed. **Skribly Core** holds the shared contracts and the server kit the Tracker runs on, **Skribly UI** the look of the apps and the sites, and **Skribly Docs** the explanations, and **Skribly Newsletter** brings a daily AI digest to your inbox. **Skribly ID** gives the apps one sign-in, **Skribly API** one address for their APIs and **Skribly Hub** one console for all of them; all three are live since 12 December 2026.
 
 ## Status
 
-Released: **Skribly Agent 1.2.0** and **agent-skills 0.5.0**, both open source under the MIT licence, and Skribly Core 0.3.0 and Skribly UI 0.3.0 inside the project. The website **[skribly.pl](https://skribly.pl)**, the site of the Agent **[agent.skribly.pl](https://agent.skribly.pl)**, the skills catalogue **[skills.skribly.pl](https://skills.skribly.pl)**, the documentation **[docs.skribly.pl](https://docs.skribly.pl)**, the design system **[ui.skribly.pl](https://ui.skribly.pl)**, the newsletter **[newsletter.skribly.pl](https://newsletter.skribly.pl)** and the sites listed above are public. Live since 12 December 2026: Skribly Tracker on Node.js, Skribly ID, Skribly API and Skribly Hub. In development: Skribly Feedback, the MCP gateway and the templates; their repositories stay private until each part is ready. Questions go to **contact@dawidolko.pl**.
+Released: **Skribly Agent 1.3.0** and **agent-skills 0.6.0**, both open source under the MIT licence, and Skribly Core 0.3.0 and Skribly UI 0.3.0 inside the project. The website **[skribly.pl](https://skribly.pl)**, the site of the Agent **[agent.skribly.pl](https://agent.skribly.pl)**, the skills catalogue **[skills.skribly.pl](https://skills.skribly.pl)**, the documentation **[docs.skribly.pl](https://docs.skribly.pl)**, the design system **[ui.skribly.pl](https://ui.skribly.pl)**, the newsletter **[newsletter.skribly.pl](https://newsletter.skribly.pl)** and the sites listed above are public. Live since 12 December 2026: Skribly Tracker on Node.js, Skribly ID, Skribly API and Skribly Hub; Skribly Feedback since 27 December. In development: the MCP gateway and the templates; their repositories stay private until each part is ready. Questions go to **contact@dawidolko.pl**.
 
 <p align="center"><a href="/">← Back to the profile</a></p>

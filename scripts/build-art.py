@@ -185,8 +185,8 @@ def portraits():
 
 
 APPS = [("tracker", "Skribly Tracker", "live since December 2026", ["Projects, issues, Kanban boards", "Roadmap, Gantt chart, calendar", "REST API with 80 operations"], "issues, boards and a roadmap"),
-        ("agent", "Skribly Agent", "version 1.2.0, open source", ["Coding agents side by side", "A worktree for every session", "No account, no telemetry"], "coding agents side by side"),
-        ("skills", "agent-skills", "version 0.5.0, open source", ["60 skills for 15 coding agents", "One installer for all of them", "Risky steps wait for your yes"], "60 skills for 15 agents")]
+        ("agent", "Skribly Agent", "version 1.3.0, open source", ["Coding agents side by side", "A worktree for every session", "No account, no telemetry"], "coding agents side by side"),
+        ("skills", "agent-skills", "version 0.6.0, open source", ["60 skills for 15 coding agents", "One installer for all of them", "Risky steps wait for your yes"], "60 skills for 15 agents")]
 PLATFORM = [("id", "Skribly ID", "one sign-in for the apps"), ("hub", "Skribly Hub", "every app in one console"), ("api", "Skribly API", "one address for the APIs"), ("feedback", "Skribly Feedback", "ideas and a public plan")]
 BASE = [("core", "Skribly Core", "contracts and the server kit"), ("ui", "Skribly UI", "275 accessible components"), ("docs", "Skribly Docs", "guides in two languages"), ("newsletter", "Newsletter", "AI news for developers")]
 PEOPLE = ["Dawid Olko", "Piotr Smoła", "Michał Pilecki", "Konrad Pluta", "Mateusz Olko"]
@@ -244,7 +244,7 @@ def ecosystem(theme):
     ground = pattern(theme, [(-50, 60, 180, 180, 22), (1080, -60, 200, 200, 24), (1050, 640, 240, 60, 14), (-60, 700, 170, 130, 18), (1090, 860, 160, 190, 20)], 0.1)
     wide, clips = ecosystem_wide(theme)
     issue = f".issue{{animation:issue 14s cubic-bezier(.45,0,.55,1) infinite}}@keyframes issue{{0%,18%{{transform:none;opacity:1}}26%,50%{{transform:translateX({COLUMN + 8}px);opacity:1}}58%,88%{{transform:translateX({COLUMN * 2 + 16}px);opacity:1}}92%{{transform:translateX({COLUMN * 2 + 16}px);opacity:0}}92.01%{{transform:none;opacity:0}}97%,to{{transform:none;opacity:1}}}}"
-    frame("ecosystem", theme, 1200, 1010, "The Skribly ecosystem: three apps, Skribly Tracker, Skribly Agent 1.2.0 and agent-skills 0.5.0; the platform with Skribly ID, Hub, API and Feedback; the base with Core, UI, Docs and the Newsletter; and the five people who build it: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko.",
+    frame("ecosystem", theme, 1200, 1010, "The Skribly ecosystem: three apps, Skribly Tracker, Skribly Agent 1.3.0 and agent-skills 0.6.0; the platform with Skribly ID, Hub, API and Feedback; the base with Core, UI, Docs and the Newsletter; and the five people who build it: Dawid Olko, Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko.",
           ground + layers(wide, ecosystem_phone(theme)), clips, MOTION + issue)
 
 
