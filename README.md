@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://olkodawid.dawidolko.pl/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/readme/header-dark.svg"><img src="img/readme/header-light.svg" width="100%" alt="Dawid Olko, Fullstack / AI Developer. My apps travel round the DO mark of dawidolko.pl and change with every turn, among them CVForge, NeoBank, ReelCut, Obwodnik, Voltfare, ZbudujKompa, BitRecruit, Frontend Skills, GroceryLens and EzScout"></picture></a>
+  <a href="https://olkodawid.dawidolko.pl/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/readme/header-dark.svg"><img src="img/readme/header-light.svg" width="100%" alt="Dawid Olko, Fullstack / AI Developer. The DO mark of dawidolko.pl among the apps CVForge, ReelCut, NeoBank, Voltfare, Obwodnik, GroceryLens and BitRecruit"></picture></a>
 </div>
 
 <div align="center">
@@ -9,9 +9,7 @@
 </div>
 
 <p align="center">
-  I build web applications end to end, and tools for working with AI coding agents.<br>
-  Rzeszów, Poland · BEng Computer Science · MSc in progress<br>
-  Every app from the picture, with its links: <a href="#-selected-work">Selected Work, All projects</a>
+  Rzeszów, Poland · BEng Computer Science · MSc in progress
 </p>
 
 <div align="center">

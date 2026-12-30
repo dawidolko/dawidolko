@@ -1,6 +1,6 @@
 """
-What the pictures of the profile README share: the two palettes, words turned into outlines, the marks, the ground they
-are drawn on and the name of the file. Used by build-art.py and build-orbit.py.
+What the pictures of the profile README share: the palettes, words turned into outlines, the marks, the ground they are
+drawn on and the name of the file. Used by build-art.py and build-header.py.
 
 GitHub serves the pictures without web fonts, so every word becomes a path. The fonts lie in scripts/fonts/ (SIL Open
 Font License), and the scripts need fonttools and brotli to read them.
@@ -19,15 +19,53 @@ OUT = ROOT / "img" / "readme"
 FILES = {"b": "bricolage-grotesque", "i": "inter"}
 CACHE = {}
 
-LIGHT = dict(name="light", g1="#FDEBCB", g2="#F8D9A8", g3="#F3C67F", card="#FFF8EA", line="#DDB577", ink="#2A1602",
-             soft="#5B3A17", accent="#8A4300", fill="#7A3E00", on="#FFF8EA", tile="#C77F1F", run="#B45309", chip="#FCE3B5")
-DARK = dict(name="dark", g1="#241302", g2="#3A2005", g3="#5E3405", card="#2F1A04", line="#7A4E16", ink="#FFF4DC",
-            soft="#E9CB9B", accent="#FFC766", fill="#FFC766", on="#2A1602", tile="#F5B653", run="#FFC766", chip="#4A2A07")
+LIGHT = dict(name="light", g1="#FFFDF8", g2="#FFF3DA", g3="#FBD99B", card="#FFFFFF", line="#EBCF9A", ink="#14171D",
+             soft="#4A4F5B", accent="#92400E", fill="#D97706", on="#FFFFFF", tile="#F5B653", run="#E08A12", chip="#FFF0D0",
+             wait="#2563EB", done="#15803D")
+DARK = dict(name="dark", g1="#14171D", g2="#1B1D22", g3="#46320F", card="#1D2027", line="#4A4334", ink="#F6F3EC",
+            soft="#BFC2CB", accent="#F9C46B", fill="#F5B653", on="#14171D", tile="#F5B653", run="#F5B653", chip="#33291A",
+            wait="#6EA8FE", done="#4ADE80")
 
 OWN_LIGHT = dict(name="light", g1="#FBF7FE", g2="#F3E8FA", g3="#E4CDF3", card="#FFFFFF", line="#D2B4E4", ink="#17131C",
                  soft="#4D4456", accent="#8F00B3", fill="#A800D1", on="#FFFFFF", tile="#A800D1", run="#A800D1", chip="#F1E0FA")
 OWN_DARK = dict(name="dark", g1="#0E0D10", g2="#1B1122", g3="#3A1148", card="#17131C", line="#54346A", ink="#F4F1F7",
                 soft="#C0B9C9", accent="#D97BF7", fill="#D97BF7", on="#17131C", tile="#D97BF7", run="#D97BF7", chip="#33203F")
+
+
+def number(value, digits=2):
+    """The shortest writing of a number."""
+    short = f"{value:.{digits}f}".rstrip("0").rstrip(".") if digits else f"{value:.0f}"
+    return "0" if short in ("-0", "") else short
+
+
+def tight(shape):
+    """Rewrites the outlines with relative steps, which halves them. Rounding follows the written point, so it cannot add up."""
+    def short(value):
+        return number(value, 1).replace("0.", ".", 1) if abs(value) < 1 else number(value, 1)
+
+    def rewrite(match):
+        done, x, y, start = [], 0, 0, (0, 0)
+        for letter, values in re.findall(r"([MLHVQCZ])([^A-Z]*)", match[1]):
+            values = [round(float(value), 1) for value in re.findall(r"-?[\d.]+", values)]
+            if letter == "Z":
+                done.append("z")
+                x, y = start
+                continue
+            if letter == "M":
+                start = (values[0], values[1])
+            steps, size = [], {"H": 1, "V": 1, "Q": 4, "C": 6}.get(letter, 2)
+            for i in range(0, len(values), size):
+                part = values[i:i + size]
+                if size == 1:
+                    steps.append(part[0] - (x if letter == "H" else y))
+                    x, y = (part[0], y) if letter == "H" else (x, part[0])
+                else:
+                    steps += [value - (y if j % 2 else x) for j, value in enumerate(part)]
+                    x, y = part[-2:]
+            done.append(letter.lower() + "".join(("" if i == 0 or step.startswith("-") else " ") + step for i, step in enumerate(map(short, steps))))
+        return f'd="M0 0{re.sub(r"(?<=[.][0-9]) (?=[.])", "", "".join(done))}"'
+
+    return re.sub(r'(?<= )d="([^"]+)"', rewrite, shape)
 
 
 def font(face, weight, char):
@@ -62,7 +100,7 @@ def text(x, y, words, size, fill, face="i", weight=500, anchor="start", track=0.
         glyphs[glyph].draw(TransformPen(pen, (scale, 0, 0, -scale, x, y)))
         done.append(pen.getCommands())
         x += f["hmtx"][glyph][0] * scale + track * size
-    return f'<path fill="{fill}" d="{"".join(done)}"/>'
+    return tight(f'<path fill="{fill}" d="{"".join(done)}"/>')
 
 
 SEEN = [0]
@@ -84,11 +122,17 @@ def logo(theme, x, y, height):
     return f'<svg x="{x:.1f}" y="{y:.1f}" width="{height * 106 / 62:.1f}" height="{height}" viewBox="5 19 106 62">{inner}</svg>'
 
 
-def frame(name, theme, w, h, label, body, extra=""):
-    """The shared ground: light from one corner, a quiet pattern, and the picture on top."""
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{label}">
+def layers(wide, phone):
+    """Two arrangements of one picture; the width at which the image is shown picks one."""
+    return f'<g class="wide">{wide}</g><g class="phone" display="none">{phone}</g>'
+
+
+def frame(name, theme, w, h, label, body, extra="", style=""):
+    """The shared ground: light from one corner, a quiet pattern, and the picture on top. Without animation, or for a
+    reader who asks for less motion, everything stands where the first frame has it."""
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{label.replace("&", "&amp;")}">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{theme['g1']}"/><stop offset=".55" stop-color="{theme['g2']}"/><stop offset="1" stop-color="{theme['g3']}"/></linearGradient><clipPath id="r"><rect width="{w}" height="{h}" rx="20"/></clipPath>{extra}</defs>
-<style>.run{{stroke-dasharray:14 186;animation:run 5s linear infinite}}.step{{stroke-dasharray:3 9;animation:step 1.4s linear infinite}}@keyframes run{{from{{stroke-dashoffset:200}}to{{stroke-dashoffset:0}}}}@keyframes step{{from{{stroke-dashoffset:12}}to{{stroke-dashoffset:0}}}}@media (prefers-reduced-motion:reduce){{.run,.step{{animation:none}}}}</style>
+<style>{style}@media (max-width:600px){{.wide{{display:none}}.phone{{display:inline}}}}@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>
 <g clip-path="url(#r)"><rect width="{w}" height="{h}" fill="url(#g)"/>{body}</g>
 </svg>
 '''
