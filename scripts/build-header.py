@@ -22,7 +22,7 @@ from PIL import Image
 
 from artkit import OUT, OWN_DARK, OWN_LIGHT, ROOT, frame, layers, logo, number, rings, text, width
 
-FIRST = ["cvforge", "reelcut", "neobank", "voltfare", "obwodnik", "grocerylens", "bitrecruit", "zbudujkompa",
+FIRST = ["cvforge", "reelcut", "slowlight", "fivefold", "neobank", "voltfare", "obwodnik", "grocerylens", "bitrecruit", "zbudujkompa",
          "frontend-skills", "ezscout", "recruitscout", "skribly-agent", "skyboard", "kamionka"]
 CARD, HIGH, ICON = 184, 44, 28
 TEXT_FROM, ROOM = 47, 127

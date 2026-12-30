@@ -1576,6 +1576,26 @@
     "category": "Desktop and mobile",
     "projects": [
       {
+        "repo": "Slowlight",
+        "title": "Slowlight",
+        "summary": "Live wallpapers that follow the hour of the day",
+        "stack": [
+          "Rust",
+          "wgpu",
+          "WGSL",
+          "Astro"
+        ],
+        "live": "https://slowlight.dawidolko.pl/",
+        "slug": "slowlight",
+        "start": "Dec 2026",
+        "end": "present",
+        "shows": [
+          "Shaders instead of videos",
+          "Stops behind windows and on the lock screen",
+          "One small program for three systems"
+        ]
+      },
+      {
         "repo": "WiFiDirectFileTransfer-Kotlin",
         "title": "WiFiDirect File Transfer",
         "summary": "Two phones, no network",
@@ -1661,9 +1681,31 @@
     "category": "Developer tools",
     "projects": [
       {
+        "repo": "fivefold",
+        "title": "Fivefold",
+        "summary": "UI recipes that share one core in five frameworks",
+        "stack": [
+          "TypeScript",
+          "React",
+          "Vue",
+          "Svelte",
+          "SolidJS",
+          "Angular"
+        ],
+        "live": "https://fivefold.dawidolko.pl/",
+        "slug": "fivefold",
+        "start": "Dec 2026",
+        "end": "present",
+        "shows": [
+          "One core, five thin adapters",
+          "92 browser checks on every version",
+          "A component translator without AI"
+        ]
+      },
+      {
         "repo": "frontend-skills",
         "title": "Frontend Skills",
-        "summary": "Front-end skills and 275 sourced rules for every AI coding agent",
+        "summary": "A design from one sentence, 79 skills and an audit for AI coding agents",
         "stack": [
           "Node.js",
           "JavaScript",
@@ -1675,9 +1717,9 @@
         "start": "Nov 2026",
         "end": "present",
         "shows": [
-          "One command for every agent",
-          "275 sourced rules with fixes",
-          "Learns your project's conventions"
+          "A design system from one sentence",
+          "79 skills for 17 coding agents",
+          "379 sourced rules with fixes"
         ]
       }
     ]
