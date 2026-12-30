@@ -10,7 +10,8 @@ on:
       - data/projects.json
       - data/selected-work.json
       - scripts/build-readme.mjs
-      - scripts/build-orbit.py
+      - scripts/build-header.py
+      - scripts/build-art.py
       - scripts/artkit.py
       - img/project-logos/**
 
@@ -32,11 +33,12 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install fonttools==4.60.1 brotli==1.1.0 pillow==12.0.0
-      - run: python scripts/build-orbit.py
+      - run: python scripts/build-header.py
+      - run: python scripts/build-art.py
       - name: Commit when the list changed
         run: |
           git diff --quiet README.md img/readme && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git commit -am "docs: refresh project list and header [skip ci]"
+          git commit -am "docs: refresh project list and pictures [skip ci]"
           git push
