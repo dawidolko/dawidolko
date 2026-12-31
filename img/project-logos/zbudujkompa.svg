@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
   <style>
-    /* The mark is drawn in the board blue by default and switches to the
+    /* The mark is drawn in the board graphite by default and switches to the
        light tone when the browser chrome is dark, so it stays visible in both. */
-    .ink { fill: #161e47; }
-    .stroke-ink { stroke: #161e47; }
+    .ink { fill: #18181e; }
+    .stroke-ink { stroke: #18181e; }
     @media (prefers-color-scheme: dark) {
-      .ink { fill: #f4f6ff; }
-      .stroke-ink { stroke: #f4f6ff; }
+      .ink { fill: #f6f6fa; }
+      .stroke-ink { stroke: #f6f6fa; }
     }
   </style>
   <g class="ink" opacity="0.5">
@@ -24,6 +24,6 @@
     <rect x="27" y="20" width="4" height="2" rx="0.5"/>
   </g>
   <rect x="5" y="5" width="22" height="22" rx="3.5" fill="none" class="stroke-ink" stroke-width="2"/>
-  <path d="M16 21.5V11.5M16 11.5L11.5 16M16 11.5L20.5 16" fill="none" stroke="#ff8a52"
+  <path d="M16 21.5V11.5M16 11.5L11.5 16M16 11.5L20.5 16" fill="none" stroke="#8b5cf6"
         stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
