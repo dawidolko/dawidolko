@@ -1683,7 +1683,7 @@
       {
         "repo": "fivefold",
         "title": "Fivefold",
-        "summary": "UI recipes that share one core in five frameworks",
+        "summary": "UI recipes, a translator and a phrasebook for five frameworks",
         "stack": [
           "TypeScript",
           "React",
@@ -1698,14 +1698,14 @@
         "end": "present",
         "shows": [
           "One core, five thin adapters",
-          "92 browser checks on every version",
-          "A component translator without AI"
+          "A component translator without AI",
+          "27 exercises and a playground"
         ]
       },
       {
         "repo": "frontend-skills",
         "title": "Frontend Skills",
-        "summary": "A design from one sentence, 79 skills and an audit for AI coding agents",
+        "summary": "A design from one sentence, 87 skills and an audit for AI coding agents",
         "stack": [
           "Node.js",
           "JavaScript",
@@ -1718,8 +1718,8 @@
         "end": "present",
         "shows": [
           "A design system from one sentence",
-          "79 skills for 17 coding agents",
-          "379 sourced rules with fixes"
+          "87 skills for 17 coding agents",
+          "395 sourced rules with fixes"
         ]
       }
     ]
