@@ -560,13 +560,15 @@
           "Next.js",
           "React",
           "TypeScript",
-          "Tailwind CSS"
+          "Tailwind CSS",
+          "three.js"
         ],
         "live": "https://zbudujkompa.dawidolko.pl/pl",
         "slug": "zbudujkompa",
         "start": "Jul 2026",
         "end": "present",
         "shows": [
+          "3D assembly",
           "Configurator",
           "Components",
           "Platforms"
